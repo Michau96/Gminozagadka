@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+  @apply overflow-x-hidden bg-stone-100 text-stone-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.font-display {
+  font-family: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes trop-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.trop-in {
+  animation: trop-in 0.45s ease;
+}
