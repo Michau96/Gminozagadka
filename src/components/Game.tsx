@@ -1,14 +1,17 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Share2 } from "lucide-react";
+import { POWIAT_MAPS } from "../data/powiatPaths";
 import { powiatLabel, powiatyIn, POWIAT_BY_ID } from "../data/powiaty";
 import { puzzleById } from "../data/zagadki";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { useGame } from "../hooks/useGame";
-import { ATTEMPT_LIMITS, isWin, scoreGame, shareText, type ScoreBreakdown, type StatCompare } from "../lib/game";
-import { formatDistance } from "../lib/geo";
-import type { HistoryEntry, Streak } from "../lib/storage";
+import { ATTEMPT_LIMITS, isWin, revealedHintCount, scoreGame, shareText, type ScoreBreakdown } from "../lib/game";
+import { secondsUntilWarsawMidnight } from "../lib/daily";
+import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, VOIVODESHIP_SPAN_KM } from "../lib/geo";
+import type { HistoryEntry } from "../lib/storage";
 import { ComboBox } from "./ComboBox";
 import { PolandMap } from "./PolandMap";
+import { PowiatMap } from "./PowiatMap";
 import { ProfileCard } from "./ProfileCard";
 
 interface GameProps {
@@ -24,6 +27,32 @@ export function Game({ mode, puzzleId }: GameProps) {
   const { state } = game;
   const score = scoreGame(state);
   const revealVoivodeship = state.voivodeshipSolved || state.review || state.stage !== 1;
+  const revealed = revealedHintCount(state);
+  const [hintToast, setHintToast] = useState(false);
+  const seenHints = useRef(revealed);
+
+  useEffect(() => {
+    seenHints.current = revealed;
+    setHintToast(false);
+  }, [state.puzzleId]);
+
+  useEffect(() => {
+    if (revealed <= seenHints.current) return;
+    const previous = seenHints.current;
+    seenHints.current = revealed;
+    setHintToast(true);
+    const timer = window.setTimeout(() => setHintToast(false), 1700);
+    return () => {
+      window.clearTimeout(timer);
+      seenHints.current = previous;
+    };
+  }, [revealed]);
+
+  useEffect(() => {
+    if (!state.review || (state.stage !== 1 && state.stage !== 2)) return;
+    const timer = window.setTimeout(() => game.advance(), 1100);
+    return () => window.clearTimeout(timer);
+  }, [state.review, state.stage, game.advance]);
 
   return (
     <div className="space-y-4">
@@ -38,7 +67,13 @@ export function Game({ mode, puzzleId }: GameProps) {
         )}
       </div>
 
-      <ProfileCard puzzle={puzzle} stage={state.stage} />
+      {hintToast && (
+        <p className="trop-in rounded-full bg-amber-400 px-3 py-1 text-center text-sm font-semibold text-amber-950">
+          Nowy trop odblokowany!
+        </p>
+      )}
+
+      <ProfileCard puzzle={puzzle} revealed={revealed} justUnlocked={hintToast} />
 
       {state.stage === "done" ? (
         <Result
@@ -50,7 +85,6 @@ export function Game({ mode, puzzleId }: GameProps) {
           score={score}
           text={shareText(state, game.streak.count)}
           history={mode === "daily" ? game.history : []}
-          streak={game.streak}
         />
       ) : (
         <section className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
@@ -61,7 +95,7 @@ export function Game({ mode, puzzleId }: GameProps) {
           </h2>
           <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
             {state.stage === 1 && "Wybierz na mapie albo z listy. Masz trzy próby. Im bliżej celu, tym cieplejszy kolor."}
-            {state.stage === 2 && "Lista zawiera tylko powiaty właściwego województwa. Po strzale zobaczysz dystans i dwa wskaźniki."}
+            {state.stage === 2 && "Kliknij powiat na mapie albo wyszukaj go na liście. Czerwony kolor oznacza sąsiada celu."}
             {state.stage === 3 && "Jedna z czterech gmin jest celem. Masz dwie próby."}
           </p>
 
@@ -94,12 +128,15 @@ export function Game({ mode, puzzleId }: GameProps) {
                 />
                 <GuessStack>
                   {state.voivodeshipGuesses.map((guess) => (
-                    <li key={guess.id} className={rowClass(guess.correct)}>
-                      <p className="font-semibold">{VOIVODESHIP_BY_ID[guess.id].name}</p>
-                      <p className="num text-sm text-stone-600 dark:text-slate-300">
-                        {guess.correct ? "Trafione" : formatDistance(guess.distance, guess.direction)}
-                      </p>
-                    </li>
+                    <HeatGuess
+                      key={guess.id}
+                      title={VOIVODESHIP_BY_ID[guess.id].name}
+                      distance={guess.distance}
+                      direction={guess.direction}
+                      correct={guess.correct}
+                      neighbor={voivodeship.neighbors.includes(guess.id)}
+                      spanKm={VOIVODESHIP_SPAN_KM}
+                    />
                   ))}
                 </GuessStack>
               </>
@@ -107,8 +144,16 @@ export function Game({ mode, puzzleId }: GameProps) {
 
             {state.stage === 2 && (
               <>
+                <PowiatMap
+                  voivodeshipId={puzzle.voivodeshipId}
+                  targetId={puzzle.powiatId}
+                  guesses={state.powiatGuesses}
+                  revealTarget={state.review}
+                  disabled={state.review}
+                  onSelect={game.guessPowiat}
+                />
                 <ComboBox
-                  label="Powiat w tym województwie"
+                  label="Albo wyszukaj"
                   placeholder="Szukaj powiatu"
                   disabled={state.review}
                   disabledIds={state.powiatGuesses.map((guess) => guess.id)}
@@ -117,17 +162,15 @@ export function Game({ mode, puzzleId }: GameProps) {
                 />
                 <GuessStack>
                   {state.powiatGuesses.map((guess) => (
-                    <li key={guess.id} className={rowClass(guess.correct)}>
-                      <p className="font-semibold">{powiatLabel(POWIAT_BY_ID[guess.id])}</p>
-                      <p className="num text-sm text-stone-600 dark:text-slate-300">
-                        {guess.correct ? "Trafione" : formatDistance(guess.distance, guess.direction)}
-                      </p>
-                      {!guess.correct && (
-                        <p className="mt-1 text-sm text-stone-700 dark:text-slate-200">
-                          Zarobki: {salaryPhrase(guess.salary)} · Turystyka: {tourismPhrase(guess.tourism)}
-                        </p>
-                      )}
-                    </li>
+                    <HeatGuess
+                      key={guess.id}
+                      title={powiatLabel(POWIAT_BY_ID[guess.id])}
+                      distance={guess.distance}
+                      direction={guess.direction}
+                      correct={guess.correct}
+                      neighbor={POWIAT_MAPS[puzzle.voivodeshipId]?.neighbors[puzzle.powiatId]?.includes(guess.id) ?? false}
+                      spanKm={POWIAT_SPAN_KM}
+                    />
                   ))}
                 </GuessStack>
               </>
@@ -159,23 +202,14 @@ export function Game({ mode, puzzleId }: GameProps) {
           </div>
 
           {state.review && (
-            <div className="mt-4 space-y-3">
-              <p className="text-sm font-medium">
-                {state.stage === 1 &&
-                  (state.voivodeshipSolved
-                    ? `Tak, to województwo ${voivodeship.name}.`
-                    : `Poprawnie: województwo ${voivodeship.name}.`)}
-                {state.stage === 2 &&
-                  (state.powiatSolved ? `Tak, to ${powiatLabel(powiat)}.` : `Poprawnie: ${powiatLabel(powiat)}.`)}
-              </p>
-              <button
-                type="button"
-                onClick={game.advance}
-                className="h-12 w-full rounded-2xl bg-stone-900 text-base font-semibold text-white dark:bg-slate-100 dark:text-slate-900"
-              >
-                {state.stage === 1 ? "Dalej: zgadnij powiat" : "Dalej: zgadnij gminę"}
-              </button>
-            </div>
+            <p className="mt-4 text-sm font-medium">
+              {state.stage === 1 &&
+                (state.voivodeshipSolved
+                  ? `Tak, to województwo ${voivodeship.name}.`
+                  : `Poprawnie: województwo ${voivodeship.name}.`)}
+              {state.stage === 2 &&
+                (state.powiatSolved ? `Tak, to ${powiatLabel(powiat)}.` : `Poprawnie: ${powiatLabel(powiat)}.`)}
+            </p>
           )}
         </section>
       )}
@@ -192,7 +226,6 @@ function Result({
   score,
   text,
   history,
-  streak,
 }: {
   gmina: string;
   voivodeship: string;
@@ -202,7 +235,6 @@ function Result({
   score: ScoreBreakdown;
   text: string;
   history: HistoryEntry[];
-  streak: Streak;
 }) {
   const [copied, setCopied] = useState(false);
   const [fallback, setFallback] = useState("");
@@ -220,12 +252,13 @@ function Result({
 
   return (
     <section className="space-y-4 rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+      <Countdown />
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
       <h2 className="font-display text-3xl font-extrabold tracking-tight">{gmina}</h2>
       <div className="rounded-2xl bg-stone-50 px-4 py-3 dark:bg-slate-800">
         <p className="num font-display text-4xl font-extrabold tracking-tight">{score.total}</p>
         <p className="mt-1 text-sm text-stone-600 dark:text-slate-300">
-          na {score.max} · {score.clicks} {clickWord(score.clicks)}
+          na {score.max} · {score.clicks} {attemptWord(score.clicks)}
         </p>
         <p className="num mt-1 text-sm text-stone-600 dark:text-slate-300">
           Województwo {score.voivodeship} · Powiat {score.powiat} · Gmina {score.gmina}
@@ -250,7 +283,6 @@ function Result({
       {fallback && (
         <textarea readOnly value={fallback} className="h-28 w-full rounded-2xl border border-stone-200 p-3 text-sm dark:border-slate-700 dark:bg-slate-950" />
       )}
-      <p className="text-sm text-stone-500">Aktualna seria: {streak.count}.</p>
       {history.length > 0 && (
         <div className="space-y-2">
           <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">Ostatnie dni</p>
@@ -277,10 +309,45 @@ function GuessStack({ children }: { children: React.ReactNode }) {
   return <ul className="space-y-2">{children}</ul>;
 }
 
-function rowClass(correct: boolean): string {
-  return correct
-    ? "rounded-2xl bg-emerald-50 px-3 py-3 dark:bg-emerald-950/40"
-    : "rounded-2xl bg-stone-50 px-3 py-3 dark:bg-slate-800";
+function HeatGuess({
+  title,
+  distance,
+  direction,
+  correct,
+  neighbor,
+  spanKm,
+}: {
+  title: string;
+  distance: number;
+  direction: string;
+  correct: boolean;
+  neighbor: boolean;
+  spanKm: number;
+}) {
+  const percent = correct ? 100 : closenessPercent(distance, neighbor, spanKm);
+  const detail = correct
+    ? "Trafione"
+    : neighbor
+      ? `${formatDistance(distance, direction)} (Gorąco! Sąsiadujesz z celem)`
+      : `${formatDistance(distance, direction)} · ${heatWord(percent)}`;
+  return (
+    <li className={`rounded-2xl px-3 py-3 ${correct ? "bg-emerald-50 dark:bg-emerald-950/40" : "bg-stone-50 dark:bg-slate-800"}`}>
+      <div className="flex items-baseline justify-between gap-3">
+        <p className="font-semibold">{title}</p>
+        <p className="num text-sm font-semibold">{percent}%</p>
+      </div>
+      <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-stone-200 dark:bg-slate-700">
+        <div
+          className="h-full rounded-full transition-all duration-500"
+          style={{ width: `${percent}%`, background: correct ? "#15803d" : heatFill(percent) }}
+        />
+      </div>
+      <p className="num mt-2 text-sm font-medium text-stone-700 dark:text-slate-200">
+        {correct ? "Trafione" : `${percent}% blisko celu${percent >= 68 ? " 🔥" : ""}`}
+      </p>
+      {!correct && <p className="num mt-1 text-sm text-stone-600 dark:text-slate-300">{detail}</p>}
+    </li>
+  );
 }
 
 function optionClass(revealed: boolean, correct: boolean, tried: boolean): string {
@@ -296,22 +363,34 @@ function attemptLabel(state: { stage: 1 | 2 | 3 | "done"; voivodeshipGuesses: un
   return "";
 }
 
-function clickWord(count: number): string {
-  if (count === 1) return "kliknięcie";
+function attemptWord(count: number): string {
+  if (count === 1) return "próba";
   const mod10 = count % 10;
   const mod100 = count % 100;
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "kliknięcia";
-  return "kliknięć";
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "próby";
+  return "prób";
 }
 
-function salaryPhrase(value: StatCompare): string {
-  if (value === "higher") return "wyższe ↑";
-  if (value === "lower") return "niższe ↓";
-  return "podobne";
+function Countdown() {
+  const [label, setLabel] = useState(() => clock(secondsUntilWarsawMidnight()));
+
+  useEffect(() => {
+    const timer = window.setInterval(() => setLabel(clock(secondsUntilWarsawMidnight())), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  return (
+    <div className="rounded-2xl bg-stone-900 px-4 py-3 text-center text-white dark:bg-slate-100 dark:text-slate-900">
+      <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70 dark:text-slate-500">Następna Gminozgadka za</p>
+      <p className="num mt-1 font-display text-3xl font-extrabold tracking-tight">{label}</p>
+    </div>
+  );
 }
 
-function tourismPhrase(value: StatCompare): string {
-  if (value === "higher") return "wyższa ↑";
-  if (value === "lower") return "niższa ↓";
-  return "podobna";
+function clock(total: number): string {
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+  return [hours, minutes, seconds].map((part) => String(part).padStart(2, "0")).join(":");
 }
+

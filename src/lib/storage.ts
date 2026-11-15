@@ -3,6 +3,7 @@ import { addDays } from "./daily";
 export interface Streak {
   count: number;
   lastWinDate: string | null;
+  best: number;
 }
 
 export interface HistoryEntry {
@@ -19,9 +20,10 @@ const DAILY_KEY = "wpg-daily-v1";
 const THEME_KEY = "wpg-theme";
 
 export function loadStreak(): Streak {
-  const parsed = readJson<Streak>(STREAK_KEY);
-  if (!parsed || typeof parsed.count !== "number") return { count: 0, lastWinDate: null };
-  return parsed;
+  const parsed = readJson<Partial<Streak>>(STREAK_KEY);
+  if (!parsed || typeof parsed.count !== "number") return { count: 0, lastWinDate: null, best: 0 };
+  const best = typeof parsed.best === "number" ? Math.max(parsed.best, parsed.count) : parsed.count;
+  return { count: parsed.count, lastWinDate: parsed.lastWinDate ?? null, best };
 }
 
 export function loadHistory(): HistoryEntry[] {
@@ -64,17 +66,14 @@ export function settleStreak(date: string, puzzleId: string, won: boolean): Stre
 
   localStorage.setItem(markerKey, puzzleId);
   if (!won) {
-    const reset = { count: 0, lastWinDate: null };
+    const reset = { count: 0, lastWinDate: null, best: current.best };
     localStorage.setItem(STREAK_KEY, JSON.stringify(reset));
     return reset;
   }
 
-  const next: Streak =
-    current.lastWinDate === date
-      ? current
-      : current.lastWinDate === addDays(date, -1)
-        ? { count: current.count + 1, lastWinDate: date }
-        : { count: 1, lastWinDate: date };
+  const count =
+    current.lastWinDate === date ? current.count : current.lastWinDate === addDays(date, -1) ? current.count + 1 : 1;
+  const next: Streak = { count, lastWinDate: date, best: Math.max(current.best, count) };
   localStorage.setItem(STREAK_KEY, JSON.stringify(next));
   return next;
 }

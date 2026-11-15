@@ -42,12 +42,33 @@ export function formatDistance(km: number, direction: string): string {
   return `${km} km ${direction}`;
 }
 
-export function heatColor(distanceKm: number, neighbor: boolean): string {
-  if (neighbor) return "#b42318";
-  if (distanceKm < 140) return "#e85d04";
-  if (distanceKm < 250) return "#f08a24";
-  if (distanceKm < 400) return "#e6b325";
+export const VOIVODESHIP_SPAN_KM = 520;
+export const POWIAT_SPAN_KM = 150;
+
+export function closenessPercent(distanceKm: number, neighbor: boolean, spanKm: number): number {
+  if (distanceKm <= 1) return 100;
+  const linear = Math.round((1 - distanceKm / spanKm) * 100);
+  const base = Math.max(8, Math.min(94, linear));
+  return neighbor ? Math.max(base, 88) : base;
+}
+
+export function heatColor(distanceKm: number, neighbor: boolean, spanKm = VOIVODESHIP_SPAN_KM): string {
+  return heatFill(closenessPercent(distanceKm, neighbor, spanKm));
+}
+
+export function heatFill(percent: number): string {
+  if (percent >= 88) return "#b42318";
+  if (percent >= 68) return "#e85d04";
+  if (percent >= 48) return "#f08a24";
+  if (percent >= 30) return "#e6b325";
   return "#f3e6c4";
+}
+
+export function heatWord(percent: number): string {
+  if (percent >= 88) return "Gorąco";
+  if (percent >= 68) return "Ciepło";
+  if (percent >= 42) return "Letnio";
+  return "Zimno";
 }
 
 const POLISH_ASCII: Record<string, string> = {
@@ -70,12 +91,3 @@ export function fold(value: string): string {
     .replace(/\p{M}/gu, "");
 }
 
-export function compareStat(
-  guess: number,
-  target: number,
-  margin: number,
-): "higher" | "lower" | "similar" {
-  if (guess > target + margin) return "higher";
-  if (guess < target - margin) return "lower";
-  return "similar";
-}

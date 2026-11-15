@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useState } from "react";
 import {
   advance,
   createGame,
@@ -43,6 +43,6 @@ export function useGame(mode: "daily" | "test", puzzleId?: string) {
     guessVoivodeship: (id: string) => setState((current) => guessVoivodeship(current, id)),
     guessPowiat: (id: string) => setState((current) => guessPowiat(current, id)),
     guessGmina: (name: string) => setState((current) => guessGmina(current, name)),
-    advance: () => setState((current) => advance(current)),
+    advance: useCallback(() => setState((current) => advance(current)), []),
   };
 }

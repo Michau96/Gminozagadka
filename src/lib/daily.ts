@@ -32,6 +32,19 @@ export function yesterday(date = warsawDate()): string {
   return addDays(date, -1);
 }
 
+export function secondsUntilWarsawMidnight(date = new Date()): number {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Warsaw",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(date);
+  const read = (type: string) => Number(parts.find((part) => part.type === type)?.value ?? 0);
+  const elapsed = read("hour") * 3600 + read("minute") * 60 + read("second");
+  return elapsed === 0 ? 86_400 : 86_400 - elapsed;
+}
+
 export function seededShuffle<T>(items: T[], seed: number): T[] {
   const copy = [...items];
   let state = seed >>> 0 || 1;

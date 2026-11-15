@@ -2,11 +2,10 @@ import { POWIAT_BY_ID } from "../data/powiaty";
 import { puzzleById, type Puzzle, ZAGADKI } from "../data/zagadki";
 import { VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { puzzleNumberFor, seededShuffle, warsawDate } from "./daily";
-import { compareStat, compassLabel, haversineKm } from "./geo";
+import { compassLabel, haversineKm } from "./geo";
 import { loadDaily } from "./storage";
 
 export type Stage = 1 | 2 | 3 | "done";
-export type StatCompare = "higher" | "lower" | "similar";
 
 export interface VoivodeshipGuess {
   id: string;
@@ -19,8 +18,6 @@ export interface PowiatGuess {
   id: string;
   distance: number;
   direction: string;
-  salary: StatCompare;
-  tourism: StatCompare;
   correct: boolean;
 }
 
@@ -156,8 +153,6 @@ export function guessPowiat(state: GameState, id: string): GameState {
       id,
       distance: haversineKm(guessed.lat, guessed.lng, target.lat, target.lng),
       direction: compassLabel(guessed.lat, guessed.lng, target.lat, target.lng),
-      salary: compareStat(guessed.salary, target.salary, 400),
-      tourism: compareStat(guessed.tourism, target.tourism, 8),
       correct,
     },
   ];
@@ -227,14 +222,32 @@ export function shareText(state: GameState, streak: number): string {
   const [voivodeship, powiat, gmina] = resultRows(state);
   const title =
     state.mode === "daily"
-      ? `Województwo, Powiat, Gmina #${state.puzzleNumber}`
-      : "Województwo, Powiat, Gmina · runda testowa";
+      ? `Gminozgadka #${state.puzzleNumber}`
+      : "Gminozgadka · runda testowa";
   const score = scoreGame(state);
-  return [title, voivodeship, powiat, gmina, `Punkty: ${score.total}/${score.max}`, `Seria: ${streak}`].join("\n");
+  return [
+    title,
+    voivodeship,
+    powiat,
+    gmina,
+    `Punkty: ${score.total}/${score.max}`,
+    `Seria: ${streak}`,
+    "Zagraj na: gminozgadka.pl",
+  ].join("\n");
 }
 
 export function isWin(state: GameState): boolean {
   return state.voivodeshipSolved && state.powiatSolved && state.gminaSolved;
+}
+
+export function revealedHintCount(state: GameState): number {
+  const puzzle = puzzleById(state.puzzleId);
+  const fails =
+    state.voivodeshipGuesses.filter((guess) => !guess.correct).length +
+    state.powiatGuesses.filter((guess) => !guess.correct).length +
+    state.gminaGuesses.filter((name) => name !== puzzle.gmina).length;
+  const stageBonus = state.stage === 1 ? 0 : state.stage === 2 ? 1 : 2;
+  return Math.min(3, 1 + fails + stageBonus);
 }
 
 export const ATTEMPT_LIMITS = LIMITS;
