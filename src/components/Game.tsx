@@ -5,7 +5,9 @@ import { powiatLabel, powiatyIn, POWIAT_BY_ID } from "../data/powiaty";
 import { puzzleById } from "../data/zagadki";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { useGame } from "../hooks/useGame";
-import { ATTEMPT_LIMITS, isWin, revealedHintCount, scoreGame, shareText, type ScoreBreakdown } from "../lib/game";
+import { formatPuzzleNumber, polishDate, warsawDate } from "../lib/daily";
+import { ATTEMPT_LIMITS, formatClock, isWin, revealedHintCount, scoreGame, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
+import { dailyField } from "../lib/ranking";
 import { secondsUntilWarsawMidnight } from "../lib/daily";
 import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
@@ -15,17 +17,20 @@ import { PowiatMap } from "./PowiatMap";
 import { ProfileCard } from "./ProfileCard";
 
 interface GameProps {
-  mode: "daily" | "test";
+  mode: "daily" | "archive" | "test";
   puzzleId?: string;
+  date?: string;
+  onBackToToday?: () => void;
 }
 
-export function Game({ mode, puzzleId }: GameProps) {
-  const game = useGame(mode, puzzleId);
+export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
+  const game = useGame(mode, puzzleId, date);
   const puzzle = puzzleById(game.state.puzzleId);
   const voivodeship = VOIVODESHIP_BY_ID[puzzle.voivodeshipId];
   const powiat = POWIAT_BY_ID[puzzle.powiatId];
   const { state } = game;
   const score = scoreGame(state);
+  const clock = useClock(state);
   const revealVoivodeship = state.voivodeshipSolved || state.review || state.stage !== 1;
   const revealed = revealedHintCount(state);
   const [hintToast, setHintToast] = useState(false);
@@ -56,10 +61,19 @@ export function Game({ mode, puzzleId }: GameProps) {
 
   return (
     <div className="space-y-4">
+      {state.mode !== "test" && (
+        <DayBanner
+          archive={state.mode === "archive" || state.date !== warsawDate()}
+          number={formatPuzzleNumber(state.puzzleNumber)}
+          date={polishDate(state.date)}
+          onBackToToday={onBackToToday}
+        />
+      )}
       <div className="flex flex-wrap items-center gap-2">
-        <Badge>{mode === "daily" ? `Zagadka #${state.puzzleNumber}` : "Runda testowa"}</Badge>
+        {state.mode === "test" && <Badge>Runda testowa</Badge>}
         <Badge>Seria {game.streak.count}</Badge>
         <Badge>Punkty {score.total}</Badge>
+        {state.stage !== "done" && <Badge>{clock}</Badge>}
         {state.stage !== "done" && (
           <Badge>
             Etap {state.stage}/3 · próby {attemptLabel(state)}
@@ -84,7 +98,9 @@ export function Game({ mode, puzzleId }: GameProps) {
           won={isWin(state)}
           score={score}
           text={shareText(state, game.streak.count)}
-          history={mode === "daily" ? game.history : []}
+          history={mode === "test" ? [] : game.history}
+          puzzleId={state.puzzleId}
+          puzzleNumber={state.puzzleNumber}
         />
       ) : (
         <section className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
@@ -226,6 +242,8 @@ function Result({
   score,
   text,
   history,
+  puzzleId,
+  puzzleNumber,
 }: {
   gmina: string;
   voivodeship: string;
@@ -235,6 +253,8 @@ function Result({
   score: ScoreBreakdown;
   text: string;
   history: HistoryEntry[];
+  puzzleId: string;
+  puzzleNumber: number;
 }) {
   const [copied, setCopied] = useState(false);
   const [fallback, setFallback] = useState("");
@@ -256,17 +276,30 @@ function Result({
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
       <h2 className="font-display text-3xl font-extrabold tracking-tight">{gmina}</h2>
       <div className="rounded-2xl bg-stone-50 px-4 py-3 dark:bg-slate-800">
-        <p className="num font-display text-4xl font-extrabold tracking-tight">{score.total}</p>
-        <p className="mt-1 text-sm text-stone-600 dark:text-slate-300">
-          na {score.max} · {score.clicks} {attemptWord(score.clicks)}
+        <p className="num font-display text-4xl font-extrabold tracking-tight">
+          {score.total}
+          <span className="ml-1 text-lg font-semibold text-stone-500 dark:text-slate-400">/ {score.max} pkt</span>
         </p>
-        <p className="num mt-1 text-sm text-stone-600 dark:text-slate-300">
-          Województwo {score.voivodeship} · Powiat {score.powiat} · Gmina {score.gmina}
-        </p>
-        <p className="mt-2 text-sm leading-relaxed text-stone-500 dark:text-slate-400">
-          Im mniej prób, tym wyższy wynik. Pierwsze trafienie w etapie daje pełną pulę.
-        </p>
+        <ul className="mt-3 divide-y divide-stone-200 dark:divide-slate-700">
+          <ScoreRow
+            label={`Województwo (${attemptPhrase(score.voivodeshipSolved, score.voivodeshipTries)}${score.voivodeshipNote ? ` · ${score.voivodeshipNote}` : ""})`}
+            value={score.voivodeshipFormula}
+          />
+          <ScoreRow
+            label={`Powiat (${attemptPhrase(score.powiatSolved, score.powiatTries)}${score.powiatNote ? ` · ${score.powiatNote}` : ""})`}
+            value={score.powiatFormula}
+          />
+          <ScoreRow
+            label={`Gmina (${attemptPhrase(score.gminaSolved, score.gminaTries)})`}
+            value={`${score.gmina} / ${score.gminaMax} pkt`}
+          />
+          <ScoreRow
+            label={`Czas gry (${score.timeSeconds == null ? "—" : formatClock(score.timeSeconds)}${score.timeLabel ? ` · ${score.timeLabel}` : ""})`}
+            value={`+${score.timePoints} / ${score.timeMax} pkt`}
+          />
+        </ul>
       </div>
+      <DailyRanking puzzleId={puzzleId} puzzleNumber={puzzleNumber} score={score.total} />
       <p className="text-sm text-stone-600 dark:text-slate-300">
         województwo {voivodeship} · {powiat}
       </p>
@@ -295,6 +328,91 @@ function Result({
       )}
     </section>
   );
+}
+
+function DayBanner({
+  archive,
+  number,
+  date,
+  onBackToToday,
+}: {
+  archive: boolean;
+  number: string;
+  date: string;
+  onBackToToday?: () => void;
+}) {
+  return (
+    <div
+      className={`rounded-2xl px-4 py-3 ${
+        archive
+          ? "bg-amber-100 text-amber-950 dark:bg-amber-950/50 dark:text-amber-100"
+          : "bg-emerald-50 text-emerald-950 dark:bg-emerald-950/40 dark:text-emerald-100"
+      }`}
+    >
+      <p className="text-sm font-semibold">
+        {archive ? `Tryb Archiwum · Zagadka #${number} (${date})` : `Dzisiejsza zagadka · #${number} (${date})`}
+      </p>
+      {archive && onBackToToday && (
+        <button type="button" onClick={onBackToToday} className="mt-2 text-sm font-semibold underline-offset-2 hover:underline">
+          ← Wróć do dzisiejszej zagadki
+        </button>
+      )}
+    </div>
+  );
+}
+
+function DailyRanking({ puzzleId, puzzleNumber, score }: { puzzleId: string; puzzleNumber: number; score: number }) {
+  const field = dailyField(puzzleId, puzzleNumber, score);
+  const tallest = Math.max(...field.buckets.map((bucket) => bucket.count), 1);
+  return (
+    <section className="rounded-2xl border border-stone-200 bg-white px-4 py-4 dark:border-slate-700 dark:bg-slate-950">
+      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">Twój wynik na tle innych graczy</p>
+      <p className="mt-2 font-display text-2xl font-extrabold tracking-tight">Lepszy niż {field.betterThanPercent}% graczy 🏆</p>
+      <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
+        Średni wynik dla tej zagadki: {field.averageScore} pkt · Średni czas: {formatClock(field.averageSeconds)}
+      </p>
+      <div className="mt-4 flex items-end gap-1.5">
+        {field.buckets.map((bucket) => (
+          <div key={bucket.label} className="flex min-w-0 flex-1 flex-col items-center justify-end">
+            <span className={`mb-1 text-[10px] font-bold ${bucket.yours ? "text-amber-700 dark:text-amber-300" : "text-transparent"}`}>Ty</span>
+            <div
+              className={`w-full rounded-t-lg ${bucket.yours ? "bg-amber-400" : "bg-stone-200 dark:bg-slate-700"}`}
+              style={{ height: `${Math.max(8, Math.round((bucket.count / tallest) * 72))}px` }}
+            />
+            <span className="num mt-1 text-center text-[10px] leading-tight text-stone-500 dark:text-slate-400">{bucket.label}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function ScoreRow({ label, value }: { label: string; value: string }) {
+  return (
+    <li className="flex items-baseline justify-between gap-3 py-2 text-sm">
+      <span className="min-w-0 text-stone-700 dark:text-slate-200">{label}</span>
+      <span className="num shrink-0 font-semibold">{value}</span>
+    </li>
+  );
+}
+
+function attemptPhrase(solved: boolean, tries: number): string {
+  if (!solved || tries < 1) return "nieodgadnięte";
+  return `${tries}. próba`;
+}
+
+function useClock(state: GameState): string {
+  const [now, setNow] = useState(() => Date.now());
+
+  useEffect(() => {
+    if (state.finishedAt) return;
+    const timer = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(timer);
+  }, [state.finishedAt, state.startedAt]);
+
+  if (state.startedAt == null) return "0:00";
+  const end = state.finishedAt ?? now;
+  return formatClock(Math.max(0, Math.floor((end - state.startedAt) / 1000)));
 }
 
 function Badge({ children }: { children: React.ReactNode }) {
@@ -361,14 +479,6 @@ function attemptLabel(state: { stage: 1 | 2 | 3 | "done"; voivodeshipGuesses: un
   if (state.stage === 2) return `${state.powiatGuesses.length}/${ATTEMPT_LIMITS.powiat}`;
   if (state.stage === 3) return `${state.gminaGuesses.length}/${ATTEMPT_LIMITS.gmina}`;
   return "";
-}
-
-function attemptWord(count: number): string {
-  if (count === 1) return "próba";
-  const mod10 = count % 10;
-  const mod100 = count % 100;
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "próby";
-  return "prób";
 }
 
 function Countdown() {

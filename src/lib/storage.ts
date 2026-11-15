@@ -18,6 +18,11 @@ const STREAK_KEY = "wpg-streak-v1";
 const HISTORY_KEY = "wpg-history-v1";
 const DAILY_KEY = "wpg-daily-v1";
 const THEME_KEY = "wpg-theme";
+const DAY_PREFIX = "gminozgadka_day_";
+
+export function dayStorageKey(date: string): string {
+  return `${DAY_PREFIX}${date}`;
+}
 
 export function loadStreak(): Streak {
   const parsed = readJson<Partial<Streak>>(STREAK_KEY);
@@ -47,8 +52,12 @@ export function loadDaily<T>(): T | null {
   return readJson<T>(DAILY_KEY);
 }
 
-export function saveDaily(value: unknown): void {
-  localStorage.setItem(DAILY_KEY, JSON.stringify(value));
+export function loadDay<T>(date: string): T | null {
+  return readJson<T>(dayStorageKey(date));
+}
+
+export function saveDay(date: string, value: unknown): void {
+  localStorage.setItem(dayStorageKey(date), JSON.stringify(value));
 }
 
 export function loadTheme(): "light" | "dark" {

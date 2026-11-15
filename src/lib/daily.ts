@@ -1,4 +1,4 @@
-export const START_DATE = "2026-11-15";
+export const START_DATE = "2026-11-01";
 
 export function warsawDate(date = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", {
@@ -26,6 +26,30 @@ export function daysBetween(startIso: string, endIso: string): number {
 
 export function puzzleNumberFor(date = warsawDate()): number {
   return Math.max(1, daysBetween(START_DATE, date) + 1);
+}
+
+export function formatPuzzleNumber(number: number): string {
+  return String(number).padStart(3, "0");
+}
+
+export function polishDate(isoDate: string): string {
+  const [year, month, day] = isoDate.split("-");
+  return `${day}.${month}.${year}`;
+}
+
+export function polishWeekday(isoDate: string): string {
+  const [year, month, day] = isoDate.split("-").map(Number);
+  return new Intl.DateTimeFormat("pl-PL", { weekday: "long", timeZone: "UTC" }).format(new Date(Date.UTC(year, month - 1, day)));
+}
+
+export function isPlayableDate(isoDate: string, today = warsawDate()): boolean {
+  return isoDate >= START_DATE && isoDate <= today;
+}
+
+export function playableDates(today = warsawDate()): string[] {
+  if (today < START_DATE) return [];
+  const count = daysBetween(START_DATE, today) + 1;
+  return Array.from({ length: count }, (_, index) => addDays(today, -index));
 }
 
 export function yesterday(date = warsawDate()): string {

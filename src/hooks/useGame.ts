@@ -6,34 +6,38 @@ import {
   guessPowiat,
   guessVoivodeship,
   isWin,
-  loadDailyGame,
+  loadDayGame,
   resultRows,
   scoreGame,
   type GameState,
 } from "../lib/game";
-import { loadHistory, loadStreak, rememberDay, saveDaily, settleStreak, type HistoryEntry, type Streak } from "../lib/storage";
+import { warsawDate } from "../lib/daily";
+import { loadHistory, loadStreak, rememberDay, saveDay, settleStreak, type HistoryEntry, type Streak } from "../lib/storage";
 
-export function useGame(mode: "daily" | "test", puzzleId?: string) {
-  const [state, setState] = useState<GameState>(() => (mode === "daily" ? loadDailyGame() : createGame("test", puzzleId)));
+export function useGame(mode: "daily" | "archive" | "test", puzzleId?: string, date?: string) {
+  const [state, setState] = useState<GameState>(() => (mode === "test" ? createGame("test", puzzleId) : loadDayGame(date ?? warsawDate())));
   const [streak, setStreak] = useState<Streak>(() => loadStreak());
   const [history, setHistory] = useState<HistoryEntry[]>(() => loadHistory());
 
   useEffect(() => {
-    if (state.mode === "daily") saveDaily(state);
+    if (state.mode === "test") return;
+    saveDay(state.date, state);
   }, [state]);
 
   useLayoutEffect(() => {
-    if (state.stage !== "done" || state.mode !== "daily") return;
-    const nextStreak = settleStreak(state.date, state.puzzleId, isWin(state));
-    const nextHistory = rememberDay({
-      date: state.date,
-      puzzleNumber: state.puzzleNumber,
-      won: isWin(state),
-      score: scoreGame(state).total,
-      rows: resultRows(state),
-    });
-    setStreak(nextStreak);
-    setHistory(nextHistory);
+    if (state.stage !== "done" || state.mode === "test") return;
+    if (state.mode === "daily" && state.date === warsawDate()) {
+      setStreak(settleStreak(state.date, state.puzzleId, isWin(state)));
+    }
+    setHistory(
+      rememberDay({
+        date: state.date,
+        puzzleNumber: state.puzzleNumber,
+        won: isWin(state),
+        score: scoreGame(state).total,
+        rows: resultRows(state),
+      }),
+    );
   }, [state]);
 
   return {
