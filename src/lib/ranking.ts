@@ -14,11 +14,11 @@ export interface DailyField {
 }
 
 const RANGES: [number, number, string][] = [
-  [0, 200, "0–200"],
-  [201, 400, "201–400"],
-  [401, 600, "401–600"],
-  [601, 800, "601–800"],
-  [801, 1000, "801–1000"],
+  [0, 200, "0-200"],
+  [201, 400, "201-400"],
+  [401, 600, "401-600"],
+  [601, 800, "601-800"],
+  [801, 1000, "801-1000"],
 ];
 
 function hashSeed(puzzleId: string, puzzleNumber: number): number {

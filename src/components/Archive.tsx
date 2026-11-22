@@ -34,8 +34,8 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
       </div>
       <div className="grid grid-cols-3 gap-2">
         <SummaryCard label="Rozegrane" value={String(finished.length)} />
-        <SummaryCard label="Średni wynik" value={average == null ? "—" : `${average} pkt`} />
-        <SummaryCard label="Najlepszy dzień" value={best == null ? "—" : `${best} pkt`} />
+        <SummaryCard label="Średni wynik" value={average == null ? "-" : `${average} pkt`} />
+        <SummaryCard label="Najlepszy dzień" value={best == null ? "-" : `${best} pkt`} />
       </div>
       <div className="flex flex-wrap gap-2">
         <FilterPill active={filter === "all"} onClick={() => setFilter("all")}>
@@ -59,7 +59,7 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
             <button
               type="button"
               onClick={() => onOpen(row.date)}
-              className="grid w-full grid-cols-[2.6rem_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 rounded-2xl border border-stone-200 bg-white px-3 py-3 text-left dark:border-slate-800 dark:bg-slate-900"
+              className="grid w-full grid-cols-[2.6rem_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 rounded-lg border border-stone-200 bg-white px-3 py-3 text-left dark:border-slate-800 dark:bg-slate-900"
             >
               <span className="num text-sm font-bold tracking-wide text-stone-500 dark:text-slate-400">{row.number}</span>
               <span className="min-w-0">
@@ -69,14 +69,14 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
                 </span>
                 <span className="block text-xs capitalize text-stone-500 dark:text-slate-400">{polishWeekday(row.date)}</span>
               </span>
-              <span className="num text-right text-sm font-semibold">{row.score == null ? "—" : `${row.score} pkt`}</span>
+              <span className="num text-right text-sm font-semibold">{row.score == null ? "-" : `${row.score} pkt`}</span>
               <span className="col-span-3 flex justify-end">
                 {row.done ? (
-                  <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-100">
+                  <span className="rounded-md bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-100">
                     ✓ Ukończone
                   </span>
                 ) : (
-                  <span className="rounded-full bg-stone-900 px-3 py-1 text-xs font-semibold text-white dark:bg-slate-100 dark:text-slate-900">
+                  <span className="rounded-md bg-stone-900 px-3 py-1 text-xs font-semibold text-white dark:bg-slate-100 dark:text-slate-900">
                     Zagraj →
                   </span>
                 )}
@@ -113,7 +113,7 @@ function archiveRows(today: string): DayRow[] {
 
 function SummaryCard({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl border border-stone-200 bg-white px-2 py-3 text-center dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-lg border border-stone-200 bg-white px-2 py-3 text-center dark:border-slate-800 dark:bg-slate-900">
       <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-stone-500 dark:text-slate-400">{label}</p>
       <p className="num mt-1 font-display text-lg font-extrabold leading-tight tracking-tight">{value}</p>
     </div>
@@ -125,7 +125,7 @@ function FilterPill({ active, onClick, children }: { active: boolean; onClick: (
     <button
       type="button"
       onClick={onClick}
-      className={`rounded-full px-3 py-2 text-xs font-semibold uppercase tracking-wide ${
+      className={`rounded-md px-3 py-2 text-xs font-semibold uppercase tracking-wide ${
         active
           ? "bg-stone-900 text-white dark:bg-slate-100 dark:text-slate-900"
           : "border border-stone-200 bg-white text-stone-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"

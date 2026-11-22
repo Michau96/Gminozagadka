@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useState } from "react";
 import {
   advance,
   createGame,
+  revealStage,
   guessGmina,
   guessPowiat,
   guessVoivodeship,
@@ -48,5 +49,11 @@ export function useGame(mode: "daily" | "archive" | "test", puzzleId?: string, d
     guessPowiat: (id: string) => setState((current) => guessPowiat(current, id)),
     guessGmina: (name: string) => setState((current) => guessGmina(current, name)),
     advance: useCallback(() => setState((current) => advance(current)), []),
+    revealStage: useCallback(() => setState((current) => revealStage(current)), []),
+    reloadToday: useCallback(() => {
+      setState(loadDayGame(warsawDate()));
+      setStreak(loadStreak());
+      setHistory(loadHistory());
+    }, []),
   };
 }

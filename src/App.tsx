@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Calendar, CircleHelp, Coffee, Moon, Sun, Trophy, X } from "lucide-react";
 import { Archive } from "./components/Archive";
 import { PolandMark } from "./components/cartography";
+import { FeedbackProvider, ReportButton } from "./components/Feedback";
 import { HowToPlay } from "./components/HowToPlay";
 import { Game } from "./components/Game";
 import { ZAGADKI } from "./data/zagadki";
@@ -21,7 +22,9 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#020617" : "#fafaf9");
+    document.querySelectorAll('meta[name="theme-color"]').forEach((tag) => {
+      tag.setAttribute("content", theme === "dark" ? "#121a24" : "#efe6d6");
+    });
     saveTheme(theme);
   }, [theme]);
 
@@ -38,10 +41,11 @@ export default function App() {
   const average = played ? Math.round(history.reduce((sum, entry) => sum + entry.score, 0) / played) : 0;
 
   return (
+    <FeedbackProvider>
     <main className="mx-auto w-full max-w-[540px] px-4 pb-12 pt-5">
       <header className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-center gap-3">
-          <PolandMark className="h-12 w-10 shrink-0 text-[#006837] dark:text-emerald-300" />
+          <PolandMark className="h-11 w-11 shrink-0" />
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">Codzienna zagadka</p>
             <h1 className="font-display mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">Gminozgadka</h1>
@@ -54,7 +58,7 @@ export default function App() {
               setTestId(null);
               setScreen("archive");
             }}
-            className="flex h-11 items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3 text-sm font-semibold dark:border-slate-700 dark:bg-slate-900"
+            className="flex h-11 items-center gap-1.5 rounded-lg border border-stone-300 bg-white/90 px-3 text-sm font-semibold dark:border-slate-600 dark:bg-[rgba(15,23,42,0.88)] dark:text-slate-100"
           >
             <Calendar className="h-4 w-4" />
             Archiwum
@@ -63,7 +67,7 @@ export default function App() {
             type="button"
             aria-label="Jak grać?"
             onClick={() => setHelpOpen(true)}
-            className="grid h-11 w-11 place-items-center rounded-full border border-stone-200 bg-white text-base font-bold dark:border-slate-700 dark:bg-slate-900"
+            className="grid h-11 w-11 place-items-center rounded-lg border border-stone-300 bg-white/90 text-base font-bold dark:border-slate-600 dark:bg-[rgba(15,23,42,0.88)] dark:text-slate-100"
           >
             <CircleHelp className="h-5 w-5" />
           </button>
@@ -71,7 +75,7 @@ export default function App() {
             type="button"
             aria-label="Twoje statystyki"
             onClick={() => setStatsOpen(true)}
-            className="grid h-11 w-11 place-items-center rounded-full border border-stone-200 bg-white dark:border-slate-700 dark:bg-slate-900"
+            className="grid h-11 w-11 place-items-center rounded-lg border border-stone-300 bg-white/90 dark:border-slate-600 dark:bg-[rgba(15,23,42,0.88)] dark:text-slate-100"
           >
             <Trophy className="h-5 w-5" />
           </button>
@@ -79,7 +83,7 @@ export default function App() {
             type="button"
             aria-label={theme === "dark" ? "Włącz tryb jasny" : "Włącz tryb ciemny"}
             onClick={() => setTheme((current) => (current === "dark" ? "light" : "dark"))}
-            className="grid h-11 w-11 place-items-center rounded-full border border-stone-200 bg-white dark:border-slate-700 dark:bg-slate-900"
+            className="grid h-11 w-11 place-items-center rounded-lg border border-stone-300 bg-white/90 dark:border-slate-600 dark:bg-[rgba(15,23,42,0.88)] dark:text-slate-100"
           >
             {theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
@@ -119,11 +123,14 @@ export default function App() {
         <p className="text-center text-xs leading-relaxed text-stone-400 dark:text-slate-500">
           Wskaźniki są poglądowe i zbliżone do danych GUS. Odległości liczy wzór haversine, a nowa zagadka startuje o północy czasu Europe/Warsaw.
         </p>
+        <div className="mt-4 flex justify-center">
+          <ReportButton />
+        </div>
         <a
           href="https://buycoffee.to/michal-bogacz"
           target="_blank"
           rel="noopener noreferrer"
-          className="mx-auto mt-4 inline-flex items-center gap-1.5 rounded-full border border-neutral-200/70 bg-black/[0.03] px-3.5 py-1.5 text-xs text-neutral-500 transition-colors hover:border-neutral-300 hover:text-neutral-800 dark:border-neutral-800 dark:bg-white/[0.04] dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200"
+          className="mx-auto mt-4 inline-flex items-center gap-1.5 rounded-md border border-neutral-300/80 bg-black/[0.03] px-3.5 py-1.5 text-xs text-neutral-500 transition-colors hover:border-neutral-400 hover:text-neutral-800 dark:border-neutral-700 dark:bg-white/[0.04] dark:text-neutral-400 dark:hover:border-neutral-500 dark:hover:text-neutral-200"
         >
           <Coffee className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           Podoba Ci się Gminozgadka? Kup mi kawę!
@@ -144,7 +151,7 @@ export default function App() {
         <Modal title="Twoje statystyki" onClose={() => setStatsOpen(false)}>
           <dl className="grid grid-cols-2 gap-3">
             <Stat label="Rozegrane gry" value={String(played)} />
-            <Stat label="Średni wynik" value={played ? String(average) : "—"} />
+            <Stat label="Średni wynik" value={played ? String(average) : "-"} />
             <Stat label="Aktualna seria" value={String(streak.count)} />
             <Stat label="Najlepsza seria" value={String(streak.best)} />
           </dl>
@@ -154,12 +161,13 @@ export default function App() {
         </Modal>
       )}
     </main>
+    </FeedbackProvider>
   );
 }
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl bg-stone-50 px-3 py-3 dark:bg-slate-800">
+    <div className="rounded-lg bg-stone-50 px-3 py-3 dark:bg-slate-800">
       <dt className="text-xs text-stone-500 dark:text-slate-400">{label}</dt>
       <dd className="num mt-1 font-display text-2xl font-extrabold tracking-tight">{value}</dd>
     </div>
@@ -181,12 +189,12 @@ function Modal({ title, onClose, children }: { title: string; onClose: () => voi
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="max-h-[85vh] w-full max-w-[540px] overflow-y-auto rounded-3xl bg-white p-5 shadow-card dark:bg-slate-900"
+        className="sheet max-h-[85vh] w-full max-w-[540px] overflow-y-auto p-5"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="mb-4 flex items-start justify-between gap-3">
           <h2 className="font-display text-xl font-extrabold tracking-tight">{title}</h2>
-          <button type="button" aria-label="Zamknij" onClick={onClose} className="grid h-10 w-10 place-items-center rounded-full bg-stone-100 dark:bg-slate-800">
+          <button type="button" aria-label="Zamknij" onClick={onClose} className="grid h-10 w-10 place-items-center rounded-md border border-stone-300 bg-stone-100 dark:border-slate-600 dark:bg-slate-800">
             <X className="h-5 w-5" />
           </button>
         </div>

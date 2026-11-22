@@ -36,5 +36,5 @@ export function gradedHints(puzzle: { id: string; gmina: string; hints: readonly
   const wiki = wikiForPuzzle(puzzle.id);
   if (!wiki?.hint) return [...puzzle.hints];
   const hint = wiki.hint.replace(new RegExp(puzzle.gmina.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "giu"), "ta gmina");
-  return [puzzle.hints[0], hint, puzzle.hints[2] ?? puzzle.hints[puzzle.hints.length - 1]];
+  return [puzzle.hints[0], hint, puzzle.hints[2] ?? puzzle.hints[puzzle.hints.length - 1]].map((line) => line.replace(/[—–]/g, "-"));
 }

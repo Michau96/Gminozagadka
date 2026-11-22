@@ -22,22 +22,22 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
   const hints = gradedHints(puzzle);
 
   return (
-    <section className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+    <section className="sheet p-4 sm:p-5">
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-slate-400">
         Profil szukanej lokalizacji
       </p>
       <div className="mt-3 grid grid-cols-2 gap-2">
-        <article className="rounded-2xl bg-gradient-to-br from-stone-100 to-stone-50 px-3 py-3 text-stone-900 dark:from-slate-800 dark:to-slate-900 dark:text-slate-100">
+        <article className="rounded-lg bg-gradient-to-br from-stone-100 to-stone-50 px-3 py-3 text-stone-900 dark:from-slate-800 dark:to-slate-900 dark:text-slate-100">
           <PeopleMark />
           <p className="mt-2 text-sm font-semibold leading-snug">{puzzle.sizeLabel}</p>
           <p className="num mt-1 text-xs font-medium text-stone-600 dark:text-slate-300">{people} mieszk.</p>
         </article>
-        <article className={`rounded-2xl px-3 py-3 ${TONE_CLASS[toneFor(puzzle.characterIcon)]}`}>
+        <article className={`rounded-lg px-3 py-3 ${TONE_CLASS[toneFor(puzzle.characterIcon)]}`}>
           <CharacterGlyph icon={puzzle.characterIcon} />
           <p className="mt-2 text-sm font-semibold leading-snug">{puzzle.character}</p>
         </article>
       </div>
-      <div className="mt-3 rounded-2xl bg-stone-50 px-3 py-3 dark:bg-slate-800/80">
+      <div className="mt-3 rounded-lg bg-stone-50 px-3 py-3 dark:bg-slate-800/80">
         <div className="flex items-baseline justify-between gap-3">
           <p className="text-[11px] font-semibold uppercase tracking-wide text-stone-500 dark:text-slate-400">Budżet</p>
           <p className="text-sm font-semibold">
@@ -60,7 +60,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
           return (
             <p
               key={hint}
-              className={`rounded-2xl px-3 py-3 text-sm leading-relaxed ${
+              className={`rounded-lg px-3 py-3 text-sm leading-relaxed ${
                 fresh
                   ? "trop-in bg-amber-50 font-medium text-amber-950 ring-1 ring-amber-300 dark:bg-amber-950/40 dark:text-amber-50 dark:ring-amber-700"
                   : "bg-stone-50 dark:bg-slate-800/80"
@@ -72,7 +72,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
           );
         })}
         {revealed < hints.length && (
-          <p className="rounded-2xl border border-dashed border-stone-300 px-3 py-3 text-sm text-stone-500 dark:border-slate-700 dark:text-slate-400">
+          <p className="rounded-lg border border-dashed border-stone-300 px-3 py-3 text-sm text-stone-500 dark:border-slate-700 dark:text-slate-400">
             Kolejny trop odsłoni się po pudle albo przy zmianie etapu.
           </p>
         )}

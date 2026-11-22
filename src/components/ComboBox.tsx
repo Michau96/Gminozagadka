@@ -49,11 +49,11 @@ export function ComboBox({ label, placeholder, options, disabledIds = [], disabl
               setOpen(false);
             }
           }}
-          className="h-12 w-full rounded-2xl border border-stone-200 bg-white pl-11 pr-4 text-base outline-none ring-stone-900 placeholder:text-stone-400 focus:ring-2 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900 dark:ring-slate-100"
+          className="h-12 w-full rounded-lg border border-stone-200 bg-white pl-11 pr-4 text-base outline-none ring-stone-900 placeholder:text-stone-400 focus:ring-2 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900 dark:ring-slate-100"
         />
       </div>
       {open && !disabled && (
-        <ul className="mt-2 max-h-64 space-y-1 overflow-auto rounded-2xl border border-stone-200 bg-white p-1 shadow-card dark:border-slate-700 dark:bg-slate-900">
+        <ul className="mt-2 max-h-64 space-y-1 overflow-auto rounded-lg border border-stone-200 bg-white p-1 shadow-[3px_3px_0_0_rgba(68,64,60,0.08)] dark:border-slate-700 dark:bg-slate-900">
           {filtered.length === 0 && <li className="px-3 py-3 text-sm text-stone-500">Brak wyników</li>}
           {filtered.map((option) => (
             <li key={option.id}>

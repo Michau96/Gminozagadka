@@ -49,7 +49,7 @@ export function PolandMap({ guesses, targetId, revealTarget, disabled, onSelect 
           );
         })}
       </svg>
-      <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-wide text-stone-500 dark:text-slate-400">
+      <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-wide text-stone-600 dark:text-slate-300">
         <span>Daleko</span>
         <span
           className="h-2 flex-1 rounded-full"

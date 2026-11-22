@@ -15,7 +15,7 @@ const FAQ = [
   {
     question: "Co się stanie, jeśli skończą mi się próby w danym etapie?",
     answer:
-      "Gra nie przerywa rozgrywki. Za nieodgadnięty etap dostajesz 0 punktów, odsłania się poprawna odpowiedź i możesz walczyć o punkty w kolejnym kroku.",
+      "W województwie i powiecie jest 5 punktowanych prób. Po piątym pudle etap się nie zamyka: nad mapą pojawia się baner. Możesz zgadywać dalej albo odsłonić odpowiedź. Od 6. próby, i po odsłonięciu, za ten etap jest 0 pkt. W gminie masz 2 próby.",
   },
   {
     question: "Kiedy pojawia się nowa zagadka i jak działa Seria (Streak)?",
@@ -32,7 +32,34 @@ const FAQ = [
     answer:
       "Twój wynik punktowy porównywany jest z rozkładem wyników innych graczy dla danej zagadki, uwzględniając poziom trudności konkretnej gminy.",
   },
-] as const;
+  {
+    question: "Kto jest twórcą gry?",
+    answer:
+      "Gminozgadka to niezależny projekt tworzony hobbystycznie po godzinach przez jedną osobę. Robię to z pasji do geografii, danych i codziennych łamigłówek przeglądarkowych.",
+  },
+  {
+    question: "Czy gra jest darmowa?",
+    answer:
+      "Tak. Gra jest i pozostanie w 100% darmowa dla każdego. Bez płatnych blokad, subskrypcji i irytujących reklam zasłaniających ekran. Wszystkie koszty utrzymania domeny i infrastruktury pokrywam samodzielnie.",
+  },
+  {
+    question: "Czy mogę wesprzeć twórcę?",
+    answer: (
+      <>
+        Jeśli codzienne zgadywanie gmin sprawia Ci frajdę i chcesz dorzucić dobrowolną cegiełkę do utrzymania oraz rozwoju projektu, możesz postawić mi wirtualną kawę na profilu:{" "}
+        <a
+          href="https://buycoffee.to/michal-bogacz"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-[#006837] underline underline-offset-2 hover:text-[#00512c] dark:text-emerald-300 dark:hover:text-emerald-200"
+        >
+          BuyCoffee (buycoffee.to/michal-bogacz)
+        </a>
+        . Z góry ogromnie dziękuję za każde wsparcie i pomoc w rozwijaniu gry! ☕
+      </>
+    ),
+  },
+];
 
 export function HowToPlay({ welcome, onClose }: { welcome: boolean; onClose: () => void }) {
   const [tab, setTab] = useState<"play" | "faq">("play");
@@ -52,18 +79,18 @@ export function HowToPlay({ welcome, onClose }: { welcome: boolean; onClose: () 
         role="dialog"
         aria-modal="true"
         aria-labelledby="howto-title"
-        className="flex max-h-[85vh] w-full max-w-[540px] flex-col overflow-hidden rounded-3xl bg-white shadow-card dark:bg-slate-900"
+        className="sheet flex max-h-[85vh] w-full max-w-[540px] flex-col overflow-hidden"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3 px-5 pb-3 pt-5">
           <h2 id="howto-title" className="font-display text-xl font-extrabold tracking-tight">
             Jak grać?
           </h2>
-          <button type="button" aria-label="Zamknij" onClick={onClose} className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-stone-100 dark:bg-slate-800">
+          <button type="button" aria-label="Zamknij" onClick={onClose} className="grid h-10 w-10 shrink-0 place-items-center rounded-md border border-stone-300 bg-stone-100 dark:border-slate-600 dark:bg-slate-800">
             <X className="h-5 w-5" />
           </button>
         </div>
-        <div className="mx-5 mb-3 grid grid-cols-2 gap-1 rounded-full bg-stone-100 p-1 dark:bg-slate-800" role="tablist">
+        <div className="mx-5 mb-3 grid grid-cols-2 gap-1 rounded-lg border border-stone-200 bg-stone-100 p-1 dark:border-slate-700 dark:bg-slate-800" role="tablist">
           <TabButton active={tab === "play"} onClick={() => setTab("play")}>
             Jak grać?
           </TabButton>
@@ -79,7 +106,7 @@ export function HowToPlay({ welcome, onClose }: { welcome: boolean; onClose: () 
             <button
               type="button"
               onClick={onClose}
-              className="flex h-12 w-full items-center justify-center rounded-2xl bg-[#006837] text-base font-semibold text-white"
+              className="flex h-12 w-full items-center justify-center rounded-lg bg-[#006837] text-base font-semibold text-white"
             >
               Zaczynamy! 🗺️
             </button>
@@ -97,18 +124,18 @@ function Guide() {
         Codziennie o północy pojawia się jedna tajemnicza gmina w Polsce. Namierz ją w 3 krokach: Województwo, Powiat, Gmina.
       </Block>
       <Block icon={<Flame className="h-5 w-5" />} title="Korzystaj z tropów i mapy">
-        Na start widzisz profil gminy (wielkość, charakter, zamożność) i jedną wskazówkę. Pudło odblokowuje kolejny trop. Obszary na mapie zmieniają kolor w skali ciepło–zimno: im bardziej czerwono, tym bliżej celu. Widać też dystans w km i kierunek.
+        Na start widzisz profil gminy (wielkość, charakter, zamożność) i jedną wskazówkę. Pudło odblokowuje kolejny trop. Obszary na mapie zmieniają kolor w skali ciepło-zimno: im bardziej czerwono, tym bliżej celu. Widać też dystans w km i kierunek.
       </Block>
       <Block icon={<Compass className="h-5 w-5" />} title="System punktacji (max 1000 pkt)">
         <p>
-          <strong>850 pkt za celność.</strong> Im mniej prób w etapie, tym więcej punktów. Nieodgadnięty etap daje 0 pkt. Mapa pokazuje, jak blisko był strzał.
+          <strong>850 pkt za celność.</strong> Województwo (max 250) i powiat (max 350) mają po 5 punktowanych prób. Pierwsze trafienie daje pełną pulę. Kolejne ma niższą bazę i dolicza bonus za bliskość wcześniejszych pudeł. Od 6. próby etap jest za 0 pkt. Gmina: 250 albo 150 pkt, dwie próby.
         </p>
         <p className="mt-2">
           <strong>150 pkt za tempo.</strong> Po odgadnięciu gminy wynik poniżej 30 sekund daje pełny bonus ⚡.
         </p>
       </Block>
       <Block icon={<Rows3 className="h-5 w-5" />} title="Przykład wyniku">
-        <p className="rounded-2xl bg-white/80 px-3 py-2 text-xs font-semibold leading-relaxed dark:bg-slate-950/40">
+        <p className="rounded-lg bg-white/80 px-3 py-2 text-xs font-semibold leading-relaxed dark:bg-slate-950/40">
           Województwo: 1. próba ✅ · Powiat: 2. próba (błąd 28 km) 🔥 · Gmina: 1. próba ✅
         </p>
       </Block>
@@ -131,7 +158,7 @@ function Faq({ open, onToggle }: { open: number | null; onToggle: (index: number
             >
               {item.question}
               <span className="num text-stone-400" aria-hidden="true">
-                {expanded ? "–" : "+"}
+                {expanded ? "-" : "+"}
               </span>
             </button>
             {expanded && <p className="pb-3 text-sm leading-relaxed text-stone-600 dark:text-slate-300">{item.answer}</p>}
@@ -144,7 +171,7 @@ function Faq({ open, onToggle }: { open: number | null; onToggle: (index: number
 
 function Block({ icon, title, children }: { icon: ReactNode; title: string; children: ReactNode }) {
   return (
-    <section className="flex gap-3 rounded-2xl bg-stone-50 p-3 dark:bg-slate-800">
+    <section className="flex gap-3 rounded-lg bg-stone-50 p-3 dark:bg-slate-800">
       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#006837] text-white">{icon}</span>
       <div className="min-w-0 text-sm leading-relaxed">
         <h3 className="font-semibold">{title}</h3>
@@ -161,7 +188,7 @@ function TabButton({ active, onClick, children }: { active: boolean; onClick: ()
       role="tab"
       aria-selected={active}
       onClick={onClick}
-      className={`h-10 rounded-full text-sm font-semibold ${active ? "bg-white text-stone-900 shadow-sm dark:bg-slate-950 dark:text-slate-100" : "text-stone-500 dark:text-slate-400"}`}
+      className={`h-10 rounded-md text-sm font-semibold ${active ? "border border-stone-300 bg-white text-stone-900 dark:border-slate-600 dark:bg-slate-950 dark:text-slate-100" : "text-stone-500 dark:text-slate-400"}`}
     >
       {children}
     </button>

@@ -1,4 +1,4 @@
-import { MAP_VIEWBOX, VOIVODESHIP_PATHS } from "../data/mapPaths";
+import { VOIVODESHIP_PATHS } from "../data/mapPaths";
 import type { Stage } from "../lib/game";
 
 const WEST = 14.12;
@@ -8,15 +8,19 @@ const SOUTH = 49.0;
 
 export function PolandMark({ className }: { className?: string }) {
   return (
-    <svg viewBox={MAP_VIEWBOX} className={className} aria-hidden="true">
-      {Object.entries(VOIVODESHIP_PATHS).map(([id, d]) => (
-        <path key={id} d={d} fill="currentColor" />
-      ))}
-      <g transform="translate(292 268) scale(7.2)" fill="#dc2626">
-        <path
-          fillRule="evenodd"
-          d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.2A2.2 2.2 0 1 1 12 6.8a2.2 2.2 0 0 1 0 4.4z"
-        />
+    <svg viewBox="0 0 64 64" className={`survey-mark ${className ?? ""}`} aria-hidden="true">
+      <defs>
+        <linearGradient id="survey-mark-fill" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#059669" />
+          <stop offset="1" stopColor="#006837" />
+        </linearGradient>
+      </defs>
+      <rect width="64" height="64" rx="6" fill="url(#survey-mark-fill)" />
+      <path d="M32 4v14M9 55l13.2-11.4M55 55 41.6 43.4" fill="none" stroke="#f8fafc" strokeWidth="1.8" strokeLinecap="square" />
+      <g className="mark-sight" fill="none" stroke="#ffffff" strokeWidth="1.8">
+        <circle cx="32" cy="32" r="11" />
+        <path d="M32 16v6M32 42v6M16 32h6M42 32h6" strokeLinecap="square" />
+        <circle cx="32" cy="32" r="2.3" fill="#ffffff" stroke="none" />
       </g>
     </svg>
   );
@@ -58,7 +62,7 @@ export function PlaceOnMap({ voivodeshipId, lat, lng, label }: { voivodeshipId: 
   const pad = 28;
   const view = `${bounds.minX - pad} ${bounds.minY - pad} ${bounds.width + pad * 2} ${bounds.height + pad * 2}`;
   return (
-    <figure className="overflow-hidden rounded-2xl bg-[#e7f2ea] dark:bg-emerald-950/40">
+    <figure className="overflow-hidden rounded-lg bg-[#e7f2ea] dark:bg-emerald-950/40">
       <svg viewBox={view} className="mx-auto h-44 w-full" role="img" aria-label={`Położenie: ${label}`}>
         <path d={d} fill="#006837" />
         <g transform={`translate(${pin.x} ${pin.y})`}>
@@ -102,7 +106,7 @@ export function StageFunnel({
         return (
           <li key={item.step} className="min-w-0">
             {status === "active" && (
-              <div className="step-live relative rounded-xl border border-[#006837]/30 bg-white px-2 py-2 text-center dark:bg-slate-900">
+              <div className="step-live relative rounded-md border border-[#006837]/30 bg-white px-2 py-2 text-center dark:bg-slate-900">
                 <span className="step-ring" />
                 <span className="block text-[10px] font-bold uppercase tracking-wide text-[#006837]">{item.step}</span>
                 <span className="block truncate text-xs font-semibold">{item.title}</span>
@@ -110,12 +114,12 @@ export function StageFunnel({
             )}
             {status === "done" && <LocalitySign mini name={item.name} />}
             {status === "missed" && (
-              <div className="rounded-xl border border-dashed border-stone-300 px-2 py-2 text-center dark:border-slate-600">
+              <div className="rounded-md border border-dashed border-stone-300 px-2 py-2 text-center dark:border-slate-600">
                 <span className="block truncate text-xs font-semibold text-stone-500 dark:text-slate-400">{item.name}</span>
               </div>
             )}
             {status === "wait" && (
-              <div className="rounded-xl bg-stone-100 px-2 py-2 text-center text-stone-400 dark:bg-slate-800 dark:text-slate-500">
+              <div className="rounded-md bg-stone-100 px-2 py-2 text-center text-stone-400 dark:bg-slate-800 dark:text-slate-500">
                 <span className="block text-[10px] font-bold uppercase tracking-wide">{item.step}</span>
                 <span className="block truncate text-xs font-semibold">{item.title}</span>
               </div>

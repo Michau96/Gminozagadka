@@ -39,17 +39,17 @@ export interface GameState {
   finishedAt: number | null;
 }
 
-const LIMITS = { voivodeship: 3, powiat: 4, gmina: 2 } as const;
+const LIMITS = { voivodeship: 5, powiat: 5, gmina: 2 } as const;
 
-const STAGE_POINTS = {
-  voivodeship: [250, 175, 100],
-  powiat: [350, 275, 200, 125],
-  gmina: [250, 150],
-} as const;
+const VOIVODESHIP_BASE = [250, 175, 125, 80, 40] as const;
+const POWIAT_BASE = [350, 250, 180, 115, 60] as const;
+const VOIVODESHIP_CLOSE = [0, 35, 30, 25, 20] as const;
+const POWIAT_CLOSE = [0, 45, 40, 35, 30] as const;
+const GMINA_POINTS = [250, 150] as const;
 
-export const VOIVODESHIP_MAX = STAGE_POINTS.voivodeship[0];
-export const POWIAT_MAX = STAGE_POINTS.powiat[0];
-export const GMINA_MAX = STAGE_POINTS.gmina[0];
+export const VOIVODESHIP_MAX = VOIVODESHIP_BASE[0];
+export const POWIAT_MAX = POWIAT_BASE[0];
+export const GMINA_MAX = GMINA_POINTS[0];
 export const ACCURACY_MAX = VOIVODESHIP_MAX + POWIAT_MAX + GMINA_MAX;
 export const TIME_MAX = 150;
 export const MAX_SCORE = ACCURACY_MAX + TIME_MAX;
@@ -81,15 +81,67 @@ function pointsFor(count: number, solved: boolean, table: readonly number[]): nu
   return table[count - 1] ?? 0;
 }
 
+function voivodeshipCloseness(distance: number, neighbor: boolean): number {
+  if (neighbor || distance < 150) return 1;
+  if (distance < 300) return 0.5;
+  return 0;
+}
+
+function powiatCloseness(distance: number): number {
+  if (distance < 40) return 1;
+  if (distance < 80) return 0.7;
+  if (distance < 150) return 0.3;
+  return 0;
+}
+
+function scoredWithCloseness(
+  solved: boolean,
+  tries: number,
+  bases: readonly number[],
+  caps: readonly number[],
+  closeness: number[],
+): number {
+  if (!solved || tries < 1 || tries > bases.length) return 0;
+  const base = bases[tries - 1] ?? 0;
+  if (closeness.length === 0) return base;
+  const cap = caps[tries - 1] ?? 0;
+  const ratio = closeness.reduce((sum, value) => sum + value, 0) / closeness.length;
+  return base + Math.round(ratio * cap);
+}
+
+function scoreVoivodeship(state: GameState, locked: boolean): number {
+  if (!locked) return 0;
+  const puzzle = puzzleById(state.puzzleId);
+  const neighbors = VOIVODESHIP_BY_ID[puzzle.voivodeshipId]?.neighbors ?? [];
+  const misses = state.voivodeshipGuesses.filter((guess) => !guess.correct);
+  return scoredWithCloseness(
+    state.voivodeshipSolved,
+    state.voivodeshipGuesses.length,
+    VOIVODESHIP_BASE,
+    VOIVODESHIP_CLOSE,
+    misses.map((guess) => voivodeshipCloseness(guess.distance, neighbors.includes(guess.id))),
+  );
+}
+
+function scorePowiat(state: GameState, locked: boolean): number {
+  if (!locked) return 0;
+  const misses = state.powiatGuesses.filter((guess) => !guess.correct);
+  return scoredWithCloseness(
+    state.powiatSolved,
+    state.powiatGuesses.length,
+    POWIAT_BASE,
+    POWIAT_CLOSE,
+    misses.map((guess) => powiatCloseness(guess.distance)),
+  );
+}
+
 export function scoreGame(state: GameState): ScoreBreakdown {
   const voivodeshipLocked = state.stage !== 1 || state.review;
   const powiatLocked = state.stage === 3 || state.stage === "done" || (state.stage === 2 && state.review);
   const gminaLocked = state.stage === "done";
-  const voivodeship = voivodeshipLocked
-    ? pointsFor(state.voivodeshipGuesses.length, state.voivodeshipSolved, STAGE_POINTS.voivodeship)
-    : 0;
-  const powiat = powiatLocked ? pointsFor(state.powiatGuesses.length, state.powiatSolved, STAGE_POINTS.powiat) : 0;
-  const gmina = gminaLocked ? pointsFor(state.gminaGuesses.length, state.gminaSolved, STAGE_POINTS.gmina) : 0;
+  const voivodeship = scoreVoivodeship(state, voivodeshipLocked);
+  const powiat = scorePowiat(state, powiatLocked);
+  const gmina = gminaLocked ? pointsFor(state.gminaGuesses.length, state.gminaSolved, GMINA_POINTS) : 0;
   const timeSeconds = elapsedSeconds(state);
   const bonus =
     state.stage === "done" && timeSeconds != null ? timeBonus(timeSeconds, state.gminaSolved) : { points: 0, label: null };
@@ -236,7 +288,7 @@ export function guessVoivodeship(state: GameState, id: string): GameState {
     ...state,
     voivodeshipGuesses: guesses,
     voivodeshipSolved: correct,
-    review: correct || guesses.length >= LIMITS.voivodeship,
+    review: correct,
   };
 }
 
@@ -261,7 +313,7 @@ export function guessPowiat(state: GameState, id: string): GameState {
     ...state,
     powiatGuesses: guesses,
     powiatSolved: correct,
-    review: correct || guesses.length >= LIMITS.powiat,
+    review: correct,
   };
 }
 
@@ -279,6 +331,17 @@ export function guessGmina(state: GameState, name: string): GameState {
     stage: done ? "done" : state.stage,
     finishedAt: done ? Date.now() : state.finishedAt,
   };
+}
+
+export function revealStage(state: GameState): GameState {
+  if (state.review) return state;
+  if (state.stage === 1 && !state.voivodeshipSolved && state.voivodeshipGuesses.length >= LIMITS.voivodeship) {
+    return { ...state, review: true };
+  }
+  if (state.stage === 2 && !state.powiatSolved && state.powiatGuesses.length >= LIMITS.powiat) {
+    return { ...state, review: true };
+  }
+  return state;
 }
 
 export function advance(state: GameState): GameState {
@@ -335,7 +398,7 @@ export function shareText(state: GameState, streak: number): string {
     voivodeship,
     powiat,
     gmina,
-    `Wynik: ${score.total}/${score.max} pkt · Czas: ${score.timeSeconds == null ? "—" : formatClock(score.timeSeconds)}`,
+    `Wynik: ${score.total}/${score.max} pkt · Czas: ${score.timeSeconds == null ? "-" : formatClock(score.timeSeconds)}`,
     `Seria: ${streak}`,
     "Zagraj na: gminozgadka.pl",
   ].join("\n");
