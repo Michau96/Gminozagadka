@@ -1,17 +1,20 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Calendar, CircleHelp, Moon, Sun, Trophy, X } from "lucide-react";
+import { Calendar, CircleHelp, Coffee, Moon, Sun, Trophy, X } from "lucide-react";
 import { Archive } from "./components/Archive";
+import { PolandMark } from "./components/cartography";
+import { HowToPlay } from "./components/HowToPlay";
 import { Game } from "./components/Game";
 import { ZAGADKI } from "./data/zagadki";
 import { warsawDate } from "./lib/daily";
-import { loadHistory, loadStreak, loadTheme, saveTheme } from "./lib/storage";
+import { loadHelpSeen, loadHistory, loadStreak, loadTheme, saveHelpSeen, saveTheme } from "./lib/storage";
 
 const devMode = new URLSearchParams(window.location.search).get("dev") === "1";
 
 export default function App() {
   const [theme, setTheme] = useState<"light" | "dark">(loadTheme);
   const [testId, setTestId] = useState<string | null>(null);
-  const [helpOpen, setHelpOpen] = useState(false);
+  const [helpOpen, setHelpOpen] = useState(() => !loadHelpSeen());
+  const [welcome, setWelcome] = useState(() => !loadHelpSeen());
   const [statsOpen, setStatsOpen] = useState(false);
   const [screen, setScreen] = useState<"play" | "archive">("play");
   const [archiveDate, setArchiveDate] = useState<string | null>(null);
@@ -37,9 +40,12 @@ export default function App() {
   return (
     <main className="mx-auto w-full max-w-[540px] px-4 pb-12 pt-5">
       <header className="mb-5 flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">Codzienna zagadka</p>
-          <h1 className="font-display mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">Gminozgadka</h1>
+        <div className="flex items-center gap-3">
+          <PolandMark className="h-12 w-10 shrink-0 text-[#006837] dark:text-emerald-300" />
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">Codzienna zagadka</p>
+            <h1 className="font-display mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">Gminozgadka</h1>
+          </div>
         </div>
         <div className="flex flex-wrap items-center justify-end gap-2">
           <button
@@ -109,19 +115,30 @@ export default function App() {
       ) : (
         <Game key="daily" mode="daily" />
       )}
-      <p className="mt-6 text-center text-xs leading-relaxed text-stone-400 dark:text-slate-500">
-        Wskaźniki są poglądowe i zbliżone do danych GUS. Odległości liczy wzór haversine, a nowa zagadka startuje o północy czasu Europe/Warsaw.
-      </p>
+      <footer className="mt-8 border-t border-stone-200/80 pt-5 text-center dark:border-slate-800">
+        <p className="text-center text-xs leading-relaxed text-stone-400 dark:text-slate-500">
+          Wskaźniki są poglądowe i zbliżone do danych GUS. Odległości liczy wzór haversine, a nowa zagadka startuje o północy czasu Europe/Warsaw.
+        </p>
+        <a
+          href="https://buycoffee.to/michal-bogacz"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mx-auto mt-4 inline-flex items-center gap-1.5 rounded-full border border-neutral-200/70 bg-black/[0.03] px-3.5 py-1.5 text-xs text-neutral-500 transition-colors hover:border-neutral-300 hover:text-neutral-800 dark:border-neutral-800 dark:bg-white/[0.04] dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200"
+        >
+          <Coffee className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+          Podoba Ci się Gminozgadka? Kup mi kawę!
+        </a>
+      </footer>
 
       {helpOpen && (
-        <Modal title="Jak grać?" onClose={() => setHelpOpen(false)}>
-          <ol className="space-y-3 text-sm leading-relaxed text-stone-700 dark:text-slate-200">
-            <li>1. Trzy etapy jednego dnia: województwo (3 próby), powiat (4 próby) i gmina wybrana z czterech prawdziwych opcji (2 próby).</li>
-            <li>2. Pudło odblokowuje kolejny trop. Mapa i pasek ciepła pokazują, jak blisko jesteś celu.</li>
-            <li>3. Maksymalnie 1000 pkt: do 850 za celność i do 150 bonusu za czas, jeśli odgadniesz gminę.</li>
-            <li>4. Pudło blisko celu w województwie i powiecie dokłada premię do punktów za próbę. Sąsiednie województwo albo krótki dystans jest warte więcej niż strzał na drugi koniec mapy.</li>
-          </ol>
-        </Modal>
+        <HowToPlay
+          welcome={welcome}
+          onClose={() => {
+            saveHelpSeen();
+            setWelcome(false);
+            setHelpOpen(false);
+          }}
+        />
       )}
       {statsOpen && streak && (
         <Modal title="Twoje statystyki" onClose={() => setStatsOpen(false)}>

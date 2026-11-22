@@ -1,6 +1,6 @@
 import { POWIAT_BY_ID } from "../data/powiaty";
-import { puzzleById, type Puzzle, ZAGADKI } from "../data/zagadki";
 import { VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
+import { puzzleById, type Puzzle, ZAGADKI } from "../data/zagadki";
 import { formatPuzzleNumber, isPlayableDate, polishDate, puzzleNumberFor, seededShuffle, warsawDate } from "./daily";
 import { compassLabel, haversineKm } from "./geo";
 import { loadDaily, loadDay, saveDay } from "./storage";
@@ -41,11 +41,15 @@ export interface GameState {
 
 const LIMITS = { voivodeship: 3, powiat: 4, gmina: 2 } as const;
 
-const GMINA_POINTS = [250, 150] as const;
+const STAGE_POINTS = {
+  voivodeship: [250, 175, 100],
+  powiat: [350, 275, 200, 125],
+  gmina: [250, 150],
+} as const;
 
-export const VOIVODESHIP_MAX = 250;
-export const POWIAT_MAX = 350;
-export const GMINA_MAX = GMINA_POINTS[0];
+export const VOIVODESHIP_MAX = STAGE_POINTS.voivodeship[0];
+export const POWIAT_MAX = STAGE_POINTS.powiat[0];
+export const GMINA_MAX = STAGE_POINTS.gmina[0];
 export const ACCURACY_MAX = VOIVODESHIP_MAX + POWIAT_MAX + GMINA_MAX;
 export const TIME_MAX = 150;
 export const MAX_SCORE = ACCURACY_MAX + TIME_MAX;
@@ -55,12 +59,8 @@ export interface ScoreBreakdown {
   max: number;
   voivodeship: number;
   voivodeshipMax: number;
-  voivodeshipNote: string;
-  voivodeshipFormula: string;
   powiat: number;
   powiatMax: number;
-  powiatNote: string;
-  powiatFormula: string;
   gmina: number;
   gminaMax: number;
   voivodeshipTries: number;
@@ -76,97 +76,20 @@ export interface ScoreBreakdown {
   clicks: number;
 }
 
-interface StagePoints {
-  total: number;
-  note: string;
-  formula: string;
-}
-
 function pointsFor(count: number, solved: boolean, table: readonly number[]): number {
   if (!solved || count < 1) return 0;
   return table[count - 1] ?? 0;
-}
-
-function kmLabel(distance: number): string {
-  return `${Math.round(distance)} km`;
-}
-
-function voivodeshipCloseness(distance: number, neighbor: boolean, full: number): number {
-  if (neighbor || distance < 150) return full;
-  if (distance < 300) return Math.round(full / 2);
-  return 0;
-}
-
-function scoreVoivodeship(state: GameState, locked: boolean): StagePoints {
-  if (!locked) return { total: 0, note: "", formula: `0 / ${VOIVODESHIP_MAX} pkt` };
-  const puzzle = puzzleById(state.puzzleId);
-  const neighbors = VOIVODESHIP_BY_ID[puzzle.voivodeshipId]?.neighbors ?? [];
-  const misses = state.voivodeshipGuesses.filter((guess) => !guess.correct);
-  const award = (distance: number, id: string, full: number) => voivodeshipCloseness(distance, neighbors.includes(id), full);
-  if (state.voivodeshipSolved && misses.length === 0) {
-    return { total: 250, note: "", formula: `250 / ${VOIVODESHIP_MAX} pkt` };
-  }
-  if (state.voivodeshipSolved && misses.length === 1) {
-    const bonus = award(misses[0].distance, misses[0].id, 50);
-    return { total: 150 + bonus, note: `1. strzał ${kmLabel(misses[0].distance)}`, formula: `150 + ${bonus} pkt` };
-  }
-  if (state.voivodeshipSolved && misses.length >= 2) {
-    const bonuses = misses.slice(0, 2).map((guess) => award(guess.distance, guess.id, 50));
-    const bonus = Math.round(bonuses.reduce((sum, value) => sum + value, 0) / bonuses.length);
-    const average = misses.slice(0, 2).reduce((sum, guess) => sum + guess.distance, 0) / 2;
-    return { total: 75 + bonus, note: `śr. błąd ${kmLabel(average)}`, formula: `75 + ${bonus} pkt` };
-  }
-  if (misses.length === 0) return { total: 0, note: "", formula: `0 / ${VOIVODESHIP_MAX} pkt` };
-  const best = misses.reduce((chosen, guess) => {
-    const chosenAward = award(chosen.distance, chosen.id, 40);
-    const nextAward = award(guess.distance, guess.id, 40);
-    return nextAward > chosenAward || (nextAward === chosenAward && guess.distance < chosen.distance) ? guess : chosen;
-  });
-  const consolation = award(best.distance, best.id, 40);
-  return { total: consolation, note: `najlepszy ${kmLabel(best.distance)}`, formula: `${consolation} pkt` };
-}
-
-function powiatPrecision(averageKm: number): number {
-  if (averageKm < 40) return 50;
-  if (averageKm < 80) return 35;
-  if (averageKm < 150) return 15;
-  return 0;
-}
-
-function powiatConsolation(bestKm: number): number {
-  if (bestKm < 25) return 40;
-  if (bestKm < 50) return 25;
-  return 0;
-}
-
-function scorePowiat(state: GameState, locked: boolean): StagePoints {
-  if (!locked) return { total: 0, note: "", formula: `0 / ${POWIAT_MAX} pkt` };
-  const misses = state.powiatGuesses.filter((guess) => !guess.correct);
-  const bases = [350, 250, 175, 100];
-  if (state.powiatSolved && misses.length === 0) {
-    return { total: 350, note: "", formula: `350 / ${POWIAT_MAX} pkt` };
-  }
-  if (state.powiatSolved && misses.length > 0) {
-    const average = misses.reduce((sum, guess) => sum + guess.distance, 0) / misses.length;
-    const bonus = powiatPrecision(average);
-    const base = bases[misses.length] ?? 100;
-    return { total: base + bonus, note: `śr. błąd ${kmLabel(average)}`, formula: `${base} + ${bonus} pkt` };
-  }
-  if (misses.length === 0) return { total: 0, note: "", formula: `0 / ${POWIAT_MAX} pkt` };
-  const best = Math.min(...misses.map((guess) => guess.distance));
-  const consolation = powiatConsolation(best);
-  return { total: consolation, note: `najlepszy ${kmLabel(best)}`, formula: `${consolation} pkt` };
 }
 
 export function scoreGame(state: GameState): ScoreBreakdown {
   const voivodeshipLocked = state.stage !== 1 || state.review;
   const powiatLocked = state.stage === 3 || state.stage === "done" || (state.stage === 2 && state.review);
   const gminaLocked = state.stage === "done";
-  const voivodeshipScore = scoreVoivodeship(state, voivodeshipLocked);
-  const powiatScore = scorePowiat(state, powiatLocked);
-  const voivodeship = voivodeshipScore.total;
-  const powiat = powiatScore.total;
-  const gmina = gminaLocked ? pointsFor(state.gminaGuesses.length, state.gminaSolved, GMINA_POINTS) : 0;
+  const voivodeship = voivodeshipLocked
+    ? pointsFor(state.voivodeshipGuesses.length, state.voivodeshipSolved, STAGE_POINTS.voivodeship)
+    : 0;
+  const powiat = powiatLocked ? pointsFor(state.powiatGuesses.length, state.powiatSolved, STAGE_POINTS.powiat) : 0;
+  const gmina = gminaLocked ? pointsFor(state.gminaGuesses.length, state.gminaSolved, STAGE_POINTS.gmina) : 0;
   const timeSeconds = elapsedSeconds(state);
   const bonus =
     state.stage === "done" && timeSeconds != null ? timeBonus(timeSeconds, state.gminaSolved) : { points: 0, label: null };
@@ -176,12 +99,8 @@ export function scoreGame(state: GameState): ScoreBreakdown {
     max: MAX_SCORE,
     voivodeship,
     voivodeshipMax: VOIVODESHIP_MAX,
-    voivodeshipNote: voivodeshipScore.note,
-    voivodeshipFormula: voivodeshipScore.formula,
     powiat,
     powiatMax: POWIAT_MAX,
-    powiatNote: powiatScore.note,
-    powiatFormula: powiatScore.formula,
     gmina,
     gminaMax: GMINA_MAX,
     voivodeshipTries: state.voivodeshipGuesses.length,

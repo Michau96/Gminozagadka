@@ -1,4 +1,6 @@
 import type { Puzzle, WealthLevel } from "../data/zagadki";
+import { gradedHints } from "../data/wiki";
+import { CharacterGlyph, TONE_CLASS, toneFor } from "./cartography";
 
 const WEALTH: Array<{ id: WealthLevel; label: string }> = [
   { id: "skromny", label: "Skromny" },
@@ -17,20 +19,23 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
   const people = puzzle.population.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
   const wealthIndex = WEALTH.findIndex((item) => item.id === puzzle.wealth);
   const wealth = WEALTH[wealthIndex];
+  const hints = gradedHints(puzzle);
 
   return (
     <section className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-slate-400">
         Profil szukanej lokalizacji
       </p>
-      <div className="mt-3 flex flex-col gap-2">
-        <span className="rounded-full bg-stone-100 px-3 py-2 text-sm font-semibold dark:bg-slate-800">
-          {puzzle.sizeLabel}{" "}
-          <span className="num font-medium text-stone-600 dark:text-slate-300">({people} mieszk.)</span>
-        </span>
-        <span className="rounded-full bg-stone-100 px-3 py-2 text-sm font-semibold dark:bg-slate-800">
-          <span aria-hidden="true">{puzzle.characterIcon}</span> {puzzle.character}
-        </span>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <article className="rounded-2xl bg-gradient-to-br from-stone-100 to-stone-50 px-3 py-3 text-stone-900 dark:from-slate-800 dark:to-slate-900 dark:text-slate-100">
+          <PeopleMark />
+          <p className="mt-2 text-sm font-semibold leading-snug">{puzzle.sizeLabel}</p>
+          <p className="num mt-1 text-xs font-medium text-stone-600 dark:text-slate-300">{people} mieszk.</p>
+        </article>
+        <article className={`rounded-2xl px-3 py-3 ${TONE_CLASS[toneFor(puzzle.characterIcon)]}`}>
+          <CharacterGlyph icon={puzzle.characterIcon} />
+          <p className="mt-2 text-sm font-semibold leading-snug">{puzzle.character}</p>
+        </article>
       </div>
       <div className="mt-3 rounded-2xl bg-stone-50 px-3 py-3 dark:bg-slate-800/80">
         <div className="flex items-baseline justify-between gap-3">
@@ -50,7 +55,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
         </div>
       </div>
       <div className="mt-3 space-y-2">
-        {puzzle.hints.slice(0, revealed).map((hint, index) => {
+        {hints.slice(0, revealed).map((hint, index) => {
           const fresh = justUnlocked && index === revealed - 1;
           return (
             <p
@@ -66,12 +71,20 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
             </p>
           );
         })}
-        {revealed < puzzle.hints.length && (
+        {revealed < hints.length && (
           <p className="rounded-2xl border border-dashed border-stone-300 px-3 py-3 text-sm text-stone-500 dark:border-slate-700 dark:text-slate-400">
             Kolejny trop odsłoni się po pudle albo przy zmianie etapu.
           </p>
         )}
       </div>
     </section>
+  );
+}
+
+function PeopleMark() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
+      <path d="M4 20V9l4-3 4 3v11M12 20V8l4-3 4 3v12M8 20v-3h2v3M16 20v-3h2v3" />
+    </svg>
   );
 }

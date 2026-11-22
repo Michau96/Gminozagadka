@@ -1,4 +1,4 @@
-import { powiatLabel, POWIAT_BY_ID } from "../data/powiaty";
+import { POWIAT_BY_ID, powiatLabel } from "../data/powiaty";
 import { POWIAT_MAPS } from "../data/powiatPaths";
 import { heatColor, POWIAT_SPAN_KM } from "../lib/geo";
 import type { PowiatGuess } from "../lib/game";

@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Share2 } from "lucide-react";
 import { POWIAT_MAPS } from "../data/powiatPaths";
-import { powiatLabel, powiatyIn, POWIAT_BY_ID } from "../data/powiaty";
-import { puzzleById } from "../data/zagadki";
+import { POWIAT_BY_ID, powiatLabel, powiatyIn } from "../data/powiaty";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
+import { puzzleById } from "../data/zagadki";
+import { wikiForPuzzle, type WikiEntry } from "../data/wiki";
 import { useGame } from "../hooks/useGame";
 import { formatPuzzleNumber, polishDate, warsawDate } from "../lib/daily";
 import { ATTEMPT_LIMITS, formatClock, isWin, revealedHintCount, scoreGame, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
@@ -12,6 +13,7 @@ import { secondsUntilWarsawMidnight } from "../lib/daily";
 import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
 import { ComboBox } from "./ComboBox";
+import { GminaStamp, LocalitySign, PlaceOnMap, StageFunnel } from "./cartography";
 import { PolandMap } from "./PolandMap";
 import { PowiatMap } from "./PowiatMap";
 import { ProfileCard } from "./ProfileCard";
@@ -59,6 +61,59 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
     return () => window.clearTimeout(timer);
   }, [state.review, state.stage, game.advance]);
 
+  const boardRef = useRef<HTMLDivElement>(null);
+  const [shake, setShake] = useState<{ token: number; id: string } | null>(null);
+  const guessCounts = useRef({ v: state.voivodeshipGuesses.length, p: state.powiatGuesses.length, g: state.gminaGuesses.length });
+  const celebrate = useRef(!state.gminaSolved);
+
+  useEffect(() => {
+    const next = { v: state.voivodeshipGuesses.length, p: state.powiatGuesses.length, g: state.gminaGuesses.length };
+    const prev = guessCounts.current;
+    if (next.v > prev.v && !state.voivodeshipGuesses[next.v - 1]?.correct) {
+      setShake({ token: next.v + next.p + next.g, id: "voivodeship" });
+    } else if (next.p > prev.p && !state.powiatGuesses[next.p - 1]?.correct) {
+      setShake({ token: next.v + next.p + next.g, id: "powiat" });
+    } else if (next.g > prev.g && state.gminaGuesses[next.g - 1] !== puzzle.gmina) {
+      setShake({ token: next.v + next.p + next.g, id: state.gminaGuesses[next.g - 1] });
+    }
+    guessCounts.current = next;
+  }, [state.voivodeshipGuesses, state.powiatGuesses, state.gminaGuesses, puzzle.gmina]);
+
+  useLayoutEffect(() => {
+    celebrate.current = !state.gminaSolved;
+    guessCounts.current = { v: state.voivodeshipGuesses.length, p: state.powiatGuesses.length, g: state.gminaGuesses.length };
+  }, [state.puzzleId]);
+
+  useEffect(() => {
+    if (!state.gminaSolved || !celebrate.current) return;
+    celebrate.current = false;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    void import("canvas-confetti").then(({ default: confetti }) => {
+      const burst = (colors: string[]) =>
+        confetti({
+          particleCount: 46,
+          spread: 66,
+          startVelocity: 32,
+          ticks: 80,
+          scalar: 0.85,
+          origin: { y: 0.62 },
+          colors,
+          disableForReducedMotion: true,
+        });
+      burst(["#ffffff", "#e11d2e"]);
+      window.setTimeout(() => burst(["#ffffff", "#006837"]), 140);
+    });
+  }, [state.gminaSolved, state.puzzleId]);
+
+  useEffect(() => {
+    if (!shake) return;
+    const node = boardRef.current?.querySelector<HTMLElement>(`[data-shake="${CSS.escape(shake.id)}"]`);
+    if (!node) return;
+    node.classList.remove("shake");
+    void node.offsetWidth;
+    node.classList.add("shake");
+  }, [shake]);
+
   return (
     <div className="space-y-4">
       {state.mode !== "test" && (
@@ -74,12 +129,19 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
         <Badge>Seria {game.streak.count}</Badge>
         <Badge>Punkty {score.total}</Badge>
         {state.stage !== "done" && <Badge>{clock}</Badge>}
-        {state.stage !== "done" && (
-          <Badge>
-            Etap {state.stage}/3 · próby {attemptLabel(state)}
-          </Badge>
-        )}
+        {state.stage !== "done" && <Badge>próby {attemptLabel(state)}</Badge>}
       </div>
+
+      <StageFunnel
+        stage={state.stage}
+        review={state.review}
+        voivodeshipSolved={state.voivodeshipSolved}
+        powiatSolved={state.powiatSolved}
+        gminaSolved={state.gminaSolved}
+        voivodeshipName={voivodeship.name}
+        powiatName={powiatLabel(powiat)}
+        gminaName={state.gminaSolved || state.stage === "done" ? puzzle.gmina : "Gmina"}
+      />
 
       {hintToast && (
         <p className="trop-in rounded-full bg-amber-400 px-3 py-1 text-center text-sm font-semibold text-amber-950">
@@ -93,8 +155,13 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
         <Result
           gmina={puzzle.gmina}
           voivodeship={voivodeship.name}
+          voivodeshipId={puzzle.voivodeshipId}
+          lat={puzzle.lat}
+          lng={puzzle.lng}
+          date={polishDate(state.date)}
           powiat={powiatLabel(powiat)}
           summary={puzzle.summary}
+          wiki={wikiForPuzzle(puzzle.id)}
           won={isWin(state)}
           score={score}
           text={shareText(state, game.streak.count)}
@@ -103,7 +170,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           puzzleNumber={state.puzzleNumber}
         />
       ) : (
-        <section className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+        <section ref={boardRef} className="rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
           <h2 className="font-display text-xl font-bold tracking-tight">
             {state.stage === 1 && "Zgadnij województwo"}
             {state.stage === 2 && "Zgadnij powiat"}
@@ -116,22 +183,27 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           </p>
 
           {revealVoivodeship && state.stage !== 1 && (
-            <p className="mt-3 rounded-2xl bg-emerald-50 px-3 py-2 text-sm font-medium text-emerald-900 dark:bg-emerald-950/50 dark:text-emerald-200">
-              Województwo {voivodeship.name}
-              {(state.powiatSolved || state.stage === 3) && ` · ${powiatLabel(powiat)}`}
-            </p>
+            <div className="mt-3">
+              <LocalitySign
+                mini
+                name={state.stage === 3 || state.powiatSolved ? powiatLabel(powiat) : voivodeship.name}
+                detail={state.stage === 3 ? `${powiatLabel(powiat)} · woj. ${voivodeship.name}` : undefined}
+              />
+            </div>
           )}
 
           <div className="mt-4 space-y-4">
             {state.stage === 1 && (
               <>
-                <PolandMap
+                <div data-shake="voivodeship">
+                  <PolandMap
                   guesses={state.voivodeshipGuesses}
                   targetId={puzzle.voivodeshipId}
                   revealTarget={state.review}
                   disabled={state.review}
                   onSelect={game.guessVoivodeship}
                 />
+                </div>
                 <ComboBox
                   label="Albo wyszukaj"
                   placeholder="Nazwa województwa"
@@ -160,7 +232,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
 
             {state.stage === 2 && (
               <>
-                <PowiatMap
+                <div data-shake="powiat">
+                  <PowiatMap
                   voivodeshipId={puzzle.voivodeshipId}
                   targetId={puzzle.powiatId}
                   guesses={state.powiatGuesses}
@@ -168,6 +241,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                   disabled={state.review}
                   onSelect={game.guessPowiat}
                 />
+                </div>
                 <ComboBox
                   label="Albo wyszukaj"
                   placeholder="Szukaj powiatu"
@@ -205,6 +279,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                       disabled={tried || state.gminaGuesses.length >= ATTEMPT_LIMITS.gmina}
                       onClick={() => game.guessGmina(name)}
                       className={`flex min-h-14 items-center gap-3 rounded-2xl border px-4 text-left text-lg font-semibold transition active:scale-[0.99] disabled:active:scale-100 ${optionClass(revealed, correct, tried)}`}
+                      data-shake={name}
                     >
                       <span className="num grid h-8 w-8 shrink-0 place-items-center rounded-full bg-stone-900 text-sm text-white dark:bg-slate-100 dark:text-slate-900">
                         {String.fromCharCode(65 + index)}
@@ -236,8 +311,13 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
 function Result({
   gmina,
   voivodeship,
+  voivodeshipId,
+  lat,
+  lng,
+  date,
   powiat,
   summary,
+  wiki,
   won,
   score,
   text,
@@ -247,8 +327,13 @@ function Result({
 }: {
   gmina: string;
   voivodeship: string;
+  voivodeshipId: string;
+  lat: number;
+  lng: number;
+  date: string;
   powiat: string;
   summary: string;
+  wiki: WikiEntry | null;
   won: boolean;
   score: ScoreBreakdown;
   text: string;
@@ -274,7 +359,14 @@ function Result({
     <section className="space-y-4 rounded-3xl border border-stone-200/80 bg-white p-4 shadow-card dark:border-slate-800 dark:bg-slate-900 sm:p-5">
       <Countdown />
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
-      <h2 className="font-display text-3xl font-extrabold tracking-tight">{gmina}</h2>
+      <div className="relative">
+        <div className="mx-auto flex w-full max-w-sm flex-col items-center">
+          <LocalitySign name={gmina} detail={`${powiat} · woj. ${voivodeship}`} />
+          <span className="h-3 w-2 rounded-b-sm bg-stone-500 dark:bg-slate-400" aria-hidden="true" />
+        </div>
+        {won && <GminaStamp name={gmina} date={date} />}
+      </div>
+      <PlaceOnMap voivodeshipId={voivodeshipId} lat={lat} lng={lng} label={`${gmina}, ${voivodeship}`} />
       <div className="rounded-2xl bg-stone-50 px-4 py-3 dark:bg-slate-800">
         <p className="num font-display text-4xl font-extrabold tracking-tight">
           {score.total}
@@ -282,12 +374,12 @@ function Result({
         </p>
         <ul className="mt-3 divide-y divide-stone-200 dark:divide-slate-700">
           <ScoreRow
-            label={`Województwo (${attemptPhrase(score.voivodeshipSolved, score.voivodeshipTries)}${score.voivodeshipNote ? ` · ${score.voivodeshipNote}` : ""})`}
-            value={score.voivodeshipFormula}
+            label={`Województwo (${attemptPhrase(score.voivodeshipSolved, score.voivodeshipTries)})`}
+            value={`${score.voivodeship} / ${score.voivodeshipMax} pkt`}
           />
           <ScoreRow
-            label={`Powiat (${attemptPhrase(score.powiatSolved, score.powiatTries)}${score.powiatNote ? ` · ${score.powiatNote}` : ""})`}
-            value={score.powiatFormula}
+            label={`Powiat (${attemptPhrase(score.powiatSolved, score.powiatTries)})`}
+            value={`${score.powiat} / ${score.powiatMax} pkt`}
           />
           <ScoreRow
             label={`Gmina (${attemptPhrase(score.gminaSolved, score.gminaTries)})`}
@@ -304,6 +396,7 @@ function Result({
         województwo {voivodeship} · {powiat}
       </p>
       <p className="text-base leading-relaxed">{summary}</p>
+      {wiki && <Compendium wiki={wiki} />}
       <pre className="overflow-x-auto rounded-2xl bg-stone-50 p-3 text-sm leading-6 dark:bg-slate-800">{text}</pre>
       <button
         type="button"
@@ -326,6 +419,33 @@ function Result({
           ))}
         </div>
       )}
+    </section>
+  );
+}
+
+function Compendium({ wiki }: { wiki: WikiEntry }) {
+  return (
+    <section className="space-y-3 rounded-2xl border border-stone-200 bg-stone-50 px-4 py-3 dark:border-slate-700 dark:bg-slate-800/80">
+      <h3 className="text-sm font-semibold">Kompendium wiedzy (Wikipedia & Wikidata)</h3>
+      <p className="text-sm leading-relaxed">{wiki.extract}</p>
+      {wiki.people.length > 0 && (
+        <ul className="space-y-1 text-sm">
+          {wiki.people.map((person) => (
+            <li key={person.name}>
+              <span className="font-semibold">{person.name}</span>
+              {person.description ? ` — ${person.description}` : ""}
+            </li>
+          ))}
+        </ul>
+      )}
+      <a
+        href={wiki.page}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex text-sm font-semibold text-[#006837] underline-offset-2 hover:underline dark:text-emerald-300"
+      >
+        Czytaj pełny artykuł na Wikipedii ↗
+      </a>
     </section>
   );
 }

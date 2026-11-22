@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { formatPuzzleNumber, playableDates, polishDate, polishWeekday, puzzleNumberFor, warsawDate } from "../lib/daily";
-import { scoreGame, type GameState } from "../lib/game";
+import { puzzleForNumber, scoreGame, type GameState } from "../lib/game";
 import { loadDay } from "../lib/storage";
 
 type Filter = "all" | "done" | "open";
@@ -48,6 +48,11 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
           Do zagrania
         </FilterPill>
       </div>
+      <div className="grid grid-cols-[2.6rem_minmax(0,1fr)_auto] gap-x-3 px-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-400 dark:text-slate-500">
+        <span>Nr</span>
+        <span>Data</span>
+        <span className="text-right">Wynik</span>
+      </div>
       <ul className="space-y-2">
         {visible.map((row) => (
           <li key={row.date}>
@@ -87,9 +92,11 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
 function archiveRows(today: string): DayRow[] {
   return playableDates(today).map((date) => {
     const saved = loadDay<GameState>(date);
+    const expectedId = puzzleForNumber(puzzleNumberFor(date)).id;
     const done = Boolean(
       saved &&
         saved.date === date &&
+        saved.puzzleId === expectedId &&
         saved.stage === "done" &&
         Array.isArray(saved.voivodeshipGuesses) &&
         Array.isArray(saved.powiatGuesses) &&

@@ -1,0 +1,803 @@
+{
+  "1001042": {
+    "teryt": "1001042",
+    "puzzleId": "kleszczow",
+    "gmina": "Kleszczów",
+    "type": "wiejska",
+    "title": "Kleszczów (gmina)",
+    "extract": "Kleszczów – gmina wiejska w województwie łódzkim, w powiecie bełchatowskim. W latach 1975–1998 gmina położona była w województwie piotrkowskim.",
+    "page": "https://pl.wikipedia.org/wiki/Kleszcz%C3%B3w_(gmina)",
+    "wikidataId": "Q613725",
+    "people": [],
+    "places": [
+      {
+        "name": "Cieślowizna",
+        "article": "https://pl.wikipedia.org/wiki/Cie%C5%9Blowizna"
+      },
+      {
+        "name": "Folwark",
+        "article": "https://pl.wikipedia.org/wiki/Folwark_(wojew%C3%B3dztwo_%C5%82%C3%B3dzkie)"
+      }
+    ],
+    "hint": "W okolicy opisany jest obiekt: Cieślowizna."
+  },
+  "1011044": {
+    "teryt": "1011044",
+    "puzzleId": "uniejow",
+    "gmina": "Uniejów",
+    "type": "miejsko-wiejska",
+    "title": "Uniejów",
+    "extract": "Uniejów – miasto położone nad Wartą w województwie łódzkim, w powiecie poddębickim, siedziba gminy miejsko-wiejskiej Uniejów. W latach 1975–1998 miasto administracyjnie należało do województwa konińskiego. Uniejów leży w historycznej ziemi sieradzkiej. Był miastem duchownym arcybiskupstwa gnieźnieńskiego w powiecie szadkowskim województwa sieradzkiego w końcu XVI wieku.",
+    "page": "https://pl.wikipedia.org/wiki/Uniej%C3%B3w",
+    "wikidataId": "Q500552",
+    "people": [
+      {
+        "name": "Szczepan Ścibior",
+        "description": "oficer Wojska Polskiego"
+      },
+      {
+        "name": "Cezary Wolf",
+        "description": "polski polityk"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Szczepan Ścibior, oficer Wojska Polskiego."
+  },
+  "1217011": {
+    "teryt": "1217011",
+    "puzzleId": "zakopane",
+    "gmina": "Zakopane",
+    "type": "miejska",
+    "title": "Zakopane",
+    "extract": "Zakopane – miasto w południowej Polsce, w województwie małopolskim, siedziba powiatu tatrzańskiego. Największa miejscowość w bezpośrednim otoczeniu Tatr, duży ośrodek sportów zimowych, potocznie nazywany zimową stolicą Polski. W jego granicach administracyjnych znajduje się znaczna część Tatrzańskiego Parku Narodowego.",
+    "page": "https://pl.wikipedia.org/wiki/Zakopane",
+    "wikidataId": "Q144786",
+    "people": [
+      {
+        "name": "Andrzej Gąsienica-Józkowy",
+        "description": "ratownik TOPR"
+      },
+      {
+        "name": "Kacper Guńka",
+        "description": "polski biathlonista"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Andrzej Gąsienica-Józkowy, ratownik TOPR."
+  },
+  "1219054": {
+    "teryt": "1219054",
+    "puzzleId": "wieliczka",
+    "gmina": "Wieliczka",
+    "type": "miejsko-wiejska",
+    "title": "Wieliczka",
+    "extract": "Wieliczka – miasto powiatowe w województwie małopolskim, siedziba władz powiatu wielickiego i gminy miejsko-wiejskiej Wieliczka. Cała gmina liczy 70 305 mieszkańców, a samo miasto 28 399 mieszkańców. Jego powierzchnia wynosi 13,41 km². Miasto rozwijało się od XIII w. jako ośrodek wydobywczy, obecnie pełni głównie funkcje turystyczną oraz sypialnianą w aglomeracji krakowskiej. Znane jest z unikatowej w skali świata kopalni soli, którą odwiedza ponad 1 mln turystów rocznie.",
+    "page": "https://pl.wikipedia.org/wiki/Wieliczka",
+    "wikidataId": "Q472621",
+    "people": [
+      {
+        "name": "Henryk Ptak",
+        "description": "polski poeta, uczestnik I wojny światowej, porucznik rezerwy Wojska Polskiego"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Henryk Ptak, polski poeta, uczestnik I wojny światowej, porucznik rezerwy Wojska Polskiego."
+  },
+  "1418024": {
+    "teryt": "1418024",
+    "puzzleId": "konstancin-jeziorna",
+    "gmina": "Konstancin-Jeziorna",
+    "type": "miejsko-wiejska",
+    "title": "Konstancin-Jeziorna",
+    "extract": "Konstancin-Jeziorna – miasto w Polsce w woj. mazowieckim, w powiecie piaseczyńskim, położone w aglomeracji warszawskiej ok. 20 km na południe od centrum Warszawy; siedziba gminy miejsko-wiejskiej Konstancin-Jeziorna. Powstało w 1969 r. w wyniku połączenia miast Skolimów-Konstancin i Jeziorna oraz kilku wsi. Jest siedzibą władz gminy. Według stanu GUS na 31 grudnia 2025 miasto posiada 24 865 mieszkańców. Znane jako uzdrowisko, dawniej także ze względu na produkcję papieru.",
+    "page": "https://pl.wikipedia.org/wiki/Konstancin-Jeziorna",
+    "wikidataId": "Q985687",
+    "people": [
+      {
+        "name": "Andrzej Malina",
+        "description": "polski zapaśnik"
+      },
+      {
+        "name": "Henryk Szlązak",
+        "description": "polski zapaśnik"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Andrzej Malina, polski zapaśnik."
+  },
+  "1462011": {
+    "teryt": "1462011",
+    "puzzleId": "plock",
+    "gmina": "Płock",
+    "type": "miejska",
+    "title": "Płock",
+    "extract": "Płock – miasto w Polsce, na prawach powiatu, położone na Pojezierzu Dobrzyńskim i w Kotlinie Płockiej, nad Wisłą, w województwie mazowieckim, siedziba ziemskiego powiatu płockiego; historyczna stolica Mazowsza oraz stolica Polski w latach 1079–1138; siedziba rzymskokatolickiej kurii diecezji płockiej (1075), siedziba biskupa naczelnego Kościoła Starokatolickiego Mariawitów, port rzeczny, rafineria ropy naftowej (1964), szkoły wyższe, teatry, muzea. Polskie miasto-bohater (1921).",
+    "page": "https://pl.wikipedia.org/wiki/P%C5%82ock",
+    "wikidataId": "Q104725",
+    "people": [
+      {
+        "name": "Bonifacy Witkowski",
+        "description": "polski architekt"
+      },
+      {
+        "name": "Borys Przedpełski",
+        "description": "polski teolog"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Bonifacy Witkowski, polski architekt."
+  },
+  "1607074": {
+    "teryt": "1607074",
+    "puzzleId": "paczkow",
+    "gmina": "Paczków",
+    "type": "miejsko-wiejska",
+    "title": "Paczków",
+    "extract": "Paczków – miasto w województwie opolskim, w powiecie nyskim, siedziba gminy miejsko-wiejskiej Paczków. W latach 1975–1998 miasto administracyjnie należało do starego województwa opolskiego.",
+    "page": "https://pl.wikipedia.org/wiki/Paczk%C3%B3w",
+    "wikidataId": "Q988574",
+    "people": [
+      {
+        "name": "Joseph Schröter",
+        "description": "niemiecki lekarz, botanik i mykolog"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Joseph Schröter, niemiecki lekarz, botanik i mykolog."
+  },
+  "1610044": {
+    "teryt": "1610044",
+    "puzzleId": "prudnik",
+    "gmina": "Prudnik",
+    "type": "miejsko-wiejska",
+    "title": "Prudnik",
+    "extract": "Prudnik – miasto w Polsce, w województwie opolskim, siedziba powiatu prudnickiego i gminy miejsko-wiejskiej Prudnik, stolica Euroregionu Pradziad, na pograniczu Gór Opawskich (Sudety) i Obniżenia Prudnickiego, nad rzekami Prudnik i Złoty Potok. Historycznie leży na Górnym Śląsku, na ziemi prudnickiej.",
+    "page": "https://pl.wikipedia.org/wiki/Prudnik",
+    "wikidataId": "Q986984",
+    "people": [
+      {
+        "name": "Jacek Mielcarek",
+        "description": "polski klarnecista, saksofonista, kompozytor"
+      },
+      {
+        "name": "Adam Krawutzcky",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Jacek Mielcarek, polski klarnecista, saksofonista, kompozytor."
+  },
+  "1801084": {
+    "teryt": "1801084",
+    "puzzleId": "ustrzyki-dolne",
+    "gmina": "Ustrzyki Dolne",
+    "type": "miejsko-wiejska",
+    "title": "Ustrzyki Dolne",
+    "extract": "Ustrzyki Dolne – miasto w województwie podkarpackim, położone nad rzeką Strwiąż. Siedziba gminy miejsko-wiejskiej Ustrzyki Dolne oraz władz powiatu bieszczadzkiego.",
+    "page": "https://pl.wikipedia.org/wiki/Ustrzyki_Dolne",
+    "wikidataId": "Q1906346",
+    "people": [
+      {
+        "name": "Eugeniusz Waniek",
+        "description": "polski malarz (1906–2009)"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Eugeniusz Waniek, polski malarz (1906–2009)."
+  },
+  "1821022": {
+    "teryt": "1821022",
+    "puzzleId": "cisna",
+    "gmina": "Cisna",
+    "type": "wiejska",
+    "title": "Cisna",
+    "extract": "Cisna – wieś w Polsce położona w województwie podkarpackim, w powiecie leskim, w gminie Cisna; siedziba gminy Cisna. Ma status sołectwa.",
+    "page": "https://pl.wikipedia.org/wiki/Cisna",
+    "wikidataId": "Q2402303",
+    "people": [
+      {
+        "name": "Adam Zwass",
+        "description": "polski i amerykański ekonomista"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cmentarz żydowski w Cisnej",
+        "article": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Cisnej"
+      },
+      {
+        "name": "Parafia Świętego Stanisława Biskupa w Cisnej",
+        "article": "https://pl.wikipedia.org/wiki/Parafia_%C5%9Bw._Stanis%C5%82awa_Biskupa_w_Cisnej"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Adam Zwass, polski i amerykański ekonomista."
+  },
+  "2002124": {
+    "teryt": "2002124",
+    "puzzleId": "tykocin",
+    "gmina": "Tykocin",
+    "type": "miejsko-wiejska",
+    "title": "Tykocin",
+    "extract": "Tykocin – miasto w województwie podlaskim, w powiecie białostockim, siedziba gminy miejsko-wiejskiej Tykocin, położone w Kotlinie Biebrzańskiej nad Narwią, na zachód od Białegostoku. W Tykocinie przebywali wielokrotnie królowie oraz książęta polscy. Duża liczba zabytków, a przede wszystkim zachowany oryginalny układ przestrzenny miasta, z widoczną do dzisiaj granicą części żydowskiej, z oryginalną synagogą (muzeum) powoduje, że miasto jest odwiedzane przez turystów z kraju i zagranicy. Historyczny zespół Tykocina został w 2021 r. uznany za pomnik historii pod nazwą „Tykocin – historyczny zespół miasta”.",
+    "page": "https://pl.wikipedia.org/wiki/Tykocin",
+    "wikidataId": "Q941451",
+    "people": [
+      {
+        "name": "Jan Klemens Branicki",
+        "description": "hetman wielki koronny, kasztelan i wojewoda krakowski"
+      },
+      {
+        "name": "Stanisław Redens",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Jan Klemens Branicki, hetman wielki koronny, kasztelan i wojewoda krakowski."
+  },
+  "2005022": {
+    "teryt": "2005022",
+    "puzzleId": "bialowieza",
+    "gmina": "Białowieża",
+    "type": "wiejska",
+    "title": "Białowieża",
+    "extract": "Białowieża – wieś w Polsce, położona w województwie podlaskim, w powiecie hajnowskim, w gminie Białowieża. Leży na rozległej polanie w Puszczy Białowieskiej, nad Narewką, na Równinie Bielskiej.",
+    "page": "https://pl.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa",
+    "wikidataId": "Q2334100",
+    "people": [
+      {
+        "name": "Gawrił Ilizarow",
+        "description": "radziecki ortopeda"
+      },
+      {
+        "name": "Aleksander Waszkiewicz",
+        "description": "polski generał brygady (†1945)"
+      }
+    ],
+    "places": [
+      {
+        "name": "Kaplica św. Aleksandra Newskiego w Białowieży",
+        "article": "https://pl.wikipedia.org/wiki/Kaplica_%C5%9Bw._Aleksandra_Newskiego_w_Bia%C5%82owie%C5%BCy"
+      },
+      {
+        "name": "Cerkiew cmentarna Świętych Cyryla i Metodego w Białowieży",
+        "article": "https://pl.wikipedia.org/wiki/Cerkiew_cmentarna_%C5%9Awi%C4%99tych_Cyryla_i_Metodego_w_Bia%C5%82owie%C5%BCy"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Gawrił Ilizarow, radziecki ortopeda."
+  },
+  "2205024": {
+    "teryt": "2205024",
+    "puzzleId": "kartuzy",
+    "gmina": "Kartuzy",
+    "type": "miejsko-wiejska",
+    "title": "Kartuzy",
+    "extract": "Kartuzy – kaszubskie miasto w województwie pomorskim, siedziba powiatu kartuskiego i gminy miejsko-wiejskiej Kartuzy. Miasto leży nad czterema jeziorami zwanymi kartuskimi. Są to: jezioro Karczemne, Klasztorne Duże, Klasztorne Małe i Mielenko. W Kartuzach krzyżują się drogi wojewódzkie: nr 211, nr 224 i nr 228.",
+    "page": "https://pl.wikipedia.org/wiki/Kartuzy",
+    "wikidataId": "Q640355",
+    "people": [
+      {
+        "name": "Andrzej Wroński",
+        "description": "polski zapaśnik, dwukrotny mistrz olimpijski"
+      },
+      {
+        "name": "Martin Schneider",
+        "description": ""
+      }
+    ],
+    "places": [
+      {
+        "name": "Komunikacja miejska w Kartuzach",
+        "article": "https://pl.wikipedia.org/wiki/Transport_autobusowy_w_Kartuzach"
+      },
+      {
+        "name": "Muzeum Kaszubskie im. Franciszka Tredera w Kartuzach",
+        "article": "https://pl.wikipedia.org/wiki/Muzeum_Kaszubskie_im._Franciszka_Tredera_w_Kartuzach"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Andrzej Wroński, polski zapaśnik, dwukrotny mistrz olimpijski."
+  },
+  "2208021": {
+    "teryt": "2208021",
+    "puzzleId": "leba",
+    "gmina": "Łeba",
+    "type": "miejska",
+    "title": "Łeba",
+    "extract": "Łeba – miasto w północnej Polsce, w województwie pomorskim, w powiecie lęborskim, położone na Wybrzeżu Słowińskim, nad rzekami Łebą i Chełstem, miejscowość wypoczynkowa z portem morskim i kąpieliskami.",
+    "page": "https://pl.wikipedia.org/wiki/%C5%81eba",
+    "wikidataId": "Q345339",
+    "people": [
+      {
+        "name": "Jan Szomburg",
+        "description": "polski ekonomista"
+      },
+      {
+        "name": "Marcin Weiher",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Jan Szomburg, polski ekonomista."
+  },
+  "2211011": {
+    "teryt": "2211011",
+    "puzzleId": "hel",
+    "gmina": "Hel",
+    "type": "miejska",
+    "title": "Hel (miasto)",
+    "extract": "Hel – miasto w województwie pomorskim, w powiecie puckim, położone na cyplu Mierzei Helskiej nad Morzem Bałtyckim. W latach 1975–1998 miejscowość znajdowała się w województwie gdańskim.",
+    "page": "https://pl.wikipedia.org/wiki/Hel_(miasto)",
+    "wikidataId": "Q848973",
+    "people": [
+      {
+        "name": "Cezary Zybała-Strzelecki",
+        "description": "polski muzyk"
+      },
+      {
+        "name": "Jerzy Budzisz",
+        "description": "polski polityk"
+      }
+    ],
+    "places": [
+      {
+        "name": "Klasztor Franciszkanów w Helu",
+        "article": "https://pl.wikipedia.org/wiki/Klasztor_Franciszkan%C3%B3w_w_Helu"
+      },
+      {
+        "name": "kościół św. Piotra i Pawła w Helu",
+        "article": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Piotra_i_Paw%C5%82a_w_Helu"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Cezary Zybała-Strzelecki, polski muzyk."
+  },
+  "2403031": {
+    "teryt": "2403031",
+    "puzzleId": "wisla",
+    "gmina": "Wisła",
+    "type": "miejska",
+    "title": "Wisła (miasto)",
+    "extract": "Wisła – miasto w południowej Polsce, w województwie śląskim, w powiecie cieszyńskim.",
+    "page": "https://pl.wikipedia.org/wiki/Wis%C5%82a_(miasto)",
+    "wikidataId": "Q257561",
+    "people": [
+      {
+        "name": "Adam Małysz",
+        "description": "polski skoczek narciarski i kierowca rajdowy"
+      },
+      {
+        "name": "Jerzy Pilch",
+        "description": "polski pisarz, publicysta, scenarzysta (1952–2020)"
+      }
+    ],
+    "places": [
+      {
+        "name": "Skocznia narciarska im. Adama Małysza",
+        "article": "https://pl.wikipedia.org/wiki/Skocznia_narciarska_im._Adama_Ma%C5%82ysza"
+      },
+      {
+        "name": "Jawornik",
+        "article": "https://pl.wikipedia.org/wiki/Jawornik_(Wis%C5%82a)"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Adam Małysz, polski skoczek narciarski i kierowca rajdowy."
+  },
+  "2416064": {
+    "teryt": "2416064",
+    "puzzleId": "ogrodzieniec",
+    "gmina": "Ogrodzieniec",
+    "type": "miejsko-wiejska",
+    "title": "Ogrodzieniec",
+    "extract": "Ogrodzieniec – miasto w Polsce, w województwie śląskim, w powiecie zawierciańskim, siedziba gminy miejsko-wiejskiej Ogrodzieniec.",
+    "page": "https://pl.wikipedia.org/wiki/Ogrodzieniec",
+    "wikidataId": "Q1006772",
+    "people": [
+      {
+        "name": "Anna Nemś",
+        "description": "polski polityk"
+      },
+      {
+        "name": "Agata Stanek",
+        "description": "polska lekarka, internistka i angiolog"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Anna Nemś, polski polityk."
+  },
+  "2601014": {
+    "teryt": "2601014",
+    "puzzleId": "busko-zdroj",
+    "gmina": "Busko-Zdrój",
+    "type": "miejsko-wiejska",
+    "title": "Busko-Zdrój",
+    "extract": "Busko-Zdrój – miasto uzdrowiskowe w Polsce, w województwie świętokrzyskim, stolica powiatu buskiego, siedziba gminy Busko-Zdrój. Znane już w XII w. jako Bużsk, w XIII w. Busk. Pod względem liczby mieszkańców 7. w województwie świętokrzyskim. W latach 1975–1998 w województwie kieleckim.",
+    "page": "https://pl.wikipedia.org/wiki/Busko-Zdr%C3%B3j",
+    "wikidataId": "Q256782",
+    "people": [
+      {
+        "name": "Jan Wacław Machajski",
+        "description": "polski działacz anarchistyczny"
+      },
+      {
+        "name": "Liroy",
+        "description": "polski raper i polityk"
+      }
+    ],
+    "places": [
+      {
+        "name": "Willa dr. Byrkowskiego",
+        "article": "https://pl.wikipedia.org/wiki/Willa_dr._Byrkowskiego"
+      },
+      {
+        "name": "Willa „Wersal”",
+        "article": "https://pl.wikipedia.org/wiki/Willa_%E2%80%9EWersal%E2%80%9D"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Jan Wacław Machajski, polski działacz anarchistyczny."
+  },
+  "2604034": {
+    "teryt": "2604034",
+    "puzzleId": "checiny",
+    "gmina": "Chęciny",
+    "type": "miejsko-wiejska",
+    "title": "Chęciny",
+    "extract": "Chęciny – miasto w Polsce położone w województwie świętokrzyskim, w powiecie kieleckim, siedziba gminy miejsko-wiejskiej Chęciny. Położone około 15 kilometrów od Kielc, na Wyżynie Kieleckiej, historycznie w Małopolsce.",
+    "page": "https://pl.wikipedia.org/wiki/Ch%C4%99ciny",
+    "wikidataId": "Q991924",
+    "people": [
+      {
+        "name": "Szymon Huberband",
+        "description": "polski rabin, historyk samouk"
+      },
+      {
+        "name": "Ryszard Zapała",
+        "description": "polski kolarz szosowy"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Szymon Huberband, polski rabin, historyk samouk."
+  },
+  "2604074": {
+    "teryt": "2604074",
+    "puzzleId": "lagow",
+    "gmina": "Łagów",
+    "type": "wiejska",
+    "title": "Łagów",
+    "extract": "Łagów – miasto położone w województwie świętokrzyskim, w powiecie kieleckim. Siedziba urzędu gminy Łagów. Status miasta odzyskało z dniem 1 stycznia 2018.",
+    "page": "https://pl.wikipedia.org/wiki/%C5%81ag%C3%B3w",
+    "wikidataId": "Q2300732",
+    "people": [
+      {
+        "name": "Stefan Bembiński",
+        "description": "polski polityk, żołnierz AK"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Stefan Bembiński, polski polityk, żołnierz AK."
+  },
+  "2609011": {
+    "teryt": "2609011",
+    "puzzleId": "sandomierz",
+    "gmina": "Sandomierz",
+    "type": "miejska",
+    "title": "Sandomierz",
+    "extract": "Sandomierz – miasto w województwie świętokrzyskim, w powiecie sandomierskim, położone nad Wisłą, na siedmiu wzgórzach. Sandomierz jest usytuowany na Nizinie Nadwiślańskiej i rozciąga się od Wyżyny Sandomierskiej po Równinę Tarnobrzeską. Większość zabudowy wraz z historycznym centrum, uznanym w 2017 za pomnik historii, położona jest na lewym brzegu Wisły, a przemysłowa część, zwana Nadbrzeziem, leży przy prawym brzegu, w Kotlinie Sandomierskiej, granicząc z Tarnobrzegiem.",
+    "page": "https://pl.wikipedia.org/wiki/Sandomierz",
+    "wikidataId": "Q193177",
+    "people": [
+      {
+        "name": "Anna Haba",
+        "description": "polska aktorka"
+      },
+      {
+        "name": "Zbigniew Kaleta",
+        "description": "polski patofizjolog"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Anna Haba, polska aktorka."
+  },
+  "2810024": {
+    "teryt": "2810024",
+    "puzzleId": "mikolajki",
+    "gmina": "Mikołajki",
+    "type": "miejsko-wiejska",
+    "title": "Mikołajki",
+    "extract": "Mikołajki – miasto w województwie warmińsko-mazurskim, w powiecie mrągowskim, siedziba gminy miejsko-wiejskiej Mikołajki. Położone na Mazurach, w Krainie Wielkich Jezior Mazurskich, nad jeziorami: Tałty i Jeziorem Mikołajskim.",
+    "page": "https://pl.wikipedia.org/wiki/Miko%C5%82ajki",
+    "wikidataId": "Q984462",
+    "people": [
+      {
+        "name": "Gustav Casmir",
+        "description": ""
+      },
+      {
+        "name": "Rudolf Gercke",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Gustav Casmir."
+  },
+  "2818034": {
+    "teryt": "2818034",
+    "puzzleId": "goldap",
+    "gmina": "Gołdap",
+    "type": "miejsko-wiejska",
+    "title": "Gołdap",
+    "extract": "Gołdap – miasto uzdrowiskowe w województwie warmińsko-mazurskim, w powiecie gołdapskim, siedziba gminy miejsko-wiejskiej Gołdap. W latach 1975–1998 miejscowość administracyjnie należała do woj. suwalskiego, a w latach 1999–2001 do powiatu olecko-gołdapskiego. Od 1 stycznia 2002 miasto jest siedzibą władz powiatu gołdapskiego.",
+    "page": "https://pl.wikipedia.org/wiki/Go%C5%82dap",
+    "wikidataId": "Q947414",
+    "people": [
+      {
+        "name": "Herbert Ehrenberg",
+        "description": "niemiecki polityk"
+      },
+      {
+        "name": "Richard Skowronnek",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Herbert Ehrenberg, niemiecki polityk."
+  },
+  "3003011": {
+    "teryt": "3003011",
+    "puzzleId": "gniezno",
+    "gmina": "Gniezno",
+    "type": "miejska",
+    "title": "Gniezno",
+    "extract": "Gniezno – miasto w województwie wielkopolskim, pierwsza stolica Polski, pierwsza metropolia kościelna w Polsce, miasto św. Wojciecha. Siedziba władz powiatu gnieźnieńskiego i gminy Gniezno oraz archidiecezji.",
+    "page": "https://pl.wikipedia.org/wiki/Gniezno",
+    "wikidataId": "Q51432",
+    "people": [
+      {
+        "name": "Teresa Łubińska-Kalinowska",
+        "description": "polska artystka, tkaczka"
+      },
+      {
+        "name": "Bożena Osmólska-Piskorska",
+        "description": "docent, doktor habilitowany, znawczyni historii literatury polskiej, członkini organizacji \"Ojczyzna\", filolożka"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Teresa Łubińska-Kalinowska, polska artystka, tkaczka."
+  },
+  "3014034": {
+    "teryt": "3014034",
+    "puzzleId": "miedzychod",
+    "gmina": "Międzychód",
+    "type": "miejsko-wiejska",
+    "title": "Międzychód",
+    "extract": "Międzychód – miasto w woj. wielkopolskim, powiecie międzychodzkim, siedziba gminy miejsko-wiejskiej Międzychód i powiatu międzychodzkiego. W latach 1975–1998 miasto administracyjnie należało do woj. gorzowskiego. Położone nad Wartą w Kotlinie Gorzowskiej, wokół Jeziora Miejskiego. Po roku 1998 nastąpił powrót miasta w granice województwa wielkopolskiego.",
+    "page": "https://pl.wikipedia.org/wiki/Mi%C4%99dzych%C3%B3d",
+    "wikidataId": "Q556484",
+    "people": [
+      {
+        "name": "Karl Eduard Nobiling",
+        "description": ""
+      },
+      {
+        "name": "Manuel Joël",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Karl Eduard Nobiling."
+  },
+  "3207044": {
+    "teryt": "3207044",
+    "puzzleId": "miedzyzdroje",
+    "gmina": "Międzyzdroje",
+    "type": "miejska",
+    "title": "Międzyzdroje",
+    "extract": "Międzyzdroje – miasto w północno-zachodniej Polsce, w województwie zachodniopomorskim, w powiecie kamieńskim, siedziba gminy miejsko-wiejskiej Międzyzdroje, położone nad Morzem Bałtyckim, na wyspie Wolin. Według danych z 31 grudnia 2010 miasto liczyło 5479 mieszkańców.",
+    "page": "https://pl.wikipedia.org/wiki/Mi%C4%99dzyzdroje",
+    "wikidataId": "Q148615",
+    "people": [
+      {
+        "name": "Albert Sauer",
+        "description": "niemiecki zbrodniarz wojenny"
+      },
+      {
+        "name": "Carl Köhn",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Albert Sauer, niemiecki zbrodniarz wojenny."
+  },
+  "3213011": {
+    "teryt": "3213011",
+    "puzzleId": "darlowo",
+    "gmina": "Darłowo",
+    "type": "miejska",
+    "title": "Darłowo",
+    "extract": "Darłowo – miasto nadmorskie w północno-zachodniej Polsce, w województwie zachodniopomorskim, siedziba gminy wiejskiej Darłowo, największe miasto powiatu sławieńskiego. Położone nad Morzem Bałtyckim, w dolinie rzek Wieprzy i Grabowej, na Pobrzeżu Koszalińskim, na Pomorzu Zachodnim.",
+    "page": "https://pl.wikipedia.org/wiki/Dar%C5%82owo",
+    "wikidataId": "Q497138",
+    "people": [
+      {
+        "name": "Eryk Pomorski",
+        "description": "książę pomorski, król Norwegii, Danii i Szwecji"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Eryk Pomorski, książę pomorski, król Norwegii, Danii i Szwecji."
+  },
+  "0201011": {
+    "teryt": "0201011",
+    "puzzleId": "boleslawiec",
+    "gmina": "Bolesławiec",
+    "type": "miejska",
+    "title": "Bolesławiec",
+    "extract": "Bolesławiec – miasto w Polsce, w województwie dolnośląskim, siedziba powiatu bolesławieckiego, historycznie leżące na Dolnym Śląsku. Przez miasto przepływa rzeka Bóbr, okoliczne obszary leśne należą do Borów Dolnośląskich. W latach 1975–1998 miasto należało administracyjnie do województwa jeleniogórskiego.",
+    "page": "https://pl.wikipedia.org/wiki/Boles%C5%82awiec",
+    "wikidataId": "Q156828",
+    "people": [
+      {
+        "name": "Bożena Aksamit",
+        "description": "polska dziennikarka"
+      },
+      {
+        "name": "Romuald Gawlik",
+        "description": ""
+      }
+    ],
+    "places": [
+      {
+        "name": "Cmentarz żydowski w Bolesławcu (województwo dolnośląskie)",
+        "article": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Boles%C5%82awcu_(wojew%C3%B3dztwo_dolno%C5%9Bl%C4%85skie)"
+      },
+      {
+        "name": "kościół Matki Bożej Nieustającej Pomocy w Bolesławcu",
+        "article": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_Nieustaj%C4%85cej_Pomocy_w_Boles%C5%82awcu"
+      }
+    ],
+    "hint": "Z tutejszą miejscowością związana jest postać: Bożena Aksamit, polska dziennikarka."
+  },
+  "0206011": {
+    "teryt": "0206011",
+    "puzzleId": "karpacz",
+    "gmina": "Karpacz",
+    "type": "miejska",
+    "title": "Karpacz",
+    "extract": "Karpacz, cz. Karpač – miasto w województwie dolnośląskim, w powiecie karkonoskim. Położone w Sudetach Zachodnich, w dolinie rzeki Łomnicy. Prawa miejskie posiada od 1 stycznia 1960 r.",
+    "page": "https://pl.wikipedia.org/wiki/Karpacz",
+    "wikidataId": "Q606126",
+    "people": [
+      {
+        "name": "Jan Kasielski",
+        "description": "polski saneczkarz"
+      },
+      {
+        "name": "Piotr Sienkiewicz",
+        "description": "polski inżynier, cybernetyk"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Jan Kasielski, polski saneczkarz."
+  },
+  "0216044": {
+    "teryt": "0216044",
+    "puzzleId": "polkowice",
+    "gmina": "Polkowice",
+    "type": "miejsko-wiejska",
+    "title": "Polkowice",
+    "extract": "Polkowice – miasto powiatowe leżące na Dolnym Śląsku, w województwie dolnośląskim, w powiecie polkowickim, siedziba gminy miejsko-wiejskiej Polkowice. Położone przy drodze ekspresowej S3 oraz drodze wojewódzkiej nr 331 i nr 333, na południowo-wschodnim skraju Wzgórz Dalkowskich w kierunku Doliny Szprotawy. Stanowi jeden z głównych ośrodków przemysłowych Legnicko-Głogowskiego Okręgu Miedziowego. Na terenie miasta znajduje się podstrefa Legnickiej Specjalnej Strefy Ekonomicznej, w której znajdują się m.in. zakłady: CCC, Volkswagen Motor Polska, Brose Sitech, Sanden.",
+    "page": "https://pl.wikipedia.org/wiki/Polkowice",
+    "wikidataId": "Q246685",
+    "people": [
+      {
+        "name": "Brat Cyprian z Czerwonego Klasztoru",
+        "description": "słowacki farmaceuta"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Brat Cyprian z Czerwonego Klasztoru, słowacki farmaceuta."
+  },
+  "0401021": {
+    "teryt": "0401021",
+    "puzzleId": "ciechocinek",
+    "gmina": "Ciechocinek",
+    "type": "miejska",
+    "title": "Ciechocinek",
+    "extract": "Ciechocinek – miasto w Polsce położone w województwie kujawsko-pomorskim, w powiecie aleksandrowskim, na Kujawach.",
+    "page": "https://pl.wikipedia.org/wiki/Ciechocinek",
+    "wikidataId": "Q985659",
+    "people": [
+      {
+        "name": "Anna Jachnina",
+        "description": "polska reporterka radiowa"
+      },
+      {
+        "name": "Dow Ben-Me’ir",
+        "description": ""
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Anna Jachnina, polska reporterka radiowa."
+  },
+  "0419023": {
+    "teryt": "0419023",
+    "puzzleId": "gasawa",
+    "gmina": "Gąsawa",
+    "type": "wiejska",
+    "title": "Gąsawa",
+    "extract": "Gąsawa – miasto w Polsce, położone w województwie kujawsko-pomorskim, w powiecie żnińskim, siedziba miejsko-wiejskiej gminy Gąsawa. Leży nad Jeziorem Gąsawskim.",
+    "page": "https://pl.wikipedia.org/wiki/G%C4%85sawa",
+    "wikidataId": "Q1021761",
+    "people": [],
+    "places": [
+      {
+        "name": "Jezioro Godawskie",
+        "article": "https://pl.wikipedia.org/wiki/Jezioro_Godawskie"
+      },
+      {
+        "name": "Kościół św. Mikołaja w Gąsawie",
+        "article": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Miko%C5%82aja_w_G%C4%85sawie"
+      }
+    ],
+    "hint": "W okolicy opisany jest obiekt: Jezioro Godawskie."
+  },
+  "0614044": {
+    "teryt": "0614044",
+    "puzzleId": "kazimierz-dolny",
+    "gmina": "Kazimierz Dolny",
+    "type": "miejsko-wiejska",
+    "title": "Kazimierz Dolny",
+    "extract": "Kazimierz Dolny – miasto w Polsce w województwie lubelskim, w powiecie puławskim, nad Wisłą, w Małopolskim Przełomie Wisły, w zachodniej części Płaskowyżu Nałęczowskiego.",
+    "page": "https://pl.wikipedia.org/wiki/Kazimierz_Dolny",
+    "wikidataId": "Q774098",
+    "people": [
+      {
+        "name": "Andrzej Madej",
+        "description": "polski ksiądz katolicki"
+      },
+      {
+        "name": "Hilary Minc",
+        "description": "polski polityk komunistyczny i ekonomista"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Andrzej Madej, polski ksiądz katolicki."
+  },
+  "0620153": {
+    "teryt": "0620153",
+    "puzzleId": "zwierzyniec",
+    "gmina": "Zwierzyniec",
+    "type": "miejsko-wiejska",
+    "title": "Zwierzyniec (gmina)",
+    "extract": "Zwierzyniec – gmina miejsko-wiejska w województwie lubelskim, w powiecie zamojskim. W latach 1975–1998 gmina położona była w województwie zamojskim.",
+    "page": "https://pl.wikipedia.org/wiki/Zwierzyniec_(gmina)",
+    "wikidataId": "Q2233277",
+    "people": [],
+    "places": [
+      {
+        "name": "Jarugi",
+        "article": "https://pl.wikipedia.org/wiki/Jarugi_(Kosobudy)"
+      },
+      {
+        "name": "Obszar ochrony ścisłej Jarugi",
+        "article": "https://pl.wikipedia.org/wiki/Obszar_ochrony_%C5%9Bcis%C5%82ej_Jarugi"
+      }
+    ],
+    "hint": "W okolicy opisany jest obiekt: Jarugi."
+  },
+  "0810021": {
+    "teryt": "0810021",
+    "puzzleId": "zagan",
+    "gmina": "Żagań",
+    "type": "miejska",
+    "title": "Żagań",
+    "extract": "Żagań – miasto, będące jednocześnie gminą miejską i siedzibą gminy wiejskiej Żagań, zlokalizowane w zachodniej Polsce, w województwie lubuskim, na pograniczu Niziny Śląsko-Łużyckiej i Wału Trzebnickiego, nad Bobrem i Czerną Wielką; siedziba powiatu żagańskiego. Usytuowane w odległości 40 km od granicy polsko-niemieckiej i 100 km od granicy polsko-czeskiej.",
+    "page": "https://pl.wikipedia.org/wiki/%C5%BBaga%C5%84",
+    "wikidataId": "Q158459",
+    "people": [
+      {
+        "name": "Stanisław Tomczyszyn",
+        "description": "polski polityk i nauczyciel, poseł"
+      }
+    ],
+    "places": [],
+    "hint": "Z tutejszą miejscowością związana jest postać: Stanisław Tomczyszyn, polski polityk i nauczyciel, poseł."
+  }
+}
