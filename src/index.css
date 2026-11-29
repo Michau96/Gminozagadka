@@ -142,16 +142,6 @@ input {
   animation: trop-in 0.42s cubic-bezier(0.2, 0.8, 0.2, 1), trop-glow 1.15s ease;
 }
 
-.survey-mark .mark-sight {
-  transform-box: fill-box;
-  transform-origin: center;
-  transition: transform 0.45s ease;
-}
-
-.survey-mark:hover .mark-sight {
-  transform: rotate(16deg);
-}
-
 .locality-sign {
   border: 3px solid #fff;
   border-radius: 8px;
@@ -248,10 +238,6 @@ input {
 
   body::before {
     animation: none;
-  }
-
-  .survey-mark .mark-sight {
-    transition: none;
   }
 
   .stamp-in {

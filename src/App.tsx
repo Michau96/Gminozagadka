@@ -45,7 +45,7 @@ export default function App() {
     <main className="mx-auto w-full max-w-[540px] px-4 pb-12 pt-5">
       <header className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-center gap-3">
-          <PolandMark className="h-11 w-11 shrink-0" />
+          <PolandMark className="h-10 w-10 shrink-0" />
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">Codzienna zagadka</p>
             <h1 className="font-display mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">Gminozgadka</h1>

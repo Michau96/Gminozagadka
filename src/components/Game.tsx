@@ -9,7 +9,7 @@ import { useGame } from "../hooks/useGame";
 import { addDays, formatPuzzleNumber, polishDate, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
 import { ATTEMPT_LIMITS, formatClock, isWin, revealedHintCount, scoreGame, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
 import { dailyField } from "../lib/ranking";
-import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, VOIVODESHIP_SPAN_KM } from "../lib/geo";
+import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
 import { ComboBox } from "./ComboBox";
 import { ReportButton, useFeedback } from "./Feedback";
@@ -37,12 +37,24 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
   const revealVoivodeship = state.voivodeshipSolved || state.review || state.stage !== 1;
   const revealed = revealedHintCount(state);
   const [hintToast, setHintToast] = useState(false);
+  const [armedVoivodeship, setArmedVoivodeship] = useState<string | null>(null);
+  const [armedPowiat, setArmedPowiat] = useState<string | null>(null);
   const seenHints = useRef(revealed);
 
   useEffect(() => {
     seenHints.current = revealed;
     setHintToast(false);
+    setArmedVoivodeship(null);
+    setArmedPowiat(null);
   }, [state.puzzleId]);
+
+  useEffect(() => {
+    if (armedVoivodeship && state.voivodeshipGuesses.some((guess) => guess.id === armedVoivodeship)) setArmedVoivodeship(null);
+  }, [armedVoivodeship, state.voivodeshipGuesses]);
+
+  useEffect(() => {
+    if (armedPowiat && state.powiatGuesses.some((guess) => guess.id === armedPowiat)) setArmedPowiat(null);
+  }, [armedPowiat, state.powiatGuesses]);
 
   useEffect(() => {
     const number = formatPuzzleNumber(state.puzzleNumber);
@@ -200,8 +212,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
             {state.stage === 3 && "Zgadnij gminę"}
           </h2>
           <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
-            {state.stage === 1 && "Wybierz na mapie albo z listy. Punktowanych prób jest pięć. Im bliżej celu, tym cieplejszy kolor."}
-            {state.stage === 2 && "Kliknij powiat na mapie albo wyszukaj go na liście. Punktowanych prób jest pięć. Czerwony kolor oznacza sąsiada celu."}
+            {state.stage === 1 && "Wybierz województwo na mapie albo z listy, potem potwierdź strzał. Punktowanych prób jest pięć. Im bliżej celu, tym bardziej zielony kolor."}
+            {state.stage === 2 && "Wybierz powiat na mapie albo z listy, potem potwierdź strzał. Punktowanych prób jest pięć. Im bliżej celu, tym bardziej zielony kolor."}
             {state.stage === 3 && "Jedna z czterech gmin jest celem. Masz dwie próby."}
           </p>
 
@@ -227,6 +239,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                   targetId={puzzle.voivodeshipId}
                   revealTarget={state.review}
                   disabled={state.review}
+                  pendingId={armedVoivodeship}
+                  onPending={setArmedVoivodeship}
                   onSelect={game.guessVoivodeship}
                 />
                 </div>
@@ -238,7 +252,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                   options={VOIVODESHIPS.map((item) => ({ id: item.id, label: item.name })).sort((a, b) =>
                     a.label.localeCompare(b.label, "pl"),
                   )}
-                  onSelect={game.guessVoivodeship}
+                  onSelect={setArmedVoivodeship}
                 />
                 <GuessStack>
                   {state.voivodeshipGuesses.map((guess) => (
@@ -268,6 +282,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                   guesses={state.powiatGuesses}
                   revealTarget={state.review}
                   disabled={state.review}
+                  pendingId={armedPowiat}
+                  onPending={setArmedPowiat}
                   onSelect={game.guessPowiat}
                 />
                 </div>
@@ -277,7 +293,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
                   disabled={state.review}
                   disabledIds={state.powiatGuesses.map((guess) => guess.id)}
                   options={powiatyIn(puzzle.voivodeshipId).map((item) => ({ id: item.id, label: powiatLabel(item) }))}
-                  onSelect={game.guessPowiat}
+                  onSelect={setArmedPowiat}
                 />
                 <GuessStack>
                   {state.powiatGuesses.map((guess) => (
@@ -627,7 +643,7 @@ function HeatGuess({
   const detail = correct
     ? "Trafione"
     : neighbor
-      ? `${formatDistance(distance, direction)} (Gorąco! Sąsiadujesz z celem)`
+      ? `${formatDistance(distance, direction)} · Sąsiadujesz z celem`
       : `${formatDistance(distance, direction)} · ${heatWord(percent)}`;
   return (
     <li className={`rounded-lg px-3 py-3 ${correct ? "bg-emerald-50 dark:bg-emerald-950/40" : "bg-stone-50 dark:bg-slate-800"}`}>
@@ -638,11 +654,11 @@ function HeatGuess({
       <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-stone-200 dark:bg-slate-700">
         <div
           className="h-full rounded-full transition-all duration-500"
-          style={{ width: `${percent}%`, background: correct ? "#15803d" : heatFill(percent) }}
+          style={{ width: `${percent}%`, background: correct ? TARGET_FILL : heatFill(percent) }}
         />
       </div>
       <p className="num mt-2 text-sm font-medium text-stone-700 dark:text-slate-200">
-        {correct ? "Trafione" : `${percent}% blisko celu${percent >= 68 ? " 🔥" : ""}`}
+        {correct ? "Trafione" : `${percent}% blisko celu`}
       </p>
       {!correct && <p className="num mt-1 text-sm text-stone-600 dark:text-slate-300">{detail}</p>}
     </li>

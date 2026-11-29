@@ -8,21 +8,44 @@ const SOUTH = 49.0;
 
 export function PolandMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 64 64" className={`survey-mark ${className ?? ""}`} aria-hidden="true">
+    <svg viewBox="0 0 64 64" className={`gmina-mark ${className ?? ""}`} aria-hidden="true">
+      <GminaMarkArtwork />
+    </svg>
+  );
+}
+
+function GminaMarkArtwork() {
+  return (
+    <>
       <defs>
-        <linearGradient id="survey-mark-fill" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#059669" />
+        <linearGradient id="gmina-mark-fill" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#047857" />
           <stop offset="1" stopColor="#006837" />
         </linearGradient>
       </defs>
-      <rect width="64" height="64" rx="6" fill="url(#survey-mark-fill)" />
-      <path d="M32 4v14M9 55l13.2-11.4M55 55 41.6 43.4" fill="none" stroke="#f8fafc" strokeWidth="1.8" strokeLinecap="square" />
-      <g className="mark-sight" fill="none" stroke="#ffffff" strokeWidth="1.8">
-        <circle cx="32" cy="32" r="11" />
-        <path d="M32 16v6M32 42v6M16 32h6M42 32h6" strokeLinecap="square" />
-        <circle cx="32" cy="32" r="2.3" fill="#ffffff" stroke="none" />
+      <rect width="64" height="64" rx="7" fill="url(#gmina-mark-fill)" />
+      <g fill="none" stroke="#ffffff" strokeOpacity="0.15" strokeWidth="1.25" strokeLinecap="round">
+        <path d="M5 20c10-4 22 6 32 1s16-2 22 2" />
+        <path d="M4 33c12-5 24 7 36 1s14-1 20 3" />
+        <path d="M6 47c11-4 20 5 32 0s15 1 20-2" />
       </g>
-    </svg>
+      <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="5" fill="none" stroke="#ffffff" strokeWidth="1.6" />
+      <g transform="translate(9.6 7.5) scale(0.07)">
+        {Object.values(VOIVODESHIP_PATHS).map((d, index) => (
+          <path key={index} d={d} fill="#ffffff" stroke="#ffffff" strokeWidth={8} strokeLinejoin="round" />
+        ))}
+      </g>
+      <path
+        d="M38.3 47.4C35.8 40.9 41.7 34 41.9 26.8 42 23.4 38.6 21.2 36.2 20.2"
+        fill="none"
+        stroke="#065f46"
+        strokeOpacity="0.5"
+        strokeWidth="1.05"
+        strokeLinecap="round"
+      />
+      <circle cx="38.5" cy="46.8" r="5.2" fill="#f59e0b" opacity="0.38" />
+      <path d="M38.5 43.6 41.7 46.8 38.5 50 35.3 46.8Z" fill="#fbbf24" />
+    </>
   );
 }
 

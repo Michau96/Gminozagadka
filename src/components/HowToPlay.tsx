@@ -124,7 +124,7 @@ function Guide() {
         Codziennie o północy pojawia się jedna tajemnicza gmina w Polsce. Namierz ją w 3 krokach: Województwo, Powiat, Gmina.
       </Block>
       <Block icon={<Flame className="h-5 w-5" />} title="Korzystaj z tropów i mapy">
-        Na start widzisz profil gminy (wielkość, charakter, zamożność) i jedną wskazówkę. Pudło odblokowuje kolejny trop. Obszary na mapie zmieniają kolor w skali ciepło-zimno: im bardziej czerwono, tym bliżej celu. Widać też dystans w km i kierunek.
+        Na start widzisz profil gminy (wielkość, charakter, zamożność) i jedną wskazówkę. Pudło odblokowuje kolejny trop. Obszary na mapie zmieniają kolor wraz z odległością: im bardziej zielono, tym bliżej celu, a im bardziej czerwono, tym dalej. Widać też dystans w km i kierunek.
       </Block>
       <Block icon={<Compass className="h-5 w-5" />} title="System punktacji (max 1000 pkt)">
         <p>

@@ -1,0 +1,824 @@
+{
+  "source": "Rejestr Zabytków NID",
+  "dataset": "https://dane.gov.pl/pl/dataset/1130,rejestr-zabytkow-nieruchomych",
+  "generatedAt": "2026-11-29T17:00:42.340Z",
+  "byTeryt": {
+    "1001042": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "gmina": "Kleszczów",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 1,
+      "hints": []
+    },
+    "1011044": {
+      "teryt": "1011044",
+      "puzzleId": "uniejow",
+      "gmina": "Uniejów",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 8,
+      "hints": [
+        {
+          "hint": "Zamek z XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XIV w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1. poł. XIX w.",
+          "locality": "Czepów"
+        },
+        {
+          "hint": "Młyn z lat 30. XX wieku wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "lata 30. XX w.",
+          "locality": "Wilamów"
+        }
+      ]
+    },
+    "1217011": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "gmina": "Zakopane",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 154,
+      "hints": [
+        {
+          "hint": "Pałac z 1929 - 1930 wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1929 - 1930",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XIX/XX w.",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z 1847 - 1851 wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "1847 - 1851",
+          "locality": null
+        }
+      ]
+    },
+    "1219054": {
+      "teryt": "1219054",
+      "puzzleId": "wieliczka",
+      "gmina": "Wieliczka",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 89,
+      "hints": [
+        {
+          "hint": "Zamek z końca XIII wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "koniec XIII w.",
+          "locality": null
+        },
+        {
+          "hint": "Pałac z 4. ćwieku XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "4. ćw. XVIII w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XVIII/XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XVIII/XIX w.",
+          "locality": "Siercza"
+        }
+      ]
+    },
+    "1418024": {
+      "teryt": "1418024",
+      "puzzleId": "konstancin-jeziorna",
+      "gmina": "Konstancin-Jeziorna",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 204,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1. poł. XIX w.",
+          "locality": "Kawęczyn"
+        },
+        {
+          "hint": "Cmentarz wojenny z czasów I wojny światowej wpisany do rejestru zabytków NID",
+          "category": "cmentarz",
+          "chronology": "1915 - 1918",
+          "locality": "Parcela-Obory"
+        }
+      ]
+    },
+    "1462011": {
+      "teryt": "1462011",
+      "puzzleId": "plock",
+      "gmina": "Płock",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 219,
+      "hints": [
+        {
+          "hint": "Pałac z 2. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "2. poł. XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 2. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "2. poł. XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z XVI wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "XVI w.",
+          "locality": null
+        }
+      ]
+    },
+    "1607074": {
+      "teryt": "1607074",
+      "puzzleId": "paczkow",
+      "gmina": "Paczków",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 120,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z początku XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "pocz. XIX w.",
+          "locality": "Ścibórz"
+        },
+        {
+          "hint": "Ratusz z połowy XVI wieku wpisany do rejestru zabytków NID",
+          "category": "ratusz",
+          "chronology": "poł. XVI w.",
+          "locality": null
+        },
+        {
+          "hint": "Mury obronne z XIV - XV wpisane do rejestru zabytków NID",
+          "category": "mury",
+          "chronology": "XIV - XV",
+          "locality": null
+        }
+      ]
+    },
+    "1610044": {
+      "teryt": "1610044",
+      "puzzleId": "prudnik",
+      "gmina": "Prudnik",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 111,
+      "hints": [
+        {
+          "hint": "Zamek z 1. połowy XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "1. poł. XIV w.",
+          "locality": "Piorunkowice"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XVII/XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XVII/XVIII w.",
+          "locality": "Piorunkowice"
+        },
+        {
+          "hint": "Młyn z 1788 r. wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "1788 r.",
+          "locality": null
+        }
+      ]
+    },
+    "1801084": {
+      "teryt": "1801084",
+      "puzzleId": "ustrzyki-dolne",
+      "gmina": "Ustrzyki Dolne",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 57,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z początku XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "pocz. XX w.",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z końca XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "koniec XVIII w.",
+          "locality": "Krościenko"
+        }
+      ]
+    },
+    "1821022": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "gmina": "Cisna",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 10,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z 1878 - 1947 wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1878 - 1947",
+          "locality": "Dołżyca"
+        }
+      ]
+    },
+    "2002124": {
+      "teryt": "2002124",
+      "puzzleId": "tykocin",
+      "gmina": "Tykocin",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 64,
+      "hints": [
+        {
+          "hint": "Zamek z 2. połowy XVI wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "2. poł. XVI w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 1742 - 1745 wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1742 - 1745",
+          "locality": null
+        },
+        {
+          "hint": "Wiatrak z 1887 r. wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "1887 r.",
+          "locality": null
+        }
+      ]
+    },
+    "2005022": {
+      "teryt": "2005022",
+      "puzzleId": "bialowieza",
+      "gmina": "Białowieża",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 64,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z XIX wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Wiatrak z 1930 - 1940 wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "1930 - 1940",
+          "locality": null
+        }
+      ]
+    },
+    "2205024": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "gmina": "Kartuzy",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 46,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z końca XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XVIII w.",
+          "locality": "Mirachowo"
+        },
+        {
+          "hint": "Młyn z początku XV wieku wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "pocz. XV w.",
+          "locality": null
+        },
+        {
+          "hint": "Klasztor z XV wieku wpisany do rejestru zabytków NID",
+          "category": "klasztor",
+          "chronology": "XV w.",
+          "locality": null
+        }
+      ]
+    },
+    "2208021": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "gmina": "Łeba",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 2,
+      "hints": []
+    },
+    "2211011": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "gmina": "Hel",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 35,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z 1931 - 1939 wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1931 - 1939",
+          "locality": null
+        },
+        {
+          "hint": "Latarnia morska z połowy XIX wieku wpisana do rejestru zabytków NID",
+          "category": "latarnia",
+          "chronology": "poł. XIX w.",
+          "locality": null
+        }
+      ]
+    },
+    "2403031": {
+      "teryt": "2403031",
+      "puzzleId": "wisla",
+      "gmina": "Wisła",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 17,
+      "hints": [
+        {
+          "hint": "Pałac z 1929 - 1930 wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1929 - 1930",
+          "locality": null
+        }
+      ]
+    },
+    "2416064": {
+      "teryt": "2416064",
+      "puzzleId": "ogrodzieniec",
+      "gmina": "Ogrodzieniec",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 7,
+      "hints": [
+        {
+          "hint": "Zamek z XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XIV w.",
+          "locality": "Podzamcze"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XIX w.",
+          "locality": "Giebło"
+        }
+      ]
+    },
+    "2601014": {
+      "teryt": "2601014",
+      "puzzleId": "busko-zdroj",
+      "gmina": "Busko-Zdrój",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 60,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z końca XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XVIII w.",
+          "locality": "Radzanów"
+        },
+        {
+          "hint": "Drewniany kościół z XVII wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "XVII w.",
+          "locality": null
+        },
+        {
+          "hint": "Młyn z 1934 r. wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "1934 r.",
+          "locality": "Skotniki Małe"
+        }
+      ]
+    },
+    "2604034": {
+      "teryt": "2604034",
+      "puzzleId": "checiny",
+      "gmina": "Chęciny",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 75,
+      "hints": [
+        {
+          "hint": "Zamek z przełomu XIII/XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "przełom XIII/XIV w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XIV/XV wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XIV/XV w.",
+          "locality": null
+        },
+        {
+          "hint": "Wiatrak z 1880 r. wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "1880 r.",
+          "locality": "Tokarnia"
+        }
+      ]
+    },
+    "2604074": {
+      "teryt": "2604074",
+      "puzzleId": "lagow",
+      "gmina": "Łagów",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 27,
+      "hints": [
+        {
+          "hint": "Zamek z XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XIV w.",
+          "locality": null
+        },
+        {
+          "hint": "Pałac z przełomu XIX/XX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "przełom XIX/XX w.",
+          "locality": "Toporów"
+        },
+        {
+          "hint": "Mury obronne z XIV wieku wpisane do rejestru zabytków NID",
+          "category": "mury",
+          "chronology": "XIV w.",
+          "locality": null
+        }
+      ]
+    },
+    "2609011": {
+      "teryt": "2609011",
+      "puzzleId": "sandomierz",
+      "gmina": "Sandomierz",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 101,
+      "hints": [
+        {
+          "hint": "Zamek z XV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XV w.",
+          "locality": null
+        },
+        {
+          "hint": "Pałac z 1864 r. wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1864 r.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z lat 20. XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "lata 20. XX w.",
+          "locality": null
+        }
+      ]
+    },
+    "2810024": {
+      "teryt": "2810024",
+      "puzzleId": "mikolajki",
+      "gmina": "Mikołajki",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 86,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XIX/XX w.",
+          "locality": "Lelek"
+        },
+        {
+          "hint": "Wiatrak z XIX wieku wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "XIX w.",
+          "locality": "Jora Wielka"
+        },
+        {
+          "hint": "Młyn z 1911 - 1912 wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "1911 - 1912",
+          "locality": null
+        }
+      ]
+    },
+    "2818034": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "gmina": "Gołdap",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 62,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XIX/XX w.",
+          "locality": null
+        },
+        {
+          "hint": "Cmentarz wojenny z czasów I wojny światowej wpisany do rejestru zabytków NID",
+          "category": "cmentarz",
+          "chronology": "1914 - 1918",
+          "locality": null
+        }
+      ]
+    },
+    "3003011": {
+      "teryt": "3003011",
+      "puzzleId": "gniezno",
+      "gmina": "Gniezno",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 12,
+      "hints": [
+        {
+          "hint": "Pałac z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "koniec XIX w.",
+          "locality": "Zdziechowa"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1. poł. XIX w.",
+          "locality": "Łabiszynek"
+        },
+        {
+          "hint": "Wiatrak z 1896 r. wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "1896 r.",
+          "locality": "Jankowo Dolne"
+        }
+      ]
+    },
+    "3014034": {
+      "teryt": "3014034",
+      "puzzleId": "miedzychod",
+      "gmina": "Międzychód",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 79,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XIX w.",
+          "locality": "Mniszki"
+        }
+      ]
+    },
+    "3207044": {
+      "teryt": "3207044",
+      "puzzleId": "miedzyzdroje",
+      "gmina": "Międzyzdroje",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 61,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z 1898 - 1901 wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1898 - 1901",
+          "locality": null
+        },
+        {
+          "hint": "Klasztor z 1901 - 1902 wpisany do rejestru zabytków NID",
+          "category": "klasztor",
+          "chronology": "1901 - 1902",
+          "locality": null
+        },
+        {
+          "hint": "Latarnia morska z 1905 r. wpisana do rejestru zabytków NID",
+          "category": "latarnia",
+          "chronology": "1905 r.",
+          "locality": null
+        }
+      ]
+    },
+    "3213011": {
+      "teryt": "3213011",
+      "puzzleId": "darlowo",
+      "gmina": "Darłowo",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 36,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "koniec XIX w.",
+          "locality": "Palczewice"
+        }
+      ]
+    },
+    "0614044": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 143,
+      "hints": [
+        {
+          "hint": "Zamek z XIV wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XIV w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 2. połowy XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "2. poł. XVIII w.",
+          "locality": null
+        },
+        {
+          "hint": "Wiatrak z początku XX wieku wpisany do rejestru zabytków NID",
+          "category": "wiatrak",
+          "chronology": "pocz. XX w.",
+          "locality": null
+        }
+      ]
+    },
+    "0201011": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 39,
+      "hints": [
+        {
+          "hint": "Pałac z 1. połowy XVII wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1. poł. XVII w.",
+          "locality": "Kraśnik Dolny"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 2. połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "2. poł. XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Młyn z XVI wieku wpisany do rejestru zabytków NID",
+          "category": "mlyn",
+          "chronology": "XVI w.",
+          "locality": "Kraśnik Dolny"
+        }
+      ]
+    },
+    "0216044": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "gmina": "Polkowice",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 39,
+      "hints": [
+        {
+          "hint": "Zamek z XVII wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "XVII w.",
+          "locality": "Jędrzychów"
+        },
+        {
+          "hint": "Pałac z 1920 - 1930 wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1920 - 1930",
+          "locality": "Kaźmierzów"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 2. połowy XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "2. poł. XVIII w.",
+          "locality": "Żelazny Most"
+        }
+      ]
+    },
+    "0401021": {
+      "teryt": "0401021",
+      "puzzleId": "ciechocinek",
+      "gmina": "Ciechocinek",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 56,
+      "hints": [
+        {
+          "hint": "Pałac z 1900 - 1919 wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "1900 - 1919",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 1931 - 1932 wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1931 - 1932",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z 1894 r. wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "1894 r.",
+          "locality": null
+        }
+      ]
+    },
+    "0419023": {
+      "teryt": "0419023",
+      "puzzleId": "gasawa",
+      "gmina": "Gąsawa",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 25,
+      "hints": [
+        {
+          "hint": "Pałac z połowy XIX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "poł. XIX w.",
+          "locality": "Obudno"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "data nieznana",
+          "locality": "Chomiąża Szlachecka"
+        },
+        {
+          "hint": "Drewniany kościół z XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "XVIII w.",
+          "locality": "Ryszewko"
+        }
+      ]
+    },
+    "0810021": {
+      "teryt": "0810021",
+      "puzzleId": "zagan",
+      "gmina": "Żagań",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 40,
+      "hints": [
+        {
+          "hint": "Zamek z przełomu XV/XVI wieku wpisany do rejestru zabytków NID",
+          "category": "zamek",
+          "chronology": "przełom XV/XVI w.",
+          "locality": "Dzietrzychowice"
+        },
+        {
+          "hint": "Pałac z przełomu XVIII/XIX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "przełom XVIII/XIX w.",
+          "locality": "Gorzupia"
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z przełomu XVII/XVIII wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "przełom XVII/XVIII w.",
+          "locality": "Dybów"
+        }
+      ]
+    },
+    "0620153": {
+      "teryt": "0620153",
+      "puzzleId": "zwierzyniec",
+      "gmina": "Zwierzyniec",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 32,
+      "hints": [
+        {
+          "hint": "Pałac z końca XIX wieku wpisany do rejestru zabytków NID",
+          "category": "palac",
+          "chronology": "koniec XIX w.",
+          "locality": null
+        },
+        {
+          "hint": "Zespół dworsko-parkowy z 1820 r. wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "1820 r.",
+          "locality": null
+        }
+      ]
+    },
+    "0206011": {
+      "teryt": "0206011",
+      "puzzleId": "karpacz",
+      "gmina": "Karpacz",
+      "source": "Rejestr Zabytków NID",
+      "monumentCount": 25,
+      "hints": [
+        {
+          "hint": "Zespół dworsko-parkowy z początku XX wieku wpisany do rejestru zabytków NID",
+          "category": "zespol",
+          "chronology": "pocz. XX w.",
+          "locality": null
+        },
+        {
+          "hint": "Drewniany kościół z przełomu XI/XII wieku wpisany do rejestru zabytków NID",
+          "category": "kosciol",
+          "chronology": "przełom XI/XII w.",
+          "locality": null
+        }
+      ]
+    }
+  }
+}

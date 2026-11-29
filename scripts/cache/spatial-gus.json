@@ -1,0 +1,510 @@
+{
+  "source": "PRG (GeoJSON granic gmin) + BDL GUS",
+  "generatedAt": "2026-11-29T16:48:23.477Z",
+  "variables": {
+    "forestPercent": 194828,
+    "solectwa": 1705255
+  },
+  "byTeryt": {
+    "1001042": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "gmina": "Kleszczów",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "geometryTeryt": "1001042",
+      "neighborCount": 7,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": false,
+      "externalBorderKm": 0,
+      "neighbors": [
+        {
+          "teryt": "1001022",
+          "name": "Bełchatów",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1001052",
+          "name": "Kluki",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1001072",
+          "name": "Szczerców",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1009082",
+          "name": "Sulmierzyce",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1012022",
+          "name": "Dobryszyce",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1012053",
+          "name": "Kamieńsk",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1012082",
+          "name": "Lgota Wielka",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 51.23404,
+        "lng": 19.2926
+      },
+      "capital": "Łódź",
+      "distanceToCapitalKm": 59.5,
+      "forestPercent": 17.3,
+      "forestYear": 2025,
+      "forestHint": null,
+      "solectwa": 10,
+      "solectwaYear": 2024,
+      "bdlId": "051011701042"
+    },
+    "1217011": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "gmina": "Zakopane",
+      "type": "miejska",
+      "voivodeshipId": "malopolskie",
+      "geometryTeryt": "1217011",
+      "neighborCount": 3,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": true,
+      "externalBorderKm": 6.2,
+      "neighbors": [
+        {
+          "teryt": "1217032",
+          "name": "Bukowina Tatrzańska",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1217042",
+          "name": "Kościelisko",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1217052",
+          "name": "Poronin",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 49.27468,
+        "lng": 19.97459
+      },
+      "capital": "Kraków",
+      "distanceToCapitalKm": 87.9,
+      "forestPercent": 51.6,
+      "forestYear": 2025,
+      "forestHint": "Lasy pokrywają ponad 51.6% powierzchni tej gminy",
+      "solectwa": null,
+      "solectwaYear": null,
+      "bdlId": "011216917011"
+    },
+    "1821022": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "gmina": "Cisna",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "geometryTeryt": "1821022",
+      "neighborCount": 5,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": true,
+      "externalBorderKm": 33.4,
+      "neighbors": [
+        {
+          "teryt": "1801032",
+          "name": "Czarna",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1801052",
+          "name": "Lutowiska",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1817042",
+          "name": "Komańcza",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1821012",
+          "name": "Baligród",
+          "cityCounty": false
+        },
+        {
+          "teryt": "1821052",
+          "name": "Solina",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 49.18073,
+        "lng": 22.39218
+      },
+      "capital": "Rzeszów",
+      "distanceToCapitalKm": 99.8,
+      "forestPercent": 88.4,
+      "forestYear": 2025,
+      "forestHint": "Lasy pokrywają ponad 88.4% powierzchni tej gminy",
+      "solectwa": 7,
+      "solectwaYear": 2024,
+      "bdlId": "061813321022"
+    },
+    "2205024": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "gmina": "Kartuzy",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "pomorskie",
+      "geometryTeryt": "2205023",
+      "neighborCount": 8,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": false,
+      "externalBorderKm": 0,
+      "neighbors": [
+        {
+          "teryt": "2205012",
+          "name": "Chmielno",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2205032",
+          "name": "Przodkowo",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2205042",
+          "name": "Sierakowice",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2205052",
+          "name": "Somonino",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2205062",
+          "name": "Stężyca",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2205083",
+          "name": "Żukowo",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2215062",
+          "name": "Linia",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2215092",
+          "name": "Szemud",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 54.35806,
+        "lng": 18.12041
+      },
+      "capital": "Gdańsk",
+      "distanceToCapitalKm": 34.1,
+      "forestPercent": 45.9,
+      "forestYear": 2025,
+      "forestHint": "Lasy pokrywają ponad 45.9% powierzchni tej gminy",
+      "solectwa": 24,
+      "solectwaYear": 2024,
+      "bdlId": "042214005023"
+    },
+    "2208021": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "gmina": "Łeba",
+      "type": "miejska",
+      "voivodeshipId": "pomorskie",
+      "geometryTeryt": "2208021",
+      "neighborCount": 3,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": true,
+      "externalBorderKm": 11.6,
+      "neighbors": [
+        {
+          "teryt": "2208052",
+          "name": "Wicko",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2212092",
+          "name": "Smołdzino",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2215042",
+          "name": "Choczewo",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 54.76311,
+        "lng": 17.5697
+      },
+      "capital": "Gdańsk",
+      "distanceToCapitalKm": 83.1,
+      "forestPercent": 47.8,
+      "forestYear": 2025,
+      "forestHint": "Lasy pokrywają ponad 47.8% powierzchni tej gminy",
+      "solectwa": null,
+      "solectwaYear": null,
+      "bdlId": "042214108021"
+    },
+    "2211011": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "gmina": "Hel",
+      "type": "miejska",
+      "voivodeshipId": "pomorskie",
+      "geometryTeryt": "2211011",
+      "neighborCount": 3,
+      "bordersCityCounty": true,
+      "bordersVoivodeship": false,
+      "bordersCountry": true,
+      "externalBorderKm": 12.2,
+      "neighbors": [
+        {
+          "teryt": "2211023",
+          "name": "Jastarnia",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2211052",
+          "name": "Kosakowo",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2262011",
+          "name": "Gdynia",
+          "cityCounty": true
+        }
+      ],
+      "centroid": {
+        "lat": 54.62257,
+        "lng": 18.74966
+      },
+      "capital": "Gdańsk",
+      "distanceToCapitalKm": 30.8,
+      "forestPercent": 16.1,
+      "forestYear": 2025,
+      "forestHint": null,
+      "solectwa": null,
+      "solectwaYear": null,
+      "bdlId": "042214011011"
+    },
+    "2818034": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "gmina": "Gołdap",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "geometryTeryt": "2818033",
+      "neighborCount": 4,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": true,
+      "bordersCountry": true,
+      "externalBorderKm": 23.6,
+      "neighbors": [
+        {
+          "teryt": "2012022",
+          "name": "Filipów",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2813032",
+          "name": "Kowale Oleckie",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2818012",
+          "name": "Banie Mazurskie",
+          "cityCounty": false
+        },
+        {
+          "teryt": "2818022",
+          "name": "Dubeninki",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 54.2656,
+        "lng": 22.31206
+      },
+      "capital": "Olsztyn",
+      "distanceToCapitalKm": 131.4,
+      "forestPercent": 27.7,
+      "forestYear": 2025,
+      "forestHint": null,
+      "solectwa": 32,
+      "solectwaYear": 2024,
+      "bdlId": "042815518033"
+    },
+    "0614044": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubelskie",
+      "geometryTeryt": "0614043",
+      "neighborCount": 6,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": false,
+      "externalBorderKm": 0,
+      "neighbors": [
+        {
+          "teryt": "0612032",
+          "name": "Karczmiska",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0612072",
+          "name": "Wilków",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0614011",
+          "name": "Puławy",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0614032",
+          "name": "Janowiec",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0614053",
+          "name": "Końskowola",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0614103",
+          "name": "Wąwolnica",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 51.32113,
+        "lng": 21.99287
+      },
+      "capital": "Lublin",
+      "distanceToCapitalKm": 40.9,
+      "forestPercent": 22.3,
+      "forestYear": 2025,
+      "forestHint": null,
+      "solectwa": 14,
+      "solectwaYear": 2024,
+      "bdlId": "060611214043"
+    },
+    "0201011": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "type": "miejska",
+      "voivodeshipId": "dolnoslaskie",
+      "geometryTeryt": "0201011",
+      "neighborCount": 1,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": false,
+      "externalBorderKm": 0,
+      "neighbors": [
+        {
+          "teryt": "0201022",
+          "name": "Bolesławiec",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 51.26081,
+        "lng": 15.56123
+      },
+      "capital": "Wrocław",
+      "distanceToCapitalKm": 104.4,
+      "forestPercent": 19.1,
+      "forestYear": 2025,
+      "forestHint": null,
+      "solectwa": null,
+      "solectwaYear": null,
+      "bdlId": "030210101011"
+    },
+    "0216044": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "gmina": "Polkowice",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "geometryTeryt": "0216043",
+      "neighborCount": 6,
+      "bordersCityCounty": false,
+      "bordersVoivodeship": false,
+      "bordersCountry": false,
+      "externalBorderKm": 0,
+      "neighbors": [
+        {
+          "teryt": "0203032",
+          "name": "Jerzmanowa",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0211022",
+          "name": "Lubin",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0211032",
+          "name": "Rudna",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0216013",
+          "name": "Chocianów",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0216032",
+          "name": "Grębocice",
+          "cityCounty": false
+        },
+        {
+          "teryt": "0216062",
+          "name": "Radwanice",
+          "cityCounty": false
+        }
+      ],
+      "centroid": {
+        "lat": 51.49991,
+        "lng": 16.07781
+      },
+      "capital": "Wrocław",
+      "distanceToCapitalKm": 79.8,
+      "forestPercent": 46.3,
+      "forestYear": 2025,
+      "forestHint": "Lasy pokrywają ponad 46.3% powierzchni tej gminy",
+      "solectwa": 15,
+      "solectwaYear": 2024,
+      "bdlId": "030210216043"
+    }
+  }
+}

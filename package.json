@@ -8,7 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "update-gus": "node scripts/fetch-gus-data.mjs",
-    "enrich-wiki": "node scripts/enrich-wikipedia.mjs"
+    "enrich-wiki": "node scripts/enrich-wikipedia.mjs",
+    "enrich-spatial": "node scripts/enrich-spatial-and-gus.mjs",
+    "enrich-nid": "node scripts/enrich-nid.mjs"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

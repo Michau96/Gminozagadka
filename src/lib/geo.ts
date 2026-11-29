@@ -56,19 +56,26 @@ export function heatColor(distanceKm: number, neighbor: boolean, spanKm = VOIVOD
   return heatFill(closenessPercent(distanceKm, neighbor, spanKm));
 }
 
+export const DISTANCE_SCALE = "linear-gradient(90deg,#b91c1c,#dc2626,#f97316,#eab308,#65a30d,#22c55e)";
+export const TARGET_FILL = "#006837";
+
 export function heatFill(percent: number): string {
-  if (percent >= 88) return "#b42318";
-  if (percent >= 68) return "#e85d04";
-  if (percent >= 48) return "#f08a24";
-  if (percent >= 30) return "#e6b325";
-  return "#f3e6c4";
+  if (percent >= 88) return "#22c55e";
+  if (percent >= 68) return "#65a30d";
+  if (percent >= 48) return "#eab308";
+  if (percent >= 30) return "#f97316";
+  return "#b91c1c";
+}
+
+export function heatInk(percent: number): "light" | "dark" {
+  return percent >= 30 && percent < 68 ? "dark" : "light";
 }
 
 export function heatWord(percent: number): string {
-  if (percent >= 88) return "Gorąco";
-  if (percent >= 68) return "Ciepło";
-  if (percent >= 42) return "Letnio";
-  return "Zimno";
+  if (percent >= 88) return "Blisko";
+  if (percent >= 68) return "Niedaleko";
+  if (percent >= 42) return "Średnio";
+  return "Daleko";
 }
 
 const POLISH_ASCII: Record<string, string> = {
