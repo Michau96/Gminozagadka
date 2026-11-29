@@ -1,0 +1,881 @@
+{
+  "generatedAt": "2026-11-29T18:08:27.670Z",
+  "byId": {
+    "kleszczow": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "gmina": "Kleszczów",
+      "type": "wiejska",
+      "hints": [
+        "To gmina wiejska licząca około 6420 mieszkańców. W skład gminy wchodzi 10 sołectw.",
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody.",
+        "Na mapie to wieś, ale jej budżet zawstydza niejedno duże miasto.",
+        "Od stolicy województwa dzieli ją około 60 km.",
+        "To gmina leżąca na uboczu głównych szlaków. Nie ma tu żadnej drogi krajowej ani czynnego przystanku kolejowego."
+      ],
+      "extras": [
+        "W okolicy opisany jest obiekt: Cieślowizna.",
+        "W okolicy opisany jest obiekt: Folwark.",
+        "W granicach gminy wznosi się Dębowa Góra.",
+        "Gmina graniczy bezpośrednio z 7 innymi gminami."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "leba": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "gmina": "Łeba",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 3280 mieszkańców. Lasy pokrywają ponad 47.8% powierzchni tej gminy.",
+        "Ta gmina leży w granicach parku narodowego: Słowiński Park Narodowy.",
+        "Z tą okolicą związana jest osoba: Jan Szomburg, polski ekonomista.",
+        "Z tą okolicą związana jest osoba: Marcin Weiher.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tutejszą miejscowością związana jest postać: Jan Szomburg, polski ekonomista.",
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody.",
+        "W granicach gminy leży 1 nazwane jezioro.",
+        "W granicach gminy wznosi się Piaszczysta."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "zakopane": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "gmina": "Zakopane",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 26 800 mieszkańców. Lasy pokrywają ponad 51.6% powierzchni tej gminy.",
+        "W granicach gminy leży 20 nazwanych jezior.",
+        "Pałac z 1929 - 1930 wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Andrzej Gąsienica-Józkowy, ratownik TOPR.",
+        "Przez teren tej gminy przebiega droga krajowa DK47."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Kacper Guńka, polski biathlonista.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Gąsienica-Józkowy, ratownik TOPR.",
+        "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID.",
+        "Drewniany kościół z 1847 - 1851 wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "kartuzy": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "gmina": "Kartuzy",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 34 800 mieszkańców. Lasy pokrywają ponad 45.9% powierzchni tej gminy.",
+        "Ta gmina leży w granicach parku krajobrazowego: Kaszubski Park Krajobrazowy.",
+        "Zespół dworsko-parkowy z końca XVIII wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Andrzej Wroński, polski zapaśnik, dwukrotny mistrz olimpijski.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Martin Schneider.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Wroński, polski zapaśnik, dwukrotny mistrz olimpijski.",
+        "Młyn z początku XV wieku wpisany do rejestru zabytków NID.",
+        "Klasztor z XV wieku wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "kazimierz-dolny": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6480 mieszkańców. W skład gminy wchodzi 14 sołectw.",
+        "Ta gmina leży w granicach parku krajobrazowego objętego rejestrem GDOŚ.",
+        "Zamek z XIV wieku wpisany do rejestru zabytków NID.",
+        "Od stolicy województwa dzieli ją około 41 km.",
+        "To gmina leżąca na uboczu głównych szlaków. Nie ma tu żadnej drogi krajowej ani czynnego przystanku kolejowego."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Andrzej Madej, polski ksiądz katolicki.",
+        "Z tą okolicą związana jest osoba: Hilary Minc, polski polityk komunistyczny i ekonomista.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Madej, polski ksiądz katolicki.",
+        "Zespół dworsko-parkowy z 2. połowy XVIII wieku wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "boleslawiec": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 37 600 mieszkańców. Gmina graniczy bezpośrednio z 1 innymi gminami.",
+        "W granicach gminy wznosi się Kozia Górka.",
+        "Pałac z 1. połowy XVII wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Bożena Aksamit, polska dziennikarka.",
+        "Przez teren tej gminy przebiega droga krajowa DK94."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Romuald Gawlik.",
+        "Z tutejszą miejscowością związana jest postać: Bożena Aksamit, polska dziennikarka.",
+        "Zespół dworsko-parkowy z 2. połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "Młyn z XVI wieku wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "goldap": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "gmina": "Gołdap",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 20 100 mieszkańców. W skład gminy wchodzi 32 sołectwa.",
+        "Ta gmina leży w granicach parku krajobrazowego: Park Krajobrazowy Puszczy Rominckiej.",
+        "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Herbert Ehrenberg, niemiecki polityk.",
+        "Przez teren tej gminy przebiega droga krajowa DK65."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Richard Skowronnek.",
+        "Z tutejszą miejscowością związana jest postać: Herbert Ehrenberg, niemiecki polityk.",
+        "Cmentarz wojenny z czasów I wojny światowej wpisany do rejestru zabytków NID.",
+        "Na terenie tej gminy znajdują się 3 rezerwaty przyrody."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "hel": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "gmina": "Hel",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 3120 mieszkańców. Gmina graniczy bezpośrednio z 3 innymi gminami.",
+        "Ta gmina leży w granicach parku krajobrazowego: Nadmorski Park Krajobrazowy.",
+        "Zespół dworsko-parkowy z 1931 - 1939 wpisany do rejestru zabytków NID.",
+        "Od stolicy województwa dzieli ją około 31 km.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Cezary Zybała-Strzelecki, polski muzyk.",
+        "Z tą okolicą związana jest osoba: Jerzy Budzisz, polski polityk.",
+        "Z tutejszą miejscowością związana jest postać: Cezary Zybała-Strzelecki, polski muzyk.",
+        "W okolicy opisany jest obiekt: Klasztor Franciszkanów w Helu."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "polkowice": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "gmina": "Polkowice",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 27 400 mieszkańców. Lasy pokrywają ponad 46.3% powierzchni tej gminy.",
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody.",
+        "Zamek z XVII wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Brat Cyprian z Czerwonego Klasztoru, słowacki farmaceuta.",
+        "Przez teren tej gminy przebiega droga ekspresowa S3."
+      ],
+      "extras": [
+        "Z tutejszą miejscowością związana jest postać: Brat Cyprian z Czerwonego Klasztoru, słowacki farmaceuta.",
+        "Pałac z 1920 - 1930 wpisany do rejestru zabytków NID.",
+        "Zespół dworsko-parkowy z 2. połowy XVIII wieku wpisany do rejestru zabytków NID.",
+        "W granicach gminy leży 12 nazwanych wzniesień."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "cisna": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "gmina": "Cisna",
+      "type": "wiejska",
+      "hints": [
+        "To gmina wiejska licząca około 1680 mieszkańców. Lasy pokrywają ponad 88.4% powierzchni tej gminy.",
+        "Ta gmina leży w granicach parku narodowego: Bieszczadzki Park Narodowy.",
+        "Zespół dworsko-parkowy z 1878 - 1947 wpisany do rejestru zabytków NID.",
+        "Od stolicy województwa dzieli ją około 100 km.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Adam Zwass, polski i amerykański ekonomista.",
+        "Z tutejszą miejscowością związana jest postać: Adam Zwass, polski i amerykański ekonomista.",
+        "Ta gmina leży w granicach parku krajobrazowego objętego rejestrem GDOŚ.",
+        "Na terenie tej gminy znajdują się 3 rezerwaty przyrody."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "GDOŚ / PRNG",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "konstancin-jeziorna": {
+      "teryt": "1418024",
+      "puzzleId": "konstancin-jeziorna",
+      "gmina": "Konstancin-Jeziorna",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 24 800 mieszkańców.",
+        "Przez teren tej gminy przebiega droga krajowa DK79.",
+        "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Andrzej Malina, polski zapaśnik.",
+        "Cmentarz wojenny z czasów I wojny światowej wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Henryk Szlązak, polski zapaśnik.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Malina, polski zapaśnik.",
+        "To nie centrum metropolii, ale ludzie przyjeżdżają tu właśnie po to, żeby od niej odpocząć.",
+        "Leży w zamożnym pierścieniu południowej stolicy, między willami a starorzeczem."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "plock": {
+      "teryt": "1462011",
+      "puzzleId": "plock",
+      "gmina": "Płock",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 112 000 mieszkańców.",
+        "Przez teren tej gminy przebiegają drogi krajowe DK60 oraz DK62.",
+        "Pałac z 2. połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Bonifacy Witkowski, polski architekt.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Borys Przedpełski, polski teolog.",
+        "Z tutejszą miejscowością związana jest postać: Bonifacy Witkowski, polski architekt.",
+        "Zespół dworsko-parkowy z 2. połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "Drewniany kościół z XVI wieku wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "wisla": {
+      "teryt": "2403031",
+      "puzzleId": "wisla",
+      "gmina": "Wisła",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 10 600 mieszkańców.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim.",
+        "Pałac z 1929 - 1930 wpisany do rejestru zabytków NID.",
+        "Zimą przyjeżdża się tu po śnieg, latem po szlaki, a nie po fabrykę.",
+        "Miasto leży w górskim powiecie przy południowej granicy, nad rzeką o tej samej nazwie co państwo."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Adam Małysz, polski skoczek narciarski i kierowca rajdowy.",
+        "Z tą okolicą związana jest osoba: Jerzy Pilch, polski pisarz, publicysta, scenarzysta (1952-2020).",
+        "Z tutejszą miejscowością związana jest postać: Adam Małysz, polski skoczek narciarski i kierowca rajdowy.",
+        "W okolicy opisany jest obiekt: Skocznia narciarska im. Adama Małysza."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "ogrodzieniec": {
+      "teryt": "2416064",
+      "puzzleId": "ogrodzieniec",
+      "gmina": "Ogrodzieniec",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8900 mieszkańców.",
+        "Przez teren tej gminy przebiega droga krajowa DK78.",
+        "Zamek z XIV wieku wpisany do rejestru zabytków NID.",
+        "Skały są tu ważniejsze niż kominy, choć przemysłowa aglomeracja leży niedaleko.",
+        "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Anna Nemś, polski polityk.",
+        "Z tą okolicą związana jest osoba: Agata Stanek, polska lekarka, internistka i angiolog.",
+        "Z tutejszą miejscowością związana jest postać: Anna Nemś, polski polityk.",
+        "Gmina należy do wapiennego pasa na północy śląskiego województwa."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "gniezno": {
+      "teryt": "3003011",
+      "puzzleId": "gniezno",
+      "gmina": "Gniezno",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 66 200 mieszkańców.",
+        "Przez teren tej gminy przebiega droga krajowa DK15.",
+        "Pałac z końca XIX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Teresa Łubińska-Kalinowska, polska artystka, tkaczka.",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Bożena Osmólska-Piskorska, docent, doktor habilitowany, znawczyni historii literatury polskiej, członkini organizacji \"Ojczyzna\", filolożka.",
+        "Z tutejszą miejscowością związana jest postać: Teresa Łubińska-Kalinowska, polska artystka, tkaczka.",
+        "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "Wiatrak z 1896 r. wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "OpenStreetMap",
+        "Wikipedia"
+      ]
+    },
+    "miedzychod": {
+      "teryt": "3014034",
+      "puzzleId": "miedzychod",
+      "gmina": "Międzychód",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 18 400 mieszkańców.",
+        "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Karl Eduard Nobiling.",
+        "Wakacje spędza się tu na wodzie, nie w górach i nie nad morzem."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Manuel Joël.",
+        "Z tutejszą miejscowością związana jest postać: Karl Eduard Nobiling.",
+        "Powiat jest mały i leży przy zachodniej granicy Wielkopolski, nad Wartą."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "miedzyzdroje": {
+      "teryt": "3207044",
+      "puzzleId": "miedzyzdroje",
+      "gmina": "Międzyzdroje",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 5400 mieszkańców.",
+        "Zespół dworsko-parkowy z 1898 - 1901 wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Albert Sauer, niemiecki zbrodniarz wojenny.",
+        "Klasztor z 1901 - 1902 wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Carl Köhn.",
+        "Z tutejszą miejscowością związana jest postać: Albert Sauer, niemiecki zbrodniarz wojenny.",
+        "Latarnia morska z 1905 r. wpisana do rejestru zabytków NID.",
+        "Latem liczba gości wielokrotnie przebija liczbę mieszkańców."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "darlowo": {
+      "teryt": "3213011",
+      "puzzleId": "darlowo",
+      "gmina": "Darłowo",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 13 600 mieszkańców.",
+        "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Eryk Pomorski, książę pomorski, król Norwegii, Danii i Szwecji.",
+        "Morze jest blisko, ale historyczne centrum leży kawałek w górę rzeki."
+      ],
+      "extras": [
+        "Z tutejszą miejscowością związana jest postać: Eryk Pomorski, książę pomorski, król Norwegii, Danii i Szwecji.",
+        "Powiat słynie z nadmorskich miejscowości, a jego siedziba nie jest tym miastem.",
+        "Zamek książąt pomorskich stoi nad rzeką, która rozdziela się tuż przed Bałtykiem."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "ciechocinek": {
+      "teryt": "0401021",
+      "puzzleId": "ciechocinek",
+      "gmina": "Ciechocinek",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 10 400 mieszkańców.",
+        "Pałac z 1900 - 1919 wpisany do rejestru zabytków NID.",
+        "Ludzie przyjeżdżają tu leczyć się solą, choć do morza jest bardzo daleko.",
+        "Zespół dworsko-parkowy z 1931 - 1932 wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Anna Jachnina, polska reporterka radiowa.",
+        "Z tą okolicą związana jest osoba: Dow Ben-Me’ir.",
+        "Z tutejszą miejscowością związana jest postać: Anna Jachnina, polska reporterka radiowa.",
+        "Drewniany kościół z 1894 r. wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "gasawa": {
+      "teryt": "0419023",
+      "puzzleId": "gasawa",
+      "gmina": "Gąsawa",
+      "type": "wiejska",
+      "hints": [
+        "To gmina wiejska licząca około 5400 mieszkańców.",
+        "Pałac z połowy XIX wieku wpisany do rejestru zabytków NID.",
+        "To wieś, ale jej muzeum na wolnym powietrzu zna cała Polska.",
+        "Zespół dworsko-parkowy wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "W okolicy opisany jest obiekt: Jezioro Godawskie.",
+        "Drewniany kościół z XVIII wieku wpisany do rejestru zabytków NID.",
+        "Gmina leży w pałuckim powiecie, między jeziorami a rolniczymi polami.",
+        "Za wsią, na półwyspie, zrekonstruowano gród sprzed żelaznej epoki."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "lagow": {
+      "teryt": "2604074",
+      "puzzleId": "lagow",
+      "gmina": "Łagów",
+      "type": "wiejska",
+      "hints": [
+        "To gmina wiejska licząca około 5100 mieszkańców.",
+        "Zamek z XIV wieku wpisany do rejestru zabytków NID.",
+        "Wakacje oznaczają tu jeziora i mury, nie narty ani plażę.",
+        "Pałac z przełomu XIX/XX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Stefan Bembiński, polski polityk, żołnierz AK.",
+        "Z tutejszą miejscowością związana jest postać: Stefan Bembiński, polski polityk, żołnierz AK.",
+        "Mury obronne z XIV wieku wpisane do rejestru zabytków NID.",
+        "Gmina jest wiejska i leży w powiecie, którego siedziba stoi przy drodze na zachód."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "zagan": {
+      "teryt": "0810021",
+      "puzzleId": "zagan",
+      "gmina": "Żagań",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 25 200 mieszkańców.",
+        "Zamek z przełomu XV/XVI wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Stanisław Tomczyszyn, polski polityk i nauczyciel, poseł.",
+        "Pałac z przełomu XVIII/XIX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tutejszą miejscowością związana jest postać: Stanisław Tomczyszyn, polski polityk i nauczyciel, poseł.",
+        "Zespół dworsko-parkowy z przełomu XVII/XVIII wieku wpisany do rejestru zabytków NID.",
+        "Miasto ma barokową rezydencję, ale jego najcięższa historia jest wojenna.",
+        "Jest siedzibą powiatu na południu lubuskiego, nad rzeką płynącą ku Odrze."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "paczkow": {
+      "teryt": "1607074",
+      "puzzleId": "paczkow",
+      "gmina": "Paczków",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 11 800 mieszkańców.",
+        "Zespół dworsko-parkowy z początku XIX wieku wpisany do rejestru zabytków NID.",
+        "Obronne mury są tu ważniejsze niż przemysł, choć region żył kiedyś z rzemiosła.",
+        "Ratusz z połowy XVI wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Joseph Schröter, niemiecki lekarz, botanik i mykolog.",
+        "Z tutejszą miejscowością związana jest postać: Joseph Schröter, niemiecki lekarz, botanik i mykolog.",
+        "Mury obronne z XIV - XV wpisane do rejestru zabytków NID.",
+        "Gmina leży przy czeskiej granicy, w powiecie, którego siedziba ma własną twierdzę."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "prudnik": {
+      "teryt": "1610044",
+      "puzzleId": "prudnik",
+      "gmina": "Prudnik",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 27 200 mieszkańców.",
+        "Zamek z 1. połowy XIV wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Jacek Mielcarek, polski klarnecista, saksofonista, kompozytor.",
+        "Zespół dworsko-parkowy z przełomu XVII/XVIII wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Adam Krawutzcky.",
+        "Z tutejszą miejscowością związana jest postać: Jacek Mielcarek, polski klarnecista, saksofonista, kompozytor.",
+        "Młyn z 1788 r. wpisany do rejestru zabytków NID.",
+        "Za ostatnimi ulicami zaczyna się już inne państwo, a nie kolejne polskie miasto."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "bialowieza": {
+      "teryt": "2005022",
+      "puzzleId": "bialowieza",
+      "gmina": "Białowieża",
+      "type": "wiejska",
+      "hints": [
+        "To gmina wiejska licząca około 2100 mieszkańców.",
+        "Zespół dworsko-parkowy z końca XIX wieku wpisany do rejestru zabytków NID.",
+        "Mieszkańców jest tu garstka, a chronionego lasu więcej niż w niejednym powiecie.",
+        "Drewniany kościół z XIX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Gawrił Ilizarow, radziecki ortopeda.",
+        "Z tą okolicą związana jest osoba: Aleksander Waszkiewicz, polski generał brygady (†1945).",
+        "Z tutejszą miejscowością związana jest postać: Gawrił Ilizarow, radziecki ortopeda.",
+        "Wiatrak z 1930 - 1940 wpisany do rejestru zabytków NID."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "tykocin": {
+      "teryt": "2002124",
+      "puzzleId": "tykocin",
+      "gmina": "Tykocin",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6300 mieszkańców.",
+        "Zamek z 2. połowy XVI wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Jan Klemens Branicki, hetman wielki koronny, kasztelan i wojewoda krakowski.",
+        "Zespół dworsko-parkowy z 1742 - 1745 wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Stanisław Redens.",
+        "Z tutejszą miejscowością związana jest postać: Jan Klemens Branicki, hetman wielki koronny, kasztelan i wojewoda krakowski.",
+        "Wiatrak z 1887 r. wpisany do rejestru zabytków NID.",
+        "To małe miasto, które kiedyś było ważniejsze od dzisiejszej stolicy województwa."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "checiny": {
+      "teryt": "2604034",
+      "puzzleId": "checiny",
+      "gmina": "Chęciny",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 14 800 mieszkańców.",
+        "Zamek z przełomu XIII/XIV wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Szymon Huberband, polski rabin, historyk samouk.",
+        "Zespół dworsko-parkowy z przełomu XIV/XV wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Ryszard Zapała, polski kolarz szosowy.",
+        "Z tutejszą miejscowością związana jest postać: Szymon Huberband, polski rabin, historyk samouk.",
+        "Wiatrak z 1880 r. wpisany do rejestru zabytków NID.",
+        "Ruiny widać z daleka, a stolica województwa jest na tyle blisko, że da się dojechać na jeden spacer."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "busko-zdroj": {
+      "teryt": "2601014",
+      "puzzleId": "busko-zdroj",
+      "gmina": "Busko-Zdrój",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 32 200 mieszkańców.",
+        "Zespół dworsko-parkowy z końca XVIII wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Jan Wacław Machajski, polski działacz anarchistyczny.",
+        "Drewniany kościół z XVII wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Liroy, polski raper i polityk.",
+        "Z tutejszą miejscowością związana jest postać: Jan Wacław Machajski, polski działacz anarchistyczny.",
+        "W okolicy opisany jest obiekt: Willa dr. Byrkowskiego.",
+        "W okolicy opisany jest obiekt: Willa „Wersal”."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "sandomierz": {
+      "teryt": "2609011",
+      "puzzleId": "sandomierz",
+      "gmina": "Sandomierz",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 23 200 mieszkańców.",
+        "Zamek z XV wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Anna Haba, polska aktorka.",
+        "Pałac z 1864 r. wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Zbigniew Kaleta, polski patofizjolog.",
+        "Z tutejszą miejscowością związana jest postać: Anna Haba, polska aktorka.",
+        "Zespół dworsko-parkowy z lat 20. XX wieku wpisany do rejestru zabytków NID.",
+        "Stare miasto stoi na wysokiej skarpie, a w dole płynie wielka rzeka."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "uniejow": {
+      "teryt": "1011044",
+      "puzzleId": "uniejow",
+      "gmina": "Uniejów",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 7000 mieszkańców.",
+        "Zamek z XIV wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Szczepan Ścibior, oficer Wojska Polskiego.",
+        "Zespół dworsko-parkowy z 1. połowy XIX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Cezary Wolf, polski polityk.",
+        "Z tutejszą miejscowością związana jest postać: Szczepan Ścibior, oficer Wojska Polskiego.",
+        "Młyn z lat 30. XX wieku wpisany do rejestru zabytków NID.",
+        "Gorąca woda wyciągnęła to małe miasto z cienia znacznie większych sąsiadów."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "zwierzyniec": {
+      "teryt": "0620153",
+      "puzzleId": "zwierzyniec",
+      "gmina": "Zwierzyniec",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6800 mieszkańców.",
+        "Pałac z końca XIX wieku wpisany do rejestru zabytków NID.",
+        "Las i park są tu ważniejsze niż fabryka, a miasteczko jest małe.",
+        "Zespół dworsko-parkowy z 1820 r. wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "W okolicy opisany jest obiekt: Jarugi.",
+        "W okolicy opisany jest obiekt: Obszar ochrony ścisłej Jarugi.",
+        "Gmina leży na południe od renesansowego miasta, w tym samym ziemskim powiecie.",
+        "Na stawie stoi kościół na wyspie, a za bramą zaczyna się park narodowy."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "wieliczka": {
+      "teryt": "1219054",
+      "puzzleId": "wieliczka",
+      "gmina": "Wieliczka",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 64 000 mieszkańców.",
+        "Zamek z końca XIII wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Henryk Ptak, polski poeta, uczestnik I wojny światowej, porucznik rezerwy Wojska Polskiego.",
+        "Pałac z 4. ćwieku XVIII wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tutejszą miejscowością związana jest postać: Henryk Ptak, polski poeta, uczestnik I wojny światowej, porucznik rezerwy Wojska Polskiego.",
+        "Zespół dworsko-parkowy z przełomu XVIII/XIX wieku wpisany do rejestru zabytków NID.",
+        "Najsłynniejsza część gminy jest pod ziemią, a nie na rynku.",
+        "Leży tuż za południową stolicą, w powiecie, który sam wziął od niej nazwę."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "mikolajki": {
+      "teryt": "2810024",
+      "puzzleId": "mikolajki",
+      "gmina": "Mikołajki",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8300 mieszkańców.",
+        "Zespół dworsko-parkowy z przełomu XIX/XX wieku wpisany do rejestru zabytków NID.",
+        "Z tą okolicą związana jest osoba: Gustav Casmir.",
+        "Wiatrak z XIX wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Rudolf Gercke.",
+        "Z tutejszą miejscowością związana jest postać: Gustav Casmir.",
+        "Młyn z 1911 - 1912 wpisany do rejestru zabytków NID.",
+        "Sezon trwa tu tyle, ile da się pływać, a zimą miasto wyraźnie cichnie."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "ustrzyki-dolne": {
+      "teryt": "1801084",
+      "puzzleId": "ustrzyki-dolne",
+      "gmina": "Ustrzyki Dolne",
+      "type": "miejsko-wiejska",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 17 300 mieszkańców.",
+        "Zespół dworsko-parkowy z początku XX wieku wpisany do rejestru zabytków NID.",
+        "To największe miasteczko w powiecie, w którym poza nim są już prawie same lasy.",
+        "Drewniany kościół z końca XVIII wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Eugeniusz Waniek, polski malarz (1906-2009).",
+        "Z tutejszą miejscowością związana jest postać: Eugeniusz Waniek, polski malarz (1906-2009).",
+        "Leży na południowym wschodzie, przy drodze, którą wjeżdża się w połoniny.",
+        "Powiat ma tylko trzy gminy, a ta jest jego siedzibą."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    },
+    "karpacz": {
+      "teryt": "0206011",
+      "puzzleId": "karpacz",
+      "gmina": "Karpacz",
+      "type": "miejska",
+      "hints": [
+        "To gmina miejska licząca około 4500 mieszkańców.",
+        "Zespół dworsko-parkowy z początku XX wieku wpisany do rejestru zabytków NID.",
+        "Mieszkańców jest niewielu, a zimą kolejka na stok bywa dłuższa niż główna ulica.",
+        "Drewniany kościół z przełomu XI/XII wieku wpisany do rejestru zabytków NID."
+      ],
+      "extras": [
+        "Z tą okolicą związana jest osoba: Jan Kasielski, polski saneczkarz.",
+        "Z tą okolicą związana jest osoba: Piotr Sienkiewicz, polski inżynier, cybernetyk.",
+        "Z tutejszą miejscowością związana jest postać: Jan Kasielski, polski saneczkarz.",
+        "Miasto leży w górskim powiecie, którego nazwa pochodzi od pasma, a nie od dawnej stolicy regionu."
+      ],
+      "sources": [
+        "GUS BDL",
+        "Rejestr TERYT",
+        "Rejestr Zabytków NID",
+        "Wikipedia"
+      ]
+    }
+  }
+}

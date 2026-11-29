@@ -1,0 +1,237 @@
+{
+  "source": "OpenStreetMap",
+  "generatedAt": "2026-11-29T18:00:51.104Z",
+  "byTeryt": {
+    "1001042": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "gmina": "Kleszczów",
+      "geometryTeryt": "1001042",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 0,
+      "hints": [
+        "To gmina leżąca na uboczu głównych szlaków. Nie ma tu żadnej drogi krajowej ani czynnego przystanku kolejowego"
+      ]
+    },
+    "1217011": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "gmina": "Zakopane",
+      "geometryTeryt": "1217011",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK47"
+      ],
+      "stations": 4,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK47",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "1418024": {
+      "teryt": "1418024",
+      "puzzleId": "konstancin-jeziorna",
+      "gmina": "Konstancin-Jeziorna",
+      "geometryTeryt": "1418023",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK79"
+      ],
+      "stations": 0,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK79"
+      ]
+    },
+    "1462011": {
+      "teryt": "1462011",
+      "puzzleId": "plock",
+      "gmina": "Płock",
+      "geometryTeryt": "1462011",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK60",
+        "DK62"
+      ],
+      "stations": 3,
+      "hints": [
+        "Przez teren tej gminy przebiegają drogi krajowe DK60 oraz DK62",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "1821022": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "gmina": "Cisna",
+      "geometryTeryt": "1821022",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 1,
+      "hints": [
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "2205024": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "gmina": "Kartuzy",
+      "geometryTeryt": "2205023",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 4,
+      "hints": [
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "2208021": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "gmina": "Łeba",
+      "geometryTeryt": "2208021",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 1,
+      "hints": [
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "2211011": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "gmina": "Hel",
+      "geometryTeryt": "2211011",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 5,
+      "hints": [
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "2403031": {
+      "teryt": "2403031",
+      "puzzleId": "wisla",
+      "gmina": "Wisła",
+      "geometryTeryt": "2403031",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 7,
+      "hints": [
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "2416064": {
+      "teryt": "2416064",
+      "puzzleId": "ogrodzieniec",
+      "gmina": "Ogrodzieniec",
+      "geometryTeryt": "2416063",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK78"
+      ],
+      "stations": 0,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK78"
+      ]
+    },
+    "2818034": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "gmina": "Gołdap",
+      "geometryTeryt": "2818033",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK65"
+      ],
+      "stations": 0,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK65"
+      ]
+    },
+    "3003011": {
+      "teryt": "3003011",
+      "puzzleId": "gniezno",
+      "gmina": "Gniezno",
+      "geometryTeryt": "3003011",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK15"
+      ],
+      "stations": 4,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK15",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "0201011": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "geometryTeryt": "0201011",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [
+        "DK94"
+      ],
+      "stations": 1,
+      "hints": [
+        "Przez teren tej gminy przebiega droga krajowa DK94",
+        "Przez gminę przebiega linia kolejowa z czynnym przystankiem pasażerskim"
+      ]
+    },
+    "0216044": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "gmina": "Polkowice",
+      "geometryTeryt": "0216043",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [
+        "S3"
+      ],
+      "nationalRoads": [],
+      "stations": 0,
+      "hints": [
+        "Przez teren tej gminy przebiega droga ekspresowa S3"
+      ]
+    },
+    "0614044": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "geometryTeryt": "0614043",
+      "source": "OpenStreetMap",
+      "motorways": [],
+      "expressways": [],
+      "nationalRoads": [],
+      "stations": 0,
+      "hints": [
+        "To gmina leżąca na uboczu głównych szlaków. Nie ma tu żadnej drogi krajowej ani czynnego przystanku kolejowego"
+      ]
+    }
+  }
+}

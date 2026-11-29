@@ -1,5 +1,5 @@
+import { playHints } from "../data/enrichment";
 import type { Puzzle, WealthLevel } from "../data/zagadki";
-import { gradedHints } from "../data/wiki";
 import { CharacterGlyph, TONE_CLASS, toneFor } from "./cartography";
 
 const WEALTH: Array<{ id: WealthLevel; label: string }> = [
@@ -19,7 +19,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
   const people = puzzle.population.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
   const wealthIndex = WEALTH.findIndex((item) => item.id === puzzle.wealth);
   const wealth = WEALTH[wealthIndex];
-  const hints = gradedHints(puzzle);
+  const hints = playHints(puzzle);
 
   return (
     <section className="sheet p-4 sm:p-5">

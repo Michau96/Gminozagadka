@@ -1,0 +1,266 @@
+{
+  "source": "CRFOP GDOŚ / PRNG GUGiK",
+  "generatedAt": "2026-11-29T17:17:40.858Z",
+  "services": {
+    "gdos": "https://sdi.gdos.gov.pl/wfs",
+    "prng": "https://mapy.geoportal.gov.pl/wss/service/PZGiK/PRNG/WFS/GeographicalNames"
+  },
+  "byTeryt": {
+    "1001042": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "gmina": "Kleszczów",
+      "geometryTeryt": "1001042",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [],
+      "reserveCount": 1,
+      "rivers": [],
+      "lakeCount": 0,
+      "peaks": [
+        "Dębowa Góra"
+      ],
+      "hints": [
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody",
+        "W granicach gminy wznosi się Dębowa Góra"
+      ]
+    },
+    "1217011": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "gmina": "Zakopane",
+      "geometryTeryt": "1217011",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "kind": "narodowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 0,
+      "rivers": [],
+      "lakeCount": 20,
+      "peaks": [
+        "Antałówka",
+        "Bachledzki Wierch"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku narodowego: Tatrzański Park Narodowy",
+        "W granicach gminy leży 20 nazwanych jezior",
+        "W granicach gminy leży 99 nazwanych wzniesień"
+      ]
+    },
+    "1821022": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "gmina": "Cisna",
+      "geometryTeryt": "1821022",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Bieszczadzki Park Narodowy",
+          "kind": "narodowy",
+          "relation": "granica"
+        },
+        {
+          "name": "Ciśniańsko-Wetliński Park Krajobrazowy",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        },
+        {
+          "name": "Park Krajobrazowy Doliny Sanu",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 3,
+      "rivers": [
+        "Solinka",
+        "Wetlina"
+      ],
+      "lakeCount": 0,
+      "peaks": [
+        "Borsuk",
+        "Chylata"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku narodowego: Bieszczadzki Park Narodowy",
+        "Ta gmina leży w granicach parku krajobrazowego objętego rejestrem GDOŚ",
+        "Na terenie tej gminy znajdują się 3 rezerwaty przyrody",
+        "Przez teren gminy przepływają rzeki Solinka oraz Wetlina",
+        "W granicach gminy leżą 163 nazwane wzniesienia"
+      ]
+    },
+    "2205024": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "gmina": "Kartuzy",
+      "geometryTeryt": "2205023",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Kaszubski Park Krajobrazowy",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 12,
+      "rivers": [
+        "Dębnica",
+        "Radunia"
+      ],
+      "lakeCount": 32,
+      "peaks": [
+        "Zielona Góra",
+        "Biskupia Góra"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku krajobrazowego: Kaszubski Park Krajobrazowy",
+        "Na terenie tej gminy znajdują się 12 rezerwatów przyrody",
+        "Przez teren gminy przepływają rzeki Dębnica oraz Radunia",
+        "W granicach gminy leżą 32 nazwane jeziora",
+        "W granicach gminy leży 14 nazwanych wzniesień"
+      ]
+    },
+    "2208021": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "gmina": "Łeba",
+      "geometryTeryt": "2208021",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Słowiński Park Narodowy",
+          "kind": "narodowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 1,
+      "rivers": [],
+      "lakeCount": 1,
+      "peaks": [
+        "Piaszczysta"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku narodowego: Słowiński Park Narodowy",
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody",
+        "W granicach gminy leży 1 nazwane jezioro",
+        "W granicach gminy wznosi się Piaszczysta"
+      ]
+    },
+    "2211011": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "gmina": "Hel",
+      "geometryTeryt": "2211011",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Nadmorski Park Krajobrazowy",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 1,
+      "rivers": [],
+      "lakeCount": 0,
+      "peaks": [
+        "Góra Szwedów"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku krajobrazowego: Nadmorski Park Krajobrazowy",
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody",
+        "W granicach gminy wznosi się Góra Szwedów"
+      ]
+    },
+    "2818034": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "gmina": "Gołdap",
+      "geometryTeryt": "2818033",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Park Krajobrazowy Puszczy Rominckiej",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 3,
+      "rivers": [],
+      "lakeCount": 6,
+      "peaks": [
+        "Babia Góra",
+        "Czajka"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku krajobrazowego: Park Krajobrazowy Puszczy Rominckiej",
+        "Na terenie tej gminy znajdują się 3 rezerwaty przyrody",
+        "W granicach gminy leży 6 nazwanych jezior",
+        "W granicach gminy leży 15 nazwanych wzniesień"
+      ]
+    },
+    "0201011": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "geometryTeryt": "0201011",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [],
+      "reserveCount": 0,
+      "rivers": [],
+      "lakeCount": 0,
+      "peaks": [
+        "Kozia Górka"
+      ],
+      "hints": [
+        "W granicach gminy wznosi się Kozia Górka"
+      ]
+    },
+    "0216044": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "gmina": "Polkowice",
+      "geometryTeryt": "0216043",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [],
+      "reserveCount": 1,
+      "rivers": [],
+      "lakeCount": 0,
+      "peaks": [
+        "Czartowiec",
+        "Konki"
+      ],
+      "hints": [
+        "Na terenie tej gminy znajduje się 1 rezerwat przyrody",
+        "W granicach gminy leży 12 nazwanych wzniesień"
+      ]
+    },
+    "0614044": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "geometryTeryt": "0614043",
+      "source": "CRFOP GDOŚ / PRNG GUGiK",
+      "parks": [
+        {
+          "name": "Kazimierski Park Krajobrazowy",
+          "kind": "krajobrazowy",
+          "relation": "granica"
+        }
+      ],
+      "reserveCount": 2,
+      "rivers": [],
+      "lakeCount": 0,
+      "peaks": [
+        "Góra Kwaskowa",
+        "Góra Pietrowa"
+      ],
+      "hints": [
+        "Ta gmina leży w granicach parku krajobrazowego objętego rejestrem GDOŚ",
+        "Na terenie tej gminy znajdują się 2 rezerwaty przyrody",
+        "W granicach gminy leży 12 nazwanych wzniesień"
+      ]
+    }
+  }
+}

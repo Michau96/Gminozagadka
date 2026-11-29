@@ -4,6 +4,7 @@ import { POWIAT_MAPS } from "../data/powiatPaths";
 import { POWIAT_BY_ID, powiatLabel, powiatyIn } from "../data/powiaty";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { puzzleById } from "../data/zagadki";
+import { enrichmentFor, type Enrichment } from "../data/enrichment";
 import { wikiForPuzzle, type WikiEntry } from "../data/wiki";
 import { useGame } from "../hooks/useGame";
 import { addDays, formatPuzzleNumber, polishDate, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
@@ -194,6 +195,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           powiat={powiatLabel(powiat)}
           summary={puzzle.summary}
           wiki={wikiForPuzzle(puzzle.id)}
+          enrichment={enrichmentFor(puzzle.id)}
+          revealed={revealed}
           won={isWin(state)}
           score={score}
           text={shareText(state, game.streak.count)}
@@ -363,6 +366,8 @@ function Result({
   powiat,
   summary,
   wiki,
+  enrichment,
+  revealed,
   won,
   score,
   text,
@@ -382,6 +387,8 @@ function Result({
   powiat: string;
   summary: string;
   wiki: WikiEntry | null;
+  enrichment: Enrichment | null;
+  revealed: number;
   won: boolean;
   score: ScoreBreakdown;
   text: string;
@@ -450,7 +457,7 @@ function Result({
         województwo {voivodeship} · {powiat}
       </p>
       <p className="text-base leading-relaxed">{summary.replace(/[—–]/g, "-")}</p>
-      {wiki && <Compendium wiki={wiki} />}
+      {(wiki || enrichment) && <Compendium wiki={wiki} enrichment={enrichment} revealed={revealed} />}
       <div className="flex justify-center">
         <ReportButton />
       </div>
@@ -480,14 +487,23 @@ function Result({
   );
 }
 
-function Compendium({ wiki }: { wiki: WikiEntry }) {
+function Compendium({ wiki, enrichment, revealed }: { wiki: WikiEntry | null; enrichment: Enrichment | null; revealed: number }) {
+  const missed = [...(enrichment?.hints.slice(revealed) ?? []), ...(enrichment?.extras ?? [])].filter((line, index, all) => all.indexOf(line) === index);
+  const people = (wiki?.people ?? []).filter((person) => !missed.some((line) => line.includes(person.name)));
   return (
     <section className="space-y-3 rounded-lg border border-stone-200 bg-stone-50 px-4 py-3 dark:border-slate-700 dark:bg-slate-800/80">
-      <h3 className="text-sm font-semibold">Kompendium wiedzy (Wikipedia & Wikidata)</h3>
-      <p className="text-sm leading-relaxed">{wiki.extract.replace(/[—–]/g, "-")}</p>
-      {wiki.people.length > 0 && (
+      <h3 className="text-sm font-semibold">Kompendium wiedzy</h3>
+      {wiki && <p className="text-sm leading-relaxed">{wiki.extract.replace(/[—–]/g, "-")}</p>}
+      {missed.length > 0 && (
+        <ul className="space-y-1 text-sm leading-relaxed">
+          {missed.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+      )}
+      {people.length > 0 && (
         <ul className="space-y-1 text-sm">
-          {wiki.people.map((person) => (
+          {people.map((person) => (
             <li key={person.name}>
               <span className="font-semibold">{person.name}</span>
               {person.description ? ` · ${person.description.replace(/[—–]/g, "-")}` : ""}
@@ -495,14 +511,19 @@ function Compendium({ wiki }: { wiki: WikiEntry }) {
           ))}
         </ul>
       )}
-      <a
-        href={wiki.page}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex text-sm font-semibold text-[#006837] underline-offset-2 hover:underline dark:text-emerald-300"
-      >
-        Czytaj pełny artykuł na Wikipedii ↗
-      </a>
+      {wiki && (
+        <a
+          href={wiki.page}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex text-sm font-semibold text-[#006837] underline-offset-2 hover:underline dark:text-emerald-300"
+        >
+          Czytaj pełny artykuł na Wikipedii ↗
+        </a>
+      )}
+      {enrichment && enrichment.sources.length > 0 && (
+        <p className="text-xs leading-relaxed text-stone-500 dark:text-slate-400">Źródła danych: {enrichment.sources.join(" · ")}</p>
+      )}
     </section>
   );
 }

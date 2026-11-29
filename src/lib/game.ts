@@ -1,5 +1,6 @@
 import { POWIAT_BY_ID } from "../data/powiaty";
 import { VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
+import { playHints } from "../data/enrichment";
 import { puzzleById, type Puzzle, ZAGADKI } from "../data/zagadki";
 import { formatPuzzleNumber, isPlayableDate, polishDate, puzzleNumberFor, seededShuffle, warsawDate } from "./daily";
 import { compassLabel, haversineKm } from "./geo";
@@ -415,7 +416,8 @@ export function revealedHintCount(state: GameState): number {
     state.powiatGuesses.filter((guess) => !guess.correct).length +
     state.gminaGuesses.filter((name) => name !== puzzle.gmina).length;
   const stageBonus = state.stage === 1 ? 0 : state.stage === 2 ? 1 : 2;
-  return Math.min(3, 1 + fails + stageBonus);
+  const total = Math.max(1, playHints(puzzle).length);
+  return Math.min(total, 1 + fails + stageBonus);
 }
 
 export const ATTEMPT_LIMITS = LIMITS;
