@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { Flag, X } from "lucide-react";
+import { useDialog } from "../hooks/useDialog";
+import { trackEvent } from "../utils/analytics";
 
 const EMAIL = "mic.bogacz@gmail.com";
 const SUBJECT = "Gminozgadka feedback";
@@ -31,7 +33,15 @@ export function FeedbackProvider({ children }: { children: ReactNode }) {
   const [report, setReport] = useState<FeedbackReport>(EMPTY_REPORT);
 
   return (
-    <FeedbackContext.Provider value={{ open: () => setVisible(true), setReport }}>
+    <FeedbackContext.Provider
+      value={{
+        open: () => {
+          trackEvent("feedback_opened");
+          setVisible(true);
+        },
+        setReport,
+      }}
+    >
       {children}
       {visible && <FeedbackDialog report={report} onClose={() => setVisible(false)} />}
     </FeedbackContext.Provider>
@@ -62,14 +72,7 @@ function FeedbackDialog({ report, onClose }: { report: FeedbackReport; onClose: 
   const [category, setCategory] = useState<(typeof CATEGORIES)[number] | null>(null);
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
-
-  useEffect(() => {
-    function onKey(event: KeyboardEvent) {
-      if (event.key === "Escape") onClose();
-    }
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  const dialogRef = useDialog(onClose);
 
   useEffect(() => {
     if (status !== "sent") return;
@@ -112,10 +115,13 @@ function FeedbackDialog({ report, onClose }: { report: FeedbackReport; onClose: 
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center bg-stone-950/50 p-3 sm:items-center" onClick={onClose}>
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
+        aria-label="Zgłoś błąd w tropie lub danych"
         aria-labelledby="feedback-title"
-        className="sheet max-h-[85vh] w-full max-w-[540px] overflow-y-auto p-5"
+        tabIndex={-1}
+        className="sheet max-h-[85vh] w-full max-w-[540px] overflow-y-auto p-5 outline-none"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">

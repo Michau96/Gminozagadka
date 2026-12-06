@@ -1,7 +1,7 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { formatPuzzleNumber, playableDates, polishDate, polishWeekday, puzzleNumberFor, warsawDate } from "../lib/daily";
 import { puzzleForNumber, scoreGame, type GameState } from "../lib/game";
-import { loadDay } from "../lib/storage";
+import { loadDay, loadHistory, subscribeProgress } from "../lib/storage";
 
 type Filter = "all" | "done" | "open";
 
@@ -14,8 +14,10 @@ interface DayRow {
 
 export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date: string) => void }) {
   const [filter, setFilter] = useState<Filter>("all");
+  const [progressVersion, setProgressVersion] = useState(0);
   const today = warsawDate();
-  const rows = useMemo(() => archiveRows(today), [today]);
+  useEffect(() => subscribeProgress(() => setProgressVersion((version) => version + 1)), []);
+  const rows = useMemo(() => archiveRows(today), [today, progressVersion]);
   const finished = rows.filter((row) => row.done && row.score != null);
   const average = finished.length ? Math.round(finished.reduce((sum, row) => sum + (row.score ?? 0), 0) / finished.length) : null;
   const best = finished.length ? Math.max(...finished.map((row) => row.score ?? 0)) : null;
@@ -90,10 +92,12 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
 }
 
 function archiveRows(today: string): DayRow[] {
+  const history = new Map(loadHistory().map((entry) => [entry.date, entry]));
   return playableDates(today).map((date) => {
     const saved = loadDay<GameState>(date);
     const expectedId = puzzleForNumber(puzzleNumberFor(date)).id;
-    const done = Boolean(
+    const played = history.get(date);
+    const boardDone = Boolean(
       saved &&
         saved.date === date &&
         saved.puzzleId === expectedId &&
@@ -102,11 +106,12 @@ function archiveRows(today: string): DayRow[] {
         Array.isArray(saved.powiatGuesses) &&
         Array.isArray(saved.gminaGuesses),
     );
+    const done = boardDone || Boolean(played);
     return {
       date,
       number: formatPuzzleNumber(puzzleNumberFor(date)),
       done,
-      score: done && saved ? scoreGame(saved).total : null,
+      score: boardDone && saved ? scoreGame(saved).total : played?.score ?? null,
     };
   });
 }

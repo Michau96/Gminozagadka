@@ -1,0 +1,2049 @@
+{
+  "generatedAt": "2026-12-06T14:14:57.872Z",
+  "seed": 20261130,
+  "startDate": "2026-11-30",
+  "counts": {
+    "popularna": 88,
+    "niszowa": 136,
+    "nowePopularna": 66,
+    "noweNiszowa": 123,
+    "noweWyroznik": 93,
+    "noweNoName": 30
+  },
+  "byVoi": {
+    "dolnoslaskie": 14,
+    "kujawsko-pomorskie": 14,
+    "lodzkie": 14,
+    "lubelskie": 14,
+    "lubuskie": 14,
+    "malopolskie": 14,
+    "mazowieckie": 14,
+    "opolskie": 14,
+    "podkarpackie": 14,
+    "podlaskie": 14,
+    "pomorskie": 14,
+    "slaskie": 14,
+    "swietokrzyskie": 14,
+    "warminsko-mazurskie": 14,
+    "wielkopolskie": 14,
+    "zachodniopomorskie": 14
+  },
+  "entries": [
+    {
+      "id": "kleszczow",
+      "gmina": "Kleszczów",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1001042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "leba",
+      "gmina": "Łeba",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2208021",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "zakopane",
+      "gmina": "Zakopane",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1217011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "kartuzy",
+      "gmina": "Kartuzy",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2205024",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "kazimierz-dolny",
+      "gmina": "Kazimierz Dolny",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0614044",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "boleslawiec",
+      "gmina": "Bolesławiec",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0201011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "goldap",
+      "gmina": "Gołdap",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2818034",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "hel",
+      "gmina": "Hel",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2211011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "polkowice",
+      "gmina": "Polkowice",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0216044",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "cisna",
+      "gmina": "Cisna",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1821022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "konstancin-jeziorna",
+      "gmina": "Konstancin-Jeziorna",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1418024",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "plock",
+      "gmina": "Płock",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1462011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "wisla",
+      "gmina": "Wisła",
+      "voivodeshipId": "slaskie",
+      "teryt": "2403031",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "ogrodzieniec",
+      "gmina": "Ogrodzieniec",
+      "voivodeshipId": "slaskie",
+      "teryt": "2416064",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "gniezno",
+      "gmina": "Gniezno",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3003011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "miedzychod",
+      "gmina": "Międzychód",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3014034",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "miedzyzdroje",
+      "gmina": "Międzyzdroje",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3207044",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "darlowo",
+      "gmina": "Darłowo",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3213011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "ciechocinek",
+      "gmina": "Ciechocinek",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0401021",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "gasawa",
+      "gmina": "Gąsawa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0419023",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "lagow",
+      "gmina": "Łagów",
+      "voivodeshipId": "lubuskie",
+      "teryt": "2604074",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "zagan",
+      "gmina": "Żagań",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0810021",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "paczkow",
+      "gmina": "Paczków",
+      "voivodeshipId": "opolskie",
+      "teryt": "1607074",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "prudnik",
+      "gmina": "Prudnik",
+      "voivodeshipId": "opolskie",
+      "teryt": "1610044",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "bialowieza",
+      "gmina": "Białowieża",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2005022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "tykocin",
+      "gmina": "Tykocin",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2002124",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "checiny",
+      "gmina": "Chęciny",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2604034",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "busko-zdroj",
+      "gmina": "Busko-Zdrój",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2601014",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "sandomierz",
+      "gmina": "Sandomierz",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2609011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "uniejow",
+      "gmina": "Uniejów",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1011044",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "zwierzyniec",
+      "gmina": "Zwierzyniec",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0620153",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "wieliczka",
+      "gmina": "Wieliczka",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1219054",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "mikolajki",
+      "gmina": "Mikołajki",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2810024",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "authored"
+    },
+    {
+      "id": "ustrzyki-dolne",
+      "gmina": "Ustrzyki Dolne",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1801084",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "karpacz",
+      "gmina": "Karpacz",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0206011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "authored"
+    },
+    {
+      "id": "miekinia",
+      "gmina": "Miękinia",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0218033",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "nieszawa",
+      "gmina": "Nieszawa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0401031",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "lask",
+      "gmina": "Łask",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1003023",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "krasnik",
+      "gmina": "Kraśnik",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0607011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "zielona-gora",
+      "gmina": "Zielona Góra",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0862011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "jordanow",
+      "gmina": "Jordanów",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1215011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "stare-babice",
+      "gmina": "Stare Babice",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1432072",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "opole",
+      "gmina": "Opole",
+      "voivodeshipId": "opolskie",
+      "teryt": "1661011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "tarnobrzeg",
+      "gmina": "Tarnobrzeg",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1864011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "suwalki",
+      "gmina": "Suwałki",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2063011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "pruszcz-gdanski",
+      "gmina": "Pruszcz Gdański",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2204011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "ustron",
+      "gmina": "Ustroń",
+      "voivodeshipId": "slaskie",
+      "teryt": "2403021",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "konskie",
+      "gmina": "Końskie",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2605033",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "mragowo",
+      "gmina": "Mrągowo",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2810011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "pobiedziska",
+      "gmina": "Pobiedziska",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3021123",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "police",
+      "gmina": "Police",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3211043",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "kowary",
+      "gmina": "Kowary",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0206021",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "grudziadz",
+      "gmina": "Grudziądz",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0462011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "piotrkow-trybunalski",
+      "gmina": "Piotrków Trybunalski",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1062011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "leczna",
+      "gmina": "Łęczna",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0610033",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "wschowa",
+      "gmina": "Wschowa",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0812033",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "andrychow",
+      "gmina": "Andrychów",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1218013",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "legionowo",
+      "gmina": "Legionowo",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1408011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "brzeg",
+      "gmina": "Brzeg",
+      "voivodeshipId": "opolskie",
+      "teryt": "1601011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "sedziszow-malopolski",
+      "gmina": "Sędziszów Małopolski",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1815043",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "lapy",
+      "gmina": "Łapy",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2002063",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "kolbudy",
+      "gmina": "Kolbudy",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2204032",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "bielsko-biala",
+      "gmina": "Bielsko-Biała",
+      "voivodeshipId": "slaskie",
+      "teryt": "2461011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "jedrzejow",
+      "gmina": "Jędrzejów",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2602023",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "elblag",
+      "gmina": "Elbląg",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2861011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "swarzedz",
+      "gmina": "Swarzędz",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3021163",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "gryfino",
+      "gmina": "Gryfino",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3206043",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "strzegom",
+      "gmina": "Strzegom",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0219063",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "tuchola",
+      "gmina": "Tuchola",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0416063",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "aleksandrow-lodzki",
+      "gmina": "Aleksandrów Łódzki",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1020043",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "bilgoraj",
+      "gmina": "Biłgoraj",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0602011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "sulechow",
+      "gmina": "Sulechów",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0809063",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "wolbrom",
+      "gmina": "Wolbrom",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1212073",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "nowy-dwor-mazowiecki",
+      "gmina": "Nowy Dwór Mazowiecki",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1414011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "strzelce-opolskie",
+      "gmina": "Strzelce Opolskie",
+      "voivodeshipId": "opolskie",
+      "teryt": "1611053",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "nowa-sarzyna",
+      "gmina": "Nowa Sarzyna",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1808053",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "lomza",
+      "gmina": "Łomża",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2062011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "slupsk",
+      "gmina": "Słupsk",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2263011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "jastrzebie-zdroj",
+      "gmina": "Jastrzębie-Zdrój",
+      "voivodeshipId": "slaskie",
+      "teryt": "2467011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "kielce",
+      "gmina": "Kielce",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2661011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "gizycko",
+      "gmina": "Giżycko",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2806011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "komorniki",
+      "gmina": "Komorniki",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3021072",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "swidwin",
+      "gmina": "Świdwin",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3216011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "boguszow-gorce",
+      "gmina": "Boguszów-Gorce",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0221011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "obrowo",
+      "gmina": "Obrowo",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0415072",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "wielun",
+      "gmina": "Wieluń",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1017093",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "chelm",
+      "gmina": "Chełm",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0662011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "gorzow-wielkopolski",
+      "gmina": "Gorzów Wielkopolski",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0861011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "tarnow",
+      "gmina": "Tarnów",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1263011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "glubczyce",
+      "gmina": "Głubczyce",
+      "voivodeshipId": "opolskie",
+      "teryt": "1602033",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "kolbuszowa",
+      "gmina": "Kolbuszowa",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1806023",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "zambrow",
+      "gmina": "Zambrów",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2014011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "kwidzyn",
+      "gmina": "Kwidzyn",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2207011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "siemianowice-slaskie",
+      "gmina": "Siemianowice Śląskie",
+      "voivodeshipId": "slaskie",
+      "teryt": "2474011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "ostrowiec-swietokrzyski",
+      "gmina": "Ostrowiec Świętokrzyski",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2607011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "bartoszyce",
+      "gmina": "Bartoszyce",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2801011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "czerwonak",
+      "gmina": "Czerwonak",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3021042",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "szczecin",
+      "gmina": "Szczecin",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3262011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "aleksandrow-kujawski",
+      "gmina": "Aleksandrów Kujawski",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0401011",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "piaseczno",
+      "gmina": "Piaseczno",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1418043",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "szubin",
+      "gmina": "Szubin",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0410053",
+      "bucket": "popularna",
+      "tier": "popularna",
+      "origin": "generated"
+    },
+    {
+      "id": "winsko",
+      "gmina": "Wińsko",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0222022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "sliwice",
+      "gmina": "Śliwice",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0416052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "leczyca",
+      "gmina": "Łęczyca",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1004011",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "koden",
+      "gmina": "Kodeń",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0601062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "drezdenko",
+      "gmina": "Drezdenko",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0806023",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bobowa",
+      "gmina": "Bobowa",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1205033",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "strzegowo",
+      "gmina": "Strzegowo",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1413052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "gogolin",
+      "gmina": "Gogolin",
+      "voivodeshipId": "opolskie",
+      "teryt": "1605013",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "komancza",
+      "gmina": "Komańcza",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1817042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "czeremcha",
+      "gmina": "Czeremcha",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2005032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "jastarnia",
+      "gmina": "Jastarnia",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2211023",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "slemien",
+      "gmina": "Ślemień",
+      "voivodeshipId": "slaskie",
+      "teryt": "2417122",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "piekoszow",
+      "gmina": "Piekoszów",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2604143",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "godkowo",
+      "gmina": "Godkowo",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2804022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "kleczew",
+      "gmina": "Kleczew",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3010043",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "brzezno",
+      "gmina": "Brzeżno",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3216022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "jordanow-slaski",
+      "gmina": "Jordanów Śląski",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0223032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "kcynia",
+      "gmina": "Kcynia",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0410013",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "reczno",
+      "gmina": "Ręczno",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1010072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "lesniowice",
+      "gmina": "Leśniowice",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0603072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "szprotawa",
+      "gmina": "Szprotawa",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0810073",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "leszno",
+      "gmina": "Leszno",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1432042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "korfantow",
+      "gmina": "Korfantów",
+      "voivodeshipId": "opolskie",
+      "teryt": "1607033",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "stary-dzikow",
+      "gmina": "Stary Dzików",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1809072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "szypliszki",
+      "gmina": "Szypliszki",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2012082",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bobowo",
+      "gmina": "Bobowo",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2213042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "nowy-korczyn",
+      "gmina": "Nowy Korczyn",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2601033",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "ploskinia",
+      "gmina": "Płoskinia",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2802062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "ustronie-morskie",
+      "gmina": "Ustronie Morskie",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3208072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "zagrodno",
+      "gmina": "Zagrodno",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0226052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "wiecbork",
+      "gmina": "Więcbork",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0413043",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "rusiec",
+      "gmina": "Rusiec",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1001062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "sosnowka",
+      "gmina": "Sosnówka",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0601152",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "witnica",
+      "gmina": "Witnica",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0801073",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "koscielisko",
+      "gmina": "Kościelisko",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1217042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "wiskitki",
+      "gmina": "Wiskitki",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1438053",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "branice",
+      "gmina": "Branice",
+      "voivodeshipId": "opolskie",
+      "teryt": "1602022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "baligrod",
+      "gmina": "Baligród",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1821012",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "wasosz",
+      "gmina": "Wąsosz",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2004062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "glowczyce",
+      "gmina": "Główczyce",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2212042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "rajcza",
+      "gmina": "Rajcza",
+      "voivodeshipId": "slaskie",
+      "teryt": "2417112",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "klimontow",
+      "gmina": "Klimontów",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2609033",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "sulmierzyce",
+      "gmina": "Sulmierzyce",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3012011",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bielice",
+      "gmina": "Bielice",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3212012",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "radkow",
+      "gmina": "Radków",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0208123",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bobrowniki",
+      "gmina": "Bobrowniki",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0408023",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "rzeczyca",
+      "gmina": "Rzeczyca",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1016082",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "biala-podlaska",
+      "gmina": "Biała Podlaska",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0601032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bojadla",
+      "gmina": "Bojadła",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0809022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "boguty-pianki",
+      "gmina": "Boguty-Pianki",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1416032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "wolczyn",
+      "gmina": "Wołczyn",
+      "voivodeshipId": "opolskie",
+      "teryt": "1604043",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "oleszyce",
+      "gmina": "Oleszyce",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1809063",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "filipow",
+      "gmina": "Filipów",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2012022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "miastko",
+      "gmina": "Miastko",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2201063",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "radziechowy-wieprz",
+      "gmina": "Radziechowy-Wieprz",
+      "voivodeshipId": "slaskie",
+      "teryt": "2417102",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "zagnansk",
+      "gmina": "Zagnańsk",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2604192",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "jonkowo",
+      "gmina": "Jonkowo",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2814072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "krzymow",
+      "gmina": "Krzymów",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3010062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "swierzno",
+      "gmina": "Świerzno",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3207052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "pielgrzymka",
+      "gmina": "Pielgrzymka",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0226032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "fabianki",
+      "gmina": "Fabianki",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0418072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "klonowa",
+      "gmina": "Klonowa",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1014072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bialopole",
+      "gmina": "Białopole",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0603022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "szczaniec",
+      "gmina": "Szczaniec",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0808042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "bukowina-tatrzanska",
+      "gmina": "Bukowina Tatrzańska",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1217032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "klwow",
+      "gmina": "Klwów",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1423032",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "lubsza",
+      "gmina": "Lubsza",
+      "voivodeshipId": "opolskie",
+      "teryt": "1601052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "kroscienko-wyzne",
+      "gmina": "Krościenko Wyżne",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1807062",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "punsk",
+      "gmina": "Puńsk",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2009042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "stara-kiszewa",
+      "gmina": "Stara Kiszewa",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2206082",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "lazy",
+      "gmina": "Łazy",
+      "voivodeshipId": "slaskie",
+      "teryt": "2416053",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "loniow",
+      "gmina": "Łoniów",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2609052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "lelkowo",
+      "gmina": "Lelkowo",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2802042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "slesin",
+      "gmina": "Ślesin",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3010123",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "resko",
+      "gmina": "Resko",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3218043",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "gostycyn",
+      "gmina": "Gostycyn",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "teryt": "0416022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "kowiesy",
+      "gmina": "Kowiesy",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1015042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "stary-zamosc",
+      "gmina": "Stary Zamość",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0620112",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "torzym",
+      "gmina": "Torzym",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0807053",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "wiazowna",
+      "gmina": "Wiązowna",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1417082",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "walce",
+      "gmina": "Walce",
+      "voivodeshipId": "opolskie",
+      "teryt": "1605042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "lutowiska",
+      "gmina": "Lutowiska",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1801052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "przerosl",
+      "gmina": "Przerośl",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2012042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "brenna",
+      "gmina": "Brenna",
+      "voivodeshipId": "slaskie",
+      "teryt": "2403042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "dzwierzuty",
+      "gmina": "Dźwierzuty",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2817022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "kwilcz",
+      "gmina": "Kwilcz",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3014022",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "polczyn-zdroj",
+      "gmina": "Połczyn-Zdrój",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3216033",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "slaboszow",
+      "gmina": "Słaboszów",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1208072",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "krupski-mlyn",
+      "gmina": "Krupski Młyn",
+      "voivodeshipId": "slaskie",
+      "teryt": "2413052",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "olsztynek",
+      "gmina": "Olsztynek",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2814093",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "miasteczko-krajenskie",
+      "gmina": "Miasteczko Krajeńskie",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3019053",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "jerzmanowice-przeginia",
+      "gmina": "Jerzmanowice-Przeginia",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1206042",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "uscie-gorlickie",
+      "gmina": "Uście Gorlickie",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1205102",
+      "bucket": "niszowa",
+      "tier": "wyroznik",
+      "origin": "generated"
+    },
+    {
+      "id": "krosnice",
+      "gmina": "Krośnice",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0213022",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "galewice",
+      "gmina": "Galewice",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1018032",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "firlej",
+      "gmina": "Firlej",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0608032",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "bogdaniec",
+      "gmina": "Bogdaniec",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0801022",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "gromnik",
+      "gmina": "Gromnik",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1216022",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "dobre",
+      "gmina": "Dobre",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1412063",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "komprachcice",
+      "gmina": "Komprachcice",
+      "voivodeshipId": "opolskie",
+      "teryt": "1609042",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "medyka",
+      "gmina": "Medyka",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1813062",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "czyzew",
+      "gmina": "Czyżew",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2013033",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "suleczyno",
+      "gmina": "Sulęczyno",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2205072",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "ornontowice",
+      "gmina": "Ornontowice",
+      "voivodeshipId": "slaskie",
+      "teryt": "2408042",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "iwaniska",
+      "gmina": "Iwaniska",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2606023",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "bisztynek",
+      "gmina": "Bisztynek",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2801043",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "ksiaz-wielkopolski",
+      "gmina": "Książ Wielkopolski",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3026033",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "pelczyce",
+      "gmina": "Pełczyce",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3202053",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "lagiewniki",
+      "gmina": "Łagiewniki",
+      "voivodeshipId": "dolnoslaskie",
+      "teryt": "0202062",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "gidle",
+      "gmina": "Gidle",
+      "voivodeshipId": "lodzkie",
+      "teryt": "1012032",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "trawniki",
+      "gmina": "Trawniki",
+      "voivodeshipId": "lubelskie",
+      "teryt": "0617052",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "santok",
+      "gmina": "Santok",
+      "voivodeshipId": "lubuskie",
+      "teryt": "0801062",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "trzciana",
+      "gmina": "Trzciana",
+      "voivodeshipId": "malopolskie",
+      "teryt": "1201082",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "trojanow",
+      "gmina": "Trojanów",
+      "voivodeshipId": "mazowieckie",
+      "teryt": "1403122",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "byczyna",
+      "gmina": "Byczyna",
+      "voivodeshipId": "opolskie",
+      "teryt": "1604013",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "wielopole-skrzynskie",
+      "gmina": "Wielopole Skrzyńskie",
+      "voivodeshipId": "podkarpackie",
+      "teryt": "1815052",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "stawiski",
+      "gmina": "Stawiski",
+      "voivodeshipId": "podlaskie",
+      "teryt": "2006053",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "gniewino",
+      "gmina": "Gniewino",
+      "voivodeshipId": "pomorskie",
+      "teryt": "2215052",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "przystajn",
+      "gmina": "Przystajń",
+      "voivodeshipId": "slaskie",
+      "teryt": "2406082",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "cmielow",
+      "gmina": "Ćmielów",
+      "voivodeshipId": "swietokrzyskie",
+      "teryt": "2607043",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "nekla",
+      "gmina": "Nekla",
+      "voivodeshipId": "wielkopolskie",
+      "teryt": "3030033",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "karlino",
+      "gmina": "Karlino",
+      "voivodeshipId": "zachodniopomorskie",
+      "teryt": "3201033",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    },
+    {
+      "id": "reszel",
+      "gmina": "Reszel",
+      "voivodeshipId": "warminsko-mazurskie",
+      "teryt": "2808053",
+      "bucket": "niszowa",
+      "tier": "no-name",
+      "origin": "generated"
+    }
+  ]
+}

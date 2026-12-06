@@ -1,0 +1,5306 @@
+{
+  "generatedAt": "2026-12-06T14:14:57.863Z",
+  "seed": 20261130,
+  "counts": {
+    "popularna": 88,
+    "niszowa": 136,
+    "nowePopularna": 66,
+    "noweNiszowa": 123,
+    "noweWyroznik": 93,
+    "noweNoName": 30
+  },
+  "puzzles": [
+    {
+      "id": "miekinia",
+      "gmina": "Miękinia",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-sredzki",
+      "lat": 51.185,
+      "lng": 16.797,
+      "population": 23144,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 23 140 mieszkańców.",
+        "Prawa miejskie ta gmina uzyskała z dniem 1 stycznia 2023.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Środa Śląska",
+        "Kostomłoty",
+        "Malczyce"
+      ],
+      "summary": "Miękinia - miasto w Polsce, w województwie dolnośląskim, w powiecie średzkim, siedziba gminy miejsko-wiejskiej Miękinia. Prawa miejskie Miękinia uzyskała z dniem 1 stycznia 2023.",
+      "teryt": "0218033",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "nieszawa",
+      "gmina": "Nieszawa",
+      "type": "miejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-aleksandrowski",
+      "lat": 52.837,
+      "lng": 18.886,
+      "population": 1713,
+      "sizeLabel": "Małe miasteczko",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 1710 mieszkańców.",
+        "Ta gmina - miasto w Polsce, położone w tym województwie, w powiecie tutejszy, na lewym brzegu Wisły w jej pradolinie, na krańcach Kujaw, w połowie drogi między Włocławkiem i Toruniem.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Koneck",
+        "Raciążek",
+        "Zakrzewo"
+      ],
+      "summary": "Nieszawa - miasto w Polsce, położone w województwie kujawsko-pomorskim, w powiecie aleksandrowskim, na lewym brzegu Wisły w jej pradolinie, na krańcach Kujaw, w połowie drogi między Włocławkiem i Toruniem.",
+      "teryt": "0401031",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "lask",
+      "gmina": "Łask",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-laski",
+      "lat": 51.605,
+      "lng": 19.134,
+      "population": 26603,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 26 600 mieszkańców.",
+        "tutejszy - miasto w tym województwie, w powiecie tutejszy, siedziba gminy miejsko-wiejskiej tutejszy i tego powiatu.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Widawa",
+        "Sędziejowice",
+        "Buczek"
+      ],
+      "summary": "Łask - miasto w województwie łódzkim, w powiecie łaskim, siedziba gminy miejsko-wiejskiej Łask i powiatu łaskiego. Jest położone na Wysoczyźnie Łaskiej, nad Grabią.",
+      "teryt": "1003023",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "krasnik",
+      "gmina": "Kraśnik",
+      "type": "miejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-krasnicki",
+      "lat": 50.944,
+      "lng": 22.203,
+      "population": 30525,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 30 530 mieszkańców.",
+        "tutejszy - miasto w Polsce w tym województwie, siedziba tego powiatu, położone 49 km na południowy zachód od Lublina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Urzędów",
+        "Annopol",
+        "Gościeradów"
+      ],
+      "summary": "Kraśnik - miasto w Polsce w województwie lubelskim, siedziba powiatu kraśnickiego, położone 49 km na południowy zachód od Lublina. W latach 1975-1998 miasto administracyjnie należało do województwa lubelskiego.",
+      "teryt": "0607011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "zielona-gora",
+      "gmina": "Zielona Góra",
+      "type": "miejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-m-zielona-gora",
+      "lat": 51.927,
+      "lng": 15.535,
+      "population": 138476,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 138 480 mieszkańców.",
+        "Razem z Sulechowem i Nową Solą tworzy tzw.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Jasień",
+        "Świebodzin",
+        "Tuplice"
+      ],
+      "summary": "Zielona Góra - miasto na prawach powiatu w zachodniej Polsce, największe miasto woj. lubuskiego, siedziba organów samorządu województwa, marszałka i zarządu województwa lubuskiego i Sejmiku Województwa Lubuskiego oraz jednostek im podporządkowanych oraz starosty powiatu zielonogó",
+      "teryt": "0862011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "jordanow",
+      "gmina": "Jordanów",
+      "type": "miejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-suski",
+      "lat": 49.653,
+      "lng": 19.83,
+      "population": 5365,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 5370 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Piotr Dańkowski, polski duchowny katolicki, męczennik, błogosławiony Kościoła katolickiego.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Zembrzyce",
+        "Bystra-Sidzina",
+        "Zawoja"
+      ],
+      "summary": "Jordanów - miasto w województwie małopolskim, w powiecie suskim, siedziba gminy wiejskiej Jordanów.",
+      "teryt": "1215011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "stare-babice",
+      "gmina": "Stare Babice",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-warszawski-zachodni",
+      "lat": 52.265,
+      "lng": 20.791,
+      "population": 23541,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 23 540 mieszkańców.",
+        "Ma status sołectwa.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Błonie",
+        "Łomianki",
+        "Ożarów Mazowiecki"
+      ],
+      "summary": "Stare Babice - wieś w Polsce położona w województwie mazowieckim, w powiecie warszawskim zachodnim, siedziba gminy Stare Babice. Ma status sołectwa.",
+      "teryt": "1432072",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "opole",
+      "gmina": "Opole",
+      "type": "miejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-m-opole",
+      "lat": 50.683,
+      "lng": 17.907,
+      "population": 124563,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 124 560 mieszkańców.",
+        "Historyczna stolica Górnego Śląska.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Baborów",
+        "Branice",
+        "Wołczyn"
+      ],
+      "summary": "Opole - miasto na prawach powiatu w południowo-zachodniej Polsce, siedziba władz województwa opolskiego i powiatu opolskiego. Historyczna stolica Górnego Śląska. Dwudzieste siódme co do wielkości populacji miasto w Polsce. Pod względem powierzchni szesnaste.",
+      "teryt": "1661011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "tarnobrzeg",
+      "gmina": "Tarnobrzeg",
+      "type": "miejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-m-tarnobrzeg",
+      "lat": 50.585,
+      "lng": 21.706,
+      "population": 42730,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 42 730 mieszkańców.",
+        "W latach 1973-1976 miasto było siedzibą gminy wiejskiej tutejszy.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Dębica",
+        "Horyniec-Zdrój",
+        "Besko"
+      ],
+      "summary": "Tarnobrzeg - miasto w Polsce, na prawach powiatu, położone w województwie podkarpackim. Siedziba władz powiatu tarnobrzeskiego w latach 1867-1975 oraz od 1999. Siedziba władz województwa tarnobrzeskiego w latach 1975-1998. W latach 1973-1976 miasto było siedzibą gminy wiejskiej T",
+      "teryt": "1864011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "suwalki",
+      "gmina": "Suwałki",
+      "type": "miejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-m-suwalki",
+      "lat": 54.094,
+      "lng": 22.945,
+      "population": 67879,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 67 880 mieszkańców.",
+        "Według danych GUS z 30 czerwca 2024 r.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Tykocin",
+        "Knyszyn",
+        "Dubicze Cerkiewne"
+      ],
+      "summary": "Suwałki - miasto na prawach powiatu w północno-wschodniej Polsce w województwie podlaskim, położone nad rzeką Czarna Hańcza. Siedziba władz powiatu suwalskiego i gminy wiejskiej Suwałki. Według danych GUS z 30 czerwca 2024 r. Suwałki liczyły 68 035 mieszkańców i były pod względem",
+      "teryt": "2063011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "pruszcz-gdanski",
+      "gmina": "Pruszcz Gdański",
+      "type": "miejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-gdanski",
+      "lat": 54.257,
+      "lng": 18.637,
+      "population": 32339,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 32 340 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej.",
+        "Jego obszar to około 16 km2."
+      ],
+      "decoys": [
+        "Kolbudy",
+        "Trąbki Wielkie",
+        "Pszczółki"
+      ],
+      "summary": "Pruszcz Gdański - miasto w województwie pomorskim, siedziba powiatu gdańskiego, nad rzeką Radunią, należące do aglomeracji trójmiejskiej, przylega do południowej części Gdańska.",
+      "teryt": "2204011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "ustron",
+      "gmina": "Ustroń",
+      "type": "miejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-cieszynski",
+      "lat": 49.712,
+      "lng": 18.832,
+      "population": 15871,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 15 870 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Theodor Kotschy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Strumień",
+        "Goleszów",
+        "Zebrzydowice"
+      ],
+      "summary": "Ustroń - miasto w południowej Polsce, w województwie śląskim, w powiecie cieszyńskim, uzdrowisko, ośrodek wczasowy i wypoczynkowy.",
+      "teryt": "2403021",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "konskie",
+      "gmina": "Końskie",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-konecki",
+      "lat": 51.188,
+      "lng": 20.38,
+      "population": 31732,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 31 730 mieszkańców.",
+        "Należy do ziemi sandomierskiej historycznej Małopolski.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Stąporków",
+        "Radoszyce",
+        "Gowarczów"
+      ],
+      "summary": "Końskie - miasto w województwie świętokrzyskim, siedziba powiatu koneckiego i gminy miejsko-wiejskiej Końskie. Należy do ziemi sandomierskiej historycznej Małopolski. Położone jest na północnym skraju Wyżyny Kielecko-Sandomierskiej, wśród Lasów Koneckich. Powiatowy ośrodek przemy",
+      "teryt": "2605033",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "mragowo",
+      "gmina": "Mrągowo",
+      "type": "miejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-mragowski",
+      "lat": 53.874,
+      "lng": 21.301,
+      "population": 20008,
+      "sizeLabel": "Średnie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 20 010 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Mirosław Andrzejewski, polski rysownik, karykaturzysta i ilustrator książek.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Mikołajki",
+        "Piecki",
+        "Sorkwity"
+      ],
+      "summary": "Mrągowo - miasto w województwie warmińsko-mazurskim, siedziba władz powiatu mrągowskiego oraz wiejskiej gminy Mrągowo.",
+      "teryt": "2810011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "pobiedziska",
+      "gmina": "Pobiedziska",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-poznanski",
+      "lat": 52.482,
+      "lng": 17.261,
+      "population": 21614,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 21 610 mieszkańców.",
+        "W latach 1975-1998 miasto administracyjnie należało do woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Suchy Las",
+        "Kostrzyn",
+        "Rokietnica"
+      ],
+      "summary": "Pobiedziska - miasto w Polsce, w woj. wielkopolskim, w powiecie poznańskim, siedziba gminy miejsko-wiejskiej Pobiedziska. W latach 1975-1998 miasto administracyjnie należało do woj. poznańskiego.",
+      "teryt": "3021123",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "police",
+      "gmina": "Police",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-policki",
+      "lat": 53.562,
+      "lng": 14.491,
+      "population": 38597,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 38 600 mieszkańców.",
+        "tutejszy - miasto w północno-zachodniej Polsce, w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Dobra (Szczecińska)",
+        "Kołbaskowo",
+        "Nowe Warpno"
+      ],
+      "summary": "Police - miasto w północno-zachodniej Polsce, w woj. zachodniopomorskim, w powiecie polickim, siedziba gminy miejsko-wiejskiej Police, miasto satelickie Szczecina, położone nad Odrą i Gunicą na Równinie Wkrzańskiej. Port morski na lewym brzegu ujściowego odcinka Odry. Police otac",
+      "teryt": "3211043",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "kowary",
+      "gmina": "Kowary",
+      "type": "miejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-karkonoski",
+      "lat": 50.782,
+      "lng": 15.843,
+      "population": 9363,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 9360 mieszkańców.",
+        "Historycznie leżące na tym regionie.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Mysłakowice",
+        "Podgórzyn",
+        "Jeżów Sudecki"
+      ],
+      "summary": "Kowary - miasto w województwie dolnośląskim, w powiecie karkonoskim, na pograniczu Karkonoszy, Rudaw Janowickich i Kotliny Jeleniogórskiej w Sudetach Zachodnich. Historycznie leżące na Dolnym Śląsku. W latach 1975-1998 miasto administracyjnie należało do województwa jeleniogórski",
+      "teryt": "0206021",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "grudziadz",
+      "gmina": "Grudziądz",
+      "type": "miejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-m-grudziadz",
+      "lat": 53.472,
+      "lng": 18.779,
+      "population": 86811,
+      "sizeLabel": "Duże miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 86 810 mieszkańców.",
+        "tutejszy - miasto na prawach powiatu w północnej Polsce, na prawym brzegu Wisły.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Chełmno",
+        "Lisewo",
+        "Więcbork"
+      ],
+      "summary": "Grudziądz - miasto na prawach powiatu w północnej Polsce, na prawym brzegu Wisły. Jest czwartym pod względem ludności miastem w województwie kujawsko-pomorskim. W latach 1975-1998 miejscowość administracyjnie należała do województwa toruńskiego. Siedziba powiatu grudziądzkiego i ",
+      "teryt": "0462011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "piotrkow-trybunalski",
+      "gmina": "Piotrków Trybunalski",
+      "type": "miejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-m-piotrkow",
+      "lat": 51.413,
+      "lng": 19.715,
+      "population": 65435,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 65 440 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jacek Berensztajn, polski piłkarz.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Łask",
+        "Jeżów",
+        "Łęczyca"
+      ],
+      "summary": "Piotrków Trybunalski - miasto na prawach powiatu w centralnej Polsce, w województwie łódzkim.",
+      "teryt": "1062011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "leczna",
+      "gmina": "Łęczna",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-leczynski",
+      "lat": 51.306,
+      "lng": 22.867,
+      "population": 22073,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "elita",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 22 070 mieszkańców.",
+        "Stanowi część aglomeracji to województwo.",
+        "Wynagrodzenia w tym powiecie należą do najwyższych w kraju."
+      ],
+      "decoys": [
+        "Milejów",
+        "Cyców",
+        "Spiczyn"
+      ],
+      "summary": "Łęczna - miasto w Polsce, w województwie lubelskim, siedziba powiatu łęczyńskiego i gminy miejsko-wiejskiej Łęczna. Położone na Wyżynie Lubelskiej w widłach dwóch rzek: Wieprza, która wyznacza jego zachodnią granicę i Świnki, będącą północną granicą miasta. Stanowi część aglomera",
+      "teryt": "0610033",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "wschowa",
+      "gmina": "Wschowa",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-wschowski",
+      "lat": 51.811,
+      "lng": 16.299,
+      "population": 19692,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 19 690 mieszkańców.",
+        "tutejszy - miasto w tym województwie, siedziba tego powiatu i gminy miejsko-wiejskiej tutejszy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Sława",
+        "Szlichtyngowa",
+        "Świdnica"
+      ],
+      "summary": "Wschowa - miasto w województwie lubuskim, siedziba powiatu wschowskiego i gminy miejsko-wiejskiej Wschowa. W latach 1975-1998 miasto administracyjnie należało do województwa leszczyńskiego.",
+      "teryt": "0812033",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "andrychow",
+      "gmina": "Andrychów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-wadowicki",
+      "lat": 49.821,
+      "lng": 19.37,
+      "population": 41472,
+      "sizeLabel": "Duża gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 41 470 mieszkańców.",
+        "Ta gmina - miasto w południowej Polsce, w tym województwie, w powiecie tutejszy, nad rzeką Wieprzówką, siedziba władz gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Wadowice",
+        "Kalwaria Zebrzydowska",
+        "Wieprz"
+      ],
+      "summary": "Andrychów - miasto w południowej Polsce, w województwie małopolskim, w powiecie wadowickim, nad rzeką Wieprzówką, siedziba władz gminy miejsko-wiejskiej Andrychów.",
+      "teryt": "1218013",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "legionowo",
+      "gmina": "Legionowo",
+      "type": "miejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-legionowski",
+      "lat": 52.406,
+      "lng": 20.937,
+      "population": 51869,
+      "sizeLabel": "Średnie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 51 870 mieszkańców.",
+        "Miasto należy do aglomeracji warszawskiej.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Jabłonna",
+        "Wieliszew",
+        "Serock"
+      ],
+      "summary": "Legionowo - miasto w Polsce w województwie mazowieckim, siedziba powiatu legionowskiego, położone w centralnej części Niziny Mazowieckiej, w Kotlinie Warszawskiej. Miasto należy do aglomeracji warszawskiej. W latach 1975-1998 należało administracyjnie do województwa stołecznego w",
+      "teryt": "1408011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "brzeg",
+      "gmina": "Brzeg",
+      "type": "miejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-brzeski",
+      "lat": 50.86,
+      "lng": 17.463,
+      "population": 32724,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 32 720 mieszkańców.",
+        "Historycznie leży na Dolnym Śląsku, na skraju Równiny Grodkowskiej, będącej częścią Niziny Śląskiej.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Grodków",
+        "Lewin Brzeski",
+        "Lubsza"
+      ],
+      "summary": "Brzeg - miasto w Polsce położone w województwie opolskim, siedziba powiatu brzeskiego. Historycznie leży na Dolnym Śląsku, na skraju Równiny Grodkowskiej, będącej częścią Niziny Śląskiej.",
+      "teryt": "1601011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "sedziszow-malopolski",
+      "gmina": "Sędziszów Małopolski",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-ropczycko-sedziszowski",
+      "lat": 50.074,
+      "lng": 21.717,
+      "population": 23843,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 23 840 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Piotr Przydział, polski kolarz.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Ropczyce",
+        "Iwierzyce",
+        "Wielopole Skrzyńskie"
+      ],
+      "summary": "Sędziszów Małopolski - miasto w Polsce położone w województwie podkarpackim, w powiecie ropczycko-sędziszowskim, siedziba gminy Sędziszów Małopolski.",
+      "teryt": "1815043",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "lapy",
+      "gmina": "Łapy",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-bialostocki",
+      "lat": 53.004,
+      "lng": 22.868,
+      "population": 19823,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 19 820 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Józef Kosacki.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Choroszcz",
+        "Juchnowiec Kościelny",
+        "Wasilków"
+      ],
+      "summary": "Łapy - miasto w województwie podlaskim w powiecie białostockim, siedziba gminy miejsko-wiejskiej Łapy. Położone na Nizinie Północnopodlaskiej nad rzeką Narew.",
+      "teryt": "2002063",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "kolbudy",
+      "gmina": "Kolbudy",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-gdanski",
+      "lat": 54.27,
+      "lng": 18.481,
+      "population": 22277,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 22 280 mieszkańców.",
+        "Leży nad Radunią przy drodze wojewódzkiej nr 221 i na trasie nieczynnej linii kolejowej nr 229 Pruszcz tutejszy-Żukowo.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Trąbki Wielkie",
+        "Pruszcz Gdański",
+        "Pszczółki"
+      ],
+      "summary": "Kolbudy - wieś w Polsce położona w województwie pomorskim, w powiecie gdańskim. Leży nad Radunią przy drodze wojewódzkiej nr 221 i na trasie nieczynnej linii kolejowej nr 229 Pruszcz Gdański-Żukowo. Ma status sołectwa.",
+      "teryt": "2204032",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "bielsko-biala",
+      "gmina": "Bielsko-Biała",
+      "type": "miejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-m-bielsko-biala",
+      "lat": 49.81,
+      "lng": 19.042,
+      "population": 163164,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 163 160 mieszkańców.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej.",
+        "Jego obszar to około 124 km2."
+      ],
+      "decoys": [
+        "Ogrodzieniec",
+        "Jastrzębie-Zdrój",
+        "Dąbrowa Zielona"
+      ],
+      "summary": "Bielsko-Biała - miasto na prawach powiatu w południowej Polsce, w województwie śląskim, na Pogórzu Śląskim, u stóp Beskidu Małego i Beskidu Śląskiego, nad rzeką Białą i jej dopływami. Jest siedzibą władz powiatu bielskiego, Euroregionu Beskidy, diecezji bielsko-żywieckiej Kościoł",
+      "teryt": "2461011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "jedrzejow",
+      "gmina": "Jędrzejów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-jedrzejowski",
+      "lat": 50.651,
+      "lng": 20.316,
+      "population": 25977,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 25 980 mieszkańców.",
+        "Ta gmina - miasto w tym województwie, stolica tego powiatu, siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Sędziszów",
+        "Małogoszcz",
+        "Sobków"
+      ],
+      "summary": "Jędrzejów - miasto w województwie świętokrzyskim, stolica powiatu jędrzejowskiego, siedziba gminy miejsko-wiejskiej Jędrzejów. W latach 1975-1998 miasto administracyjnie należało do województwa kieleckiego.",
+      "teryt": "2602023",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "elblag",
+      "gmina": "Elbląg",
+      "type": "miejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-m-elblag",
+      "lat": 54.2,
+      "lng": 19.447,
+      "population": 111089,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 111 090 mieszkańców.",
+        "Od 1992 stolica diecezji ta gmina.",
+        "Jego obszar to około 80 km2."
+      ],
+      "decoys": [
+        "Purda",
+        "Dąbrówno",
+        "Gietrzwałd"
+      ],
+      "summary": "Elbląg - miasto na prawach powiatu w województwie warmińsko-mazurskim, w północnej Polsce. Siedziba władz powiatu elbląskiego i gminy wiejskiej Elbląg, ale miasto nie wchodzi w ich skład, stanowiąc odrębną jednostkę samorządu terytorialnego. Od 1992 stolica diecezji elbląskiej.",
+      "teryt": "2861011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "swarzedz",
+      "gmina": "Swarzędz",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-poznanski",
+      "lat": 52.431,
+      "lng": 17.11,
+      "population": 57433,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 57 430 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Kórnik",
+        "Komorniki",
+        "Dopiewo"
+      ],
+      "summary": "Swarzędz - miasto w woj. wielkopolskim, w powiecie poznańskim, siedziba gminy miejsko-wiejskiej Swarzędz. Położone nad Jeziorem Swarzędzkim, ok. 13 km od centrum Poznania. Jest siedzibą największej i najgęściej zaludnionej gminy wchodzącej w skład aglomeracji poznańskiej.",
+      "teryt": "3021163",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "gryfino",
+      "gmina": "Gryfino",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-gryfinski",
+      "lat": 53.241,
+      "lng": 14.579,
+      "population": 29791,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 29 790 mieszkańców.",
+        "Leży nad Odrą Wschodnią na Równinie Wełtyńskiej.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Chojna",
+        "Mieszkowice",
+        "Banie"
+      ],
+      "summary": "Gryfino - miasto w północno-zachodniej Polsce, w zachodniej części województwa zachodniopomorskiego, w powiecie gryfińskim, siedziba gminy miejsko-wiejskiej Gryfino. Leży nad Odrą Wschodnią na Równinie Wełtyńskiej. Pomiędzy rzeką a granicą z Niemcami znajduje się Park Krajobrazow",
+      "teryt": "3206043",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "strzegom",
+      "gmina": "Strzegom",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-swidnicki",
+      "lat": 50.963,
+      "lng": 16.358,
+      "population": 23764,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 23 760 mieszkańców.",
+        "Duży ośrodek kamieniarski - liczne kopalnie granitu ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Świebodzice",
+        "Żarów",
+        "Jaworzyna Śląska"
+      ],
+      "summary": "Strzegom - miasto w województwie dolnośląskim, w powiecie świdnickim, siedziba gminy miejsko-wiejskiej Strzegom. Duży ośrodek kamieniarski - liczne kopalnie granitu strzegomskiego.",
+      "teryt": "0219063",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "tuchola",
+      "gmina": "Tuchola",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-tucholski",
+      "lat": 53.651,
+      "lng": 17.87,
+      "population": 19277,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 19 280 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Louis Lewin, niemiecki lekarz, farmakolog, toksykolog.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Cekcyn",
+        "Lubiewo",
+        "Śliwice"
+      ],
+      "summary": "Tuchola - miasto w województwie kujawsko-pomorskim, siedziba władz gminy miejsko-wiejskiej Tuchola i powiatu tucholskiego.",
+      "teryt": "0416063",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "aleksandrow-lodzki",
+      "gmina": "Aleksandrów Łódzki",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-zgierski",
+      "lat": 51.832,
+      "lng": 19.263,
+      "population": 35637,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 35 640 mieszkańców.",
+        "Według danych GUS w dniu 31 grudnia 2023 roku miasto liczyło 22 002 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Zgierz",
+        "Ozorków",
+        "Stryków"
+      ],
+      "summary": "Aleksandrów Łódzki - miasto leżące w centralnej Polsce, w powiecie zgierskim województwa łódzkiego, należące do Aglomeracji Łódzkiej jako północno-zachodnie miasto satelickie Łodzi. Według danych GUS w dniu 31 grudnia 2023 roku miasto liczyło 22 002 mieszkańców.",
+      "teryt": "1020043",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "bilgoraj",
+      "gmina": "Biłgoraj",
+      "type": "miejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-bilgorajski",
+      "lat": 50.538,
+      "lng": 22.719,
+      "population": 24312,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 24 310 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Janusz Palikot, polski przedsiębiorca i polityk, były poseł i założyciel partii Ruch Palikota.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Księżpol",
+        "Józefów",
+        "Tarnogród"
+      ],
+      "summary": "Biłgoraj - miasto w południowo-wschodniej Polsce, w województwie lubelskim, siedziba powiatu biłgorajskiego i gminy wiejskiej Biłgoraj.",
+      "teryt": "0602011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "sulechow",
+      "gmina": "Sulechów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-zielonogorski",
+      "lat": 52.095,
+      "lng": 15.603,
+      "population": 25817,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 25 820 mieszkańców.",
+        "Wchodzi w skład to województwo Trójmiasta.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Czerwieńsk",
+        "Nowogród Bobrzański",
+        "Świdnica"
+      ],
+      "summary": "Sulechów - miasto w zachodniej Polsce, w województwie lubuskim, w powiecie zielonogórskim, siedziba gminy miejsko-wiejskiej Sulechów. Wchodzi w skład Lubuskiego Trójmiasta. 31 grudnia 2025 w mieście zamieszkiwały 15 203 osoby.",
+      "teryt": "0809063",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "wolbrom",
+      "gmina": "Wolbrom",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-olkuski",
+      "lat": 50.391,
+      "lng": 19.755,
+      "population": 21566,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 21 570 mieszkańców.",
+        "Jest ośrodkiem przemysłu gumowego, drzewnego i metalowego.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Klucze",
+        "Bukowno",
+        "Bolesław"
+      ],
+      "summary": "Wolbrom - miasto w województwie małopolskim, w powiecie olkuskim, siedziba gminy miejsko-wiejskiej Wolbrom w historycznym regionie Zagłębia Dąbrowskiego. Jest ośrodkiem przemysłu gumowego, drzewnego i metalowego.",
+      "teryt": "1212073",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "nowy-dwor-mazowiecki",
+      "gmina": "Nowy Dwór Mazowiecki",
+      "type": "miejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-nowodworski",
+      "lat": 52.437,
+      "lng": 20.698,
+      "population": 28422,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "elita",
+      "hints": [
+        "To miasto liczące około 28 420 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Oskar Fabian, polski matematyk i fizyk.",
+        "Wynagrodzenia w tym powiecie należą do najwyższych w kraju."
+      ],
+      "decoys": [
+        "Nasielsk",
+        "Czosnów",
+        "Pomiechówek"
+      ],
+      "summary": "Nowy Dwór Mazowiecki - miasto w Polsce, w województwie mazowieckim, siedziba powiatu nowodworskiego, położone przy ujściu Narwi do Wisły.",
+      "teryt": "1414011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "strzelce-opolskie",
+      "gmina": "Strzelce Opolskie",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-strzelecki",
+      "lat": 50.527,
+      "lng": 18.296,
+      "population": 28450,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 28 450 mieszkańców.",
+        "Jej obszar to około 203 km2.",
+        "Od stolicy województwa dzieli ją około 30 km."
+      ],
+      "decoys": [
+        "Zawadzkie",
+        "Leśnica",
+        "Jemielnica"
+      ],
+      "summary": "Strzelce Opolskie - miasto w Polsce położone w województwie opolskim, siedziba powiatu strzeleckiego oraz gminy miejsko-wiejskiej Strzelce Opolskie. Historycznie leży na Górnym Śląsku, na zachodnim skraju Wyżyny Śląskiej, na północno-wschodnim stoku Góry Świętej Anny, w pobliżu g",
+      "teryt": "1611053",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "nowa-sarzyna",
+      "gmina": "Nowa Sarzyna",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-lezajski",
+      "lat": 50.317,
+      "lng": 22.306,
+      "population": 20683,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 20 680 mieszkańców.",
+        "W latach 1975-1998 miasto administracyjnie należało do woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Leżajsk",
+        "Grodzisko Dolne",
+        "Kuryłówka"
+      ],
+      "summary": "Nowa Sarzyna - miasto w województwie podkarpackim, w powiecie leżajskim, siedziba gminy miejsko-wiejskiej Nowa Sarzyna. Położone jest nad Trzebośnicą w dolinie Dolnego Sanu. W latach 1975-1998 miasto administracyjnie należało do woj. rzeszowskiego. Przez miasto przebiega droga kr",
+      "teryt": "1808053",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "lomza",
+      "gmina": "Łomża",
+      "type": "miejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-m-lomza",
+      "lat": 53.181,
+      "lng": 22.056,
+      "population": 58925,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 58 930 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej.",
+        "Jego obszar to około 33 km2."
+      ],
+      "decoys": [
+        "Białystok",
+        "Zbójna",
+        "Szumowo"
+      ],
+      "summary": "Łomża - miasto na prawach powiatu w północno-wschodniej Polsce, w województwie podlaskim, nad rzeką Narew. Pomimo administracyjnej przynależności do województwa podlaskiego, Łomża stanowi część historycznego Mazowsza. Była stolicą dawnej ziemi łomżyńskiej. Łomża to główny ośrodek",
+      "teryt": "2062011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "slupsk",
+      "gmina": "Słupsk",
+      "type": "miejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-m-slupsk",
+      "lat": 54.468,
+      "lng": 17.005,
+      "population": 84217,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 84 220 mieszkańców.",
+        "Leży na Pobrzeżu Koszalińskim, nad Słupią, przy trasie europejskiej E28, dawna siedziba książąt to województwo.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Smołdzino",
+        "Przechlewo",
+        "Bytów"
+      ],
+      "summary": "Słupsk - miasto na prawach powiatu w północnej Polsce, w województwie pomorskim, siedziba władz powiatu słupskiego oraz gminy Redzikowo. Leży na Pobrzeżu Koszalińskim, nad Słupią, przy trasie europejskiej E28, dawna siedziba książąt pomorskich. W latach 1975-1998 Słupsk był siedz",
+      "teryt": "2263011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "jastrzebie-zdroj",
+      "gmina": "Jastrzębie-Zdrój",
+      "type": "miejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-m-jastrzebie-zdroj",
+      "lat": 49.958,
+      "lng": 18.609,
+      "population": 80527,
+      "sizeLabel": "Duże miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "elita",
+      "hints": [
+        "To miasto liczące około 80 530 mieszkańców.",
+        "Według danych Głównego Urzędu Statystycznego z 2024 roku, miasto było zamieszkiwane przez 82 301 osoby, a jego powierzchnia wynosiła 88,62 km².",
+        "Wynagrodzenia w tym powiecie należą do najwyższych w kraju."
+      ],
+      "decoys": [
+        "Bytom",
+        "Racibórz",
+        "Dąbrowa Zielona"
+      ],
+      "summary": "Jastrzębie-Zdrój - miasto na prawach powiatu położone w południowej części województwa śląskiego. Według danych Głównego Urzędu Statystycznego z 2024 roku, miasto było zamieszkiwane przez 82 301 osoby, a jego powierzchnia wynosiła 88,62 km².",
+      "teryt": "2467011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "kielce",
+      "gmina": "Kielce",
+      "type": "miejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-m-kielce",
+      "lat": 50.856,
+      "lng": 20.619,
+      "population": 178837,
+      "sizeLabel": "Duże miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 178 840 mieszkańców.",
+        "Centralny ośrodek aglomeracji kieleckiej, stanowi regionalne centrum gospodarcze, naukowe, kulturalne oraz wystawienniczo-targowe.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Miedziana Góra",
+        "Raków",
+        "Bodzentyn"
+      ],
+      "summary": "Kielce - miasto na prawach powiatu w południowo-wschodniej Polsce, stolica województwa świętokrzyskiego. Położone w Górach Świętokrzyskich, nad rzeką Silnicą, historycznie w Małopolsce. Centralny ośrodek aglomeracji kieleckiej, stanowi regionalne centrum gospodarcze, naukowe, kul",
+      "teryt": "2661011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "gizycko",
+      "gmina": "Giżycko",
+      "type": "miejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-gizycki",
+      "lat": 54.039,
+      "lng": 21.761,
+      "population": 26482,
+      "sizeLabel": "Średnie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 26 480 mieszkańców.",
+        "tutejszy - miasto w tym województwie, siedziba tego powiatu i gminy wiejskiej tutejszy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Wydminy",
+        "Ryn",
+        "Miłki"
+      ],
+      "summary": "Giżycko - miasto w województwie warmińsko-mazurskim, siedziba powiatu giżyckiego i gminy wiejskiej Giżycko. Miasto jest położone pomiędzy jeziorami Kisajno i Niegocin.",
+      "teryt": "2806011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "komorniki",
+      "gmina": "Komorniki",
+      "type": "wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-poznanski",
+      "lat": 52.32,
+      "lng": 16.825,
+      "population": 37470,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 37 470 mieszkańców.",
+        "Siedzibą władz gminy jest wieś ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Dopiewo",
+        "Kórnik",
+        "Mosina"
+      ],
+      "summary": "Komorniki - gmina wiejska w województwie wielkopolskim, w powiecie poznańskim. W latach 1975-1998 gmina położona była w województwie poznańskim. Siedzibą władz gminy jest wieś Komorniki.",
+      "teryt": "3021072",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "swidwin",
+      "gmina": "Świdwin",
+      "type": "miejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-swidwinski",
+      "lat": 53.774,
+      "lng": 15.786,
+      "population": 14217,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 14 220 mieszkańców.",
+        "Ta gmina - miasto w północno-zachodniej Polsce, w tym województwie, siedziba tego powiatu oraz gminy wiejskiej ta gmina, położone na Wysoczyźnie Łobeskiej nad Regą, przy drogach wojewódzkich: nr 151.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Połczyn-Zdrój",
+        "Sławoborze",
+        "Rąbino"
+      ],
+      "summary": "Świdwin - miasto w północno-zachodniej Polsce, w województwie zachodniopomorskim, siedziba powiatu świdwińskiego oraz gminy wiejskiej Świdwin, położone na Wysoczyźnie Łobeskiej nad Regą, przy drogach wojewódzkich: nr 151, nr 152, nr 162 oraz przy linii kolejowej nr 202, łączącej ",
+      "teryt": "3216011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "boguszow-gorce",
+      "gmina": "Boguszów-Gorce",
+      "type": "miejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-walbrzyski",
+      "lat": 50.759,
+      "lng": 16.203,
+      "population": 13959,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 13 960 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Friedrich Wilhelm Schallwig.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Głuszyca",
+        "Mieroszów",
+        "Walim"
+      ],
+      "summary": "Boguszów-Gorce - miasto w Polsce, w województwie dolnośląskim, w powiecie wałbrzyskim.",
+      "teryt": "0221011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "obrowo",
+      "gmina": "Obrowo",
+      "type": "wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-torunski",
+      "lat": 52.978,
+      "lng": 18.84,
+      "population": 21160,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 21 160 mieszkańców.",
+        "W latach 1975-1998 gmina administracyjnie należała do województwa tutejszy.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lubicz",
+        "Zławieś Wielka",
+        "Chełmża"
+      ],
+      "summary": "Obrowo - gmina wiejska w Polsce położona w województwie kujawsko-pomorskim, w powiecie toruńskim. W latach 1975-1998 gmina administracyjnie należała do województwa toruńskiego.",
+      "teryt": "0415072",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "wielun",
+      "gmina": "Wieluń",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-wielunski",
+      "lat": 51.225,
+      "lng": 18.597,
+      "population": 28863,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 28 860 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jan Euzebiusz Rejman, (1856-1927) przeor klasztoru na Jasnej Górze, infułat, generał zakonu paulinów.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Wierzchlas",
+        "Pątnów",
+        "Biała"
+      ],
+      "summary": "Wieluń - miasto w woj. łódzkim, na krańcu Wyżyny Wieluńskiej, siedziba powiatu wieluńskiego oraz gminy Wieluń. Stolica ziemi wieluńskiej.",
+      "teryt": "1017093",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "chelm",
+      "gmina": "Chełm",
+      "type": "miejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-m-chelm",
+      "lat": 51.139,
+      "lng": 23.495,
+      "population": 55661,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 55 660 mieszkańców.",
+        "Leży 42 km od granicy z Białorusią i 21 km od granicy z Ukrainą w pobliżu przejścia granicznego w Dorohusku.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rachanie",
+        "Parczew",
+        "Rudnik"
+      ],
+      "summary": "Chełm - miasto na prawach powiatu we wschodniej Polsce, w województwie lubelskim. Leży 42 km od granicy z Białorusią i 21 km od granicy z Ukrainą w pobliżu przejścia granicznego w Dorohusku. Miasto jest położone nad rzeką Uherką i stanowi trzecie pod względem liczby ludności mias",
+      "teryt": "0662011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "gorzow-wielkopolski",
+      "gmina": "Gorzów Wielkopolski",
+      "type": "miejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-m-gorzow-wielkopolski",
+      "lat": 52.733,
+      "lng": 15.212,
+      "population": 113569,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 113 570 mieszkańców.",
+        "Miasto leży nad Wartą u ujścia Kłodawki i jej dopływem Srebrną, na wysokości od 19 do 105 m n.p.m.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Babimost",
+        "Sława",
+        "Wymiarki"
+      ],
+      "summary": "Gorzów Wielkopolski - miasto na prawach powiatu w zachodniej Polsce. Siedziba wojewody lubuskiego wraz z zespoloną administracją rządową w województwie lubuskim oraz powiatu gorzowskiego. Drugie co do wielkości miasto w województwie. Pod względem geograficznym, północna część mia",
+      "teryt": "0861011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "tarnow",
+      "gmina": "Tarnów",
+      "type": "miejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-m-tarnow",
+      "lat": 50.019,
+      "lng": 20.968,
+      "population": 101177,
+      "sizeLabel": "Duże miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 101 180 mieszkańców.",
+        "Leży przy ujściu Białej do Dunajca.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Myślenice",
+        "Poronin",
+        "Wolbrom"
+      ],
+      "summary": "Tarnów - miasto na prawach powiatu w Polsce, w województwie małopolskim, siedziba powiatu tarnowskiego i gminy wiejskiej Tarnów. Leży przy ujściu Białej do Dunajca. Jest miastem centralnym aglomeracji tarnowskiej. Miasto lokowane przez Spycimira herbu Leliwa, na podstawie dokumen",
+      "teryt": "1263011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "glubczyce",
+      "gmina": "Głubczyce",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-glubczycki",
+      "lat": 50.21,
+      "lng": 17.779,
+      "population": 20285,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 20 290 mieszkańców.",
+        "Uzyskały lokację miejską przed 1253 rokiem.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Kietrz",
+        "Branice",
+        "Baborów"
+      ],
+      "summary": "Głubczyce - miasto w województwie opolskim, w powiecie głubczyckim, siedziba gminy miejsko-wiejskiej Głubczyce. Położone nad rzeką Psiną, na Płaskowyżu Prudnicko-Głubczyckim. Pod względem historycznym Głubczyce początkowo leżały na Morawach, zaś od czasu włączenia ich w 1318 do k",
+      "teryt": "1602033",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "kolbuszowa",
+      "gmina": "Kolbuszowa",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-kolbuszowski",
+      "lat": 50.221,
+      "lng": 21.782,
+      "population": 24000,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 24 000 mieszkańców.",
+        "Leży nad rzeką Nil, na płaskowyżu tutejszy w Kotlinie Sandomierskiej na skraju Puszczy Sandomierskiej.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Majdan Królewski",
+        "Cmolas",
+        "Raniżów"
+      ],
+      "summary": "Kolbuszowa - miasto w województwie podkarpackim, siedziba powiatu kolbuszowskiego i gminy Kolbuszowa. Leży nad rzeką Nil, na płaskowyżu Kolbuszowskim w Kotlinie Sandomierskiej na skraju Puszczy Sandomierskiej.",
+      "teryt": "1806023",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "zambrow",
+      "gmina": "Zambrów",
+      "type": "miejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-zambrowski",
+      "lat": 52.974,
+      "lng": 22.252,
+      "population": 20503,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 20 500 mieszkańców.",
+        "Ta gmina leży na historycznym Mazowszu, na trasie Warszawa - Białystok.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rutki",
+        "Szumowo",
+        "Kołaki Kościelne"
+      ],
+      "summary": "Zambrów - miasto w północno-wschodniej Polsce, w województwie podlaskim, nad rzeką Jabłonką, siedziba powiatu zambrowskiego. Zambrów leży na historycznym Mazowszu, na trasie Warszawa - Białystok.",
+      "teryt": "2014011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "kwidzyn",
+      "gmina": "Kwidzyn",
+      "type": "miejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-kwidzynski",
+      "lat": 53.713,
+      "lng": 18.94,
+      "population": 36192,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 36 190 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Rudolf Heidenhain, niemiecki fizjolog.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Prabuty",
+        "Gardeja",
+        "Sadlinki"
+      ],
+      "summary": "Kwidzyn - miasto w województwie pomorskim, siedziba powiatu kwidzyńskiego i gminy wiejskiej Kwidzyn.",
+      "teryt": "2207011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "siemianowice-slaskie",
+      "gmina": "Siemianowice Śląskie",
+      "type": "miejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-m-siemianowice-slaskie",
+      "lat": 50.314,
+      "lng": 19.032,
+      "population": 62311,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 62 310 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej.",
+        "Jego obszar to około 25 km2."
+      ],
+      "decoys": [
+        "Ogrodzieniec",
+        "Radlin",
+        "Gliwice"
+      ],
+      "summary": "Siemianowice Śląskie - miasto na prawach powiatu w południowej Polsce, położone na Górnym Śląsku, w województwie śląskim, na Wyżynie Śląskiej, nad Brynicą. Jest jednym z ośrodków centralnych Górnośląsko-Zagłębiowskiej Metropolii o silnej urbanizacji i uprzemysłowieniu, z wyraźnie",
+      "teryt": "2474011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "ostrowiec-swietokrzyski",
+      "gmina": "Ostrowiec Świętokrzyski",
+      "type": "miejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-ostrowiecki",
+      "lat": 50.941,
+      "lng": 21.398,
+      "population": 60246,
+      "sizeLabel": "Średnie miasto",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 60 250 mieszkańców.",
+        "Prawa miejskie od 1613 roku.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Bodzechów",
+        "Kunów",
+        "Ćmielów"
+      ],
+      "summary": "Ostrowiec Świętokrzyski - miasto w Polsce położone na ziemi sandomierskiej w historycznej Małopolsce, nad rzeką Kamienną. Administracyjnie w województwie świętokrzyskim, siedziba powiatu ostrowieckiego, gminy miejskiej Ostrowiec Świętokrzyski i gminy wiejskiej Bodzechów. Prawa mi",
+      "teryt": "2607011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "bartoszyce",
+      "gmina": "Bartoszyce",
+      "type": "miejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-bartoszycki",
+      "lat": 54.252,
+      "lng": 20.808,
+      "population": 20767,
+      "sizeLabel": "Średnie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 20 770 mieszkańców.",
+        "Miasto leży na Nizinie Sępopolskiej w dolnym biegu rzeki Łyny.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Sępopol",
+        "Bisztynek",
+        "Pozezdrze"
+      ],
+      "summary": "Bartoszyce - miasto w północnej Polsce, w województwie warmińsko-mazurskim, siedziba powiatu bartoszyckiego. Miasto leży na Nizinie Sępopolskiej w dolnym biegu rzeki Łyny.",
+      "teryt": "2801011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "czerwonak",
+      "gmina": "Czerwonak",
+      "type": "wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-poznanski",
+      "lat": 52.504,
+      "lng": 17.024,
+      "population": 28262,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 28 260 mieszkańców.",
+        "Jej siedzibą jest ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rokietnica",
+        "Luboń",
+        "Pobiedziska"
+      ],
+      "summary": "Czerwonak - gmina wiejska w województwie wielkopolskim, w powiecie poznańskim. W latach 1975-1998 znajdowała się w województwie poznańskim. Jej siedzibą jest Czerwonak.",
+      "teryt": "3021042",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "szczecin",
+      "gmina": "Szczecin",
+      "type": "miejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-m-szczecin",
+      "lat": 53.423,
+      "lng": 14.633,
+      "population": 383786,
+      "sizeLabel": "Duże miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "elita",
+      "hints": [
+        "To miasto liczące około 383 790 mieszkańców.",
+        "tutejszy jest uznawany za historyczną stolicę Pomorza Zachodniego i księstwa pomorskiego; później w granicach Szwecji, Brandenburgii, Prus i Niemiec.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Manowo",
+        "Choszczno",
+        "Karlino"
+      ],
+      "summary": "Szczecin - miasto na prawach powiatu w północno-zachodniej Polsce, stolica i największe miasto województwa zachodniopomorskiego, położone na Pobrzeżu Szczecińskim, nad Odrą i jeziorem Dąbie. Szczecin jest uznawany za historyczną stolicę Pomorza Zachodniego i księstwa pomorskiego;",
+      "teryt": "3262011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "aleksandrow-kujawski",
+      "gmina": "Aleksandrów Kujawski",
+      "type": "miejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-aleksandrowski",
+      "lat": 52.878,
+      "lng": 18.701,
+      "population": 11303,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 11 300 mieszkańców.",
+        "Według danych GUS z 31 grudnia 2024 roku ta gmina liczył 11 426 mieszkańców, natomiast gęstość zaludnienia 1580,4 osób/km².",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Ciechocinek",
+        "Waganiec",
+        "Bądkowo"
+      ],
+      "summary": "Aleksandrów Kujawski - miasto w Polsce położone w województwie kujawsko-pomorskim, siedziba władz powiatu aleksandrowskiego i gminy wiejskiej Aleksandrów Kujawski. Według danych GUS z 31 grudnia 2024 roku Aleksandrów Kujawski liczył 11 426 mieszkańców, natomiast gęstość zaludnien",
+      "teryt": "0401011",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "piaseczno",
+      "gmina": "Piaseczno",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-piaseczynski",
+      "lat": 52.041,
+      "lng": 21.005,
+      "population": 98414,
+      "sizeLabel": "Duża gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 98 410 mieszkańców.",
+        "Lokalizacja ta wpływa korzystnie na szybki rozwój budownictwa, uruchomienie siedzib wielu zagranicznych przedsiębiorstw, szybki przyrost liczby mieszkańców, itd.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Lesznowola",
+        "Góra Kalwaria",
+        "Konstancin-Jeziorna"
+      ],
+      "summary": "Piaseczno - miasto w Polsce położone w województwie mazowieckim, siedziba powiatu piaseczyńskiego i gminy miejsko-wiejskiej Piaseczno, w sąsiedztwie warszawskiej dzielnicy Ursynów, w odległości około 17 km na południe od centrum Warszawy. Lokalizacja ta wpływa korzystnie na szybk",
+      "teryt": "1418043",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "szubin",
+      "gmina": "Szubin",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-nakielski",
+      "lat": 53.013,
+      "lng": 17.718,
+      "population": 25258,
+      "sizeLabel": "Duża gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 25 260 mieszkańców.",
+        "Jest jednym z najstarszych miasteczek Pałuk.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Nakło nad Notecią",
+        "Kcynia",
+        "Mrocza"
+      ],
+      "summary": "Szubin - miasto w północnej Polsce, w województwie kujawsko-pomorskim, w powiecie nakielskim, siedziba władz gminy miejsko-wiejskiej Szubin. Położone na Pałukach, regionie kulturowym Wielkopolski, na zboczu rozległego wzniesienia Dziewicza Góra, nad rzeką Gąsawka i Białą Strugą, ",
+      "teryt": "0410053",
+      "bucket": "popularna",
+      "tier": "popularna"
+    },
+    {
+      "id": "winsko",
+      "gmina": "Wińsko",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-wolowski",
+      "lat": 51.45,
+      "lng": 16.614,
+      "population": 7679,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "elita",
+      "hints": [
+        "To gmina wiejska licząca około 7680 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Friedrich Oscar Giesel.",
+        "Wynagrodzenia w tym powiecie należą do najwyższych w kraju."
+      ],
+      "decoys": [
+        "Brzeg Dolny",
+        "Wołów",
+        "Bystrzyca Kłodzka"
+      ],
+      "summary": "Wińsko - wieś w Polsce położona w województwie dolnośląskim, w powiecie wołowskim, w gminie Wińsko. Siedziba gminy Wińsko.",
+      "teryt": "0222022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "sliwice",
+      "gmina": "Śliwice",
+      "type": "wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-tucholski",
+      "lat": 53.713,
+      "lng": 18.167,
+      "population": 5627,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5630 mieszkańców.",
+        "W latach 1975-1998 gmina administracyjnie należała do województwa bydgoskiego.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Lubiewo",
+        "Gostycyn",
+        "Cekcyn"
+      ],
+      "summary": "Śliwice - gmina wiejska w Polsce położona w województwie kujawsko-pomorskim, w powiecie tucholskim. W latach 1975-1998 gmina administracyjnie należała do województwa bydgoskiego.",
+      "teryt": "0416052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "leczyca",
+      "gmina": "Łęczyca",
+      "type": "miejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-leczycki",
+      "lat": 52.054,
+      "lng": 19.204,
+      "population": 12645,
+      "sizeLabel": "Niewielkie miasto",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To miasto liczące około 12 650 mieszkańców.",
+        "Leży przy łączącej północ z południem drodze krajowej nr 91.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Piątek",
+        "Grabów",
+        "Góra Świętej Małgorzaty"
+      ],
+      "summary": "Łęczyca - miasto w centralnej Polsce, w województwie łódzkim, siedziba powiatu łęczyckiego. Leży przy łączącej północ z południem drodze krajowej nr 91. Miasto rozciąga się na pograniczu Niziny Mazowieckiej i Niziny Wielkopolskiej nad Bzurą, a dokładnie przy ujściu doliny Bzury d",
+      "teryt": "1004011",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "koden",
+      "gmina": "Kodeń",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-bialski",
+      "lat": 51.911,
+      "lng": 23.593,
+      "population": 3165,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3170 mieszkańców.",
+        "Leży na Równinie ta gmina, na terasie nadzalewowej kilka metrów nad doliną Bugu, niedaleko ujścia rzeczki o nazwie Kałamanka.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Tuczna",
+        "Konstantynów",
+        "Rokitno"
+      ],
+      "summary": "Kodeń - wieś w Polsce, położona w województwie lubelskim, w powiecie bialskim, w gminie Kodeń. Leży na Równinie Kodeńskiej, na terasie nadzalewowej kilka metrów nad doliną Bugu, niedaleko ujścia rzeczki o nazwie Kałamanka.",
+      "teryt": "0601062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "drezdenko",
+      "gmina": "Drezdenko",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-strzelecko-drezdenecki",
+      "lat": 52.819,
+      "lng": 15.818,
+      "population": 15981,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 15 980 mieszkańców.",
+        "Siedziba miejsko-wiejskiej gminy ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Strzelce Krajeńskie",
+        "Dobiegniew",
+        "Zwierzyn"
+      ],
+      "summary": "Drezdenko - miasto w Polsce położone w województwie lubuskim, w powiecie strzelecko-drezdeneckim. Siedziba miejsko-wiejskiej gminy Drezdenko. Leży na pograniczu Pojezierza Wielkopolskiego i Pomorskiego, nad Notecią, 40 km na wschód od Gorzowa Wielkopolskiego.",
+      "teryt": "0806023",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bobowa",
+      "gmina": "Bobowa",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-gorlicki",
+      "lat": 49.713,
+      "lng": 20.951,
+      "population": 9499,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 9500 mieszkańców.",
+        "Przez miasto przebiega droga wojewódzka nr 981 oraz linia kolejowa nr 96 ze stacją ta gmina oraz przystankiem kolejowym ta gmina Miasto.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Łużna",
+        "Uście Gorlickie",
+        "Lipinki"
+      ],
+      "summary": "Bobowa - miasto w Polsce, w województwie małopolskim, w powiecie gorlickim, w gminie Bobowa, nad rzeką Białą. Przez miasto przebiega droga wojewódzka nr 981 oraz linia kolejowa nr 96 ze stacją Bobowa oraz przystankiem kolejowym Bobowa Miasto.",
+      "teryt": "1205033",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "strzegowo",
+      "gmina": "Strzegowo",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-mlawski",
+      "lat": 52.92,
+      "lng": 20.304,
+      "population": 6874,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6870 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Wacław Hagemajer, polski rzeźbiarz.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Wiśniewo",
+        "Lipowiec Kościelny",
+        "Stupsk"
+      ],
+      "summary": "Strzegowo - gmina wiejska w województwie mazowieckim, w powiecie mławskim. W latach 1975-1998 gmina położona była w województwie ciechanowskim.",
+      "teryt": "1413052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "gogolin",
+      "gmina": "Gogolin",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-krapkowicki",
+      "lat": 50.5,
+      "lng": 18.028,
+      "population": 11549,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 11 550 mieszkańców.",
+        "Historycznie leży na Górnym Śląsku, na ziemi strzeleckiej, na Wyżynie Śląskiej.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Zdzieszowice",
+        "Strzeleczki",
+        "Walce"
+      ],
+      "summary": "Gogolin - miasto w Polsce położone w województwie opolskim, w powiecie krapkowickim, siedziba gminy miejsko-wiejskiej Gogolin. Historycznie leży na Górnym Śląsku, na ziemi strzeleckiej, na Wyżynie Śląskiej.",
+      "teryt": "1605013",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "komancza",
+      "gmina": "Komańcza",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-sanocki",
+      "lat": 49.337,
+      "lng": 22.09,
+      "population": 4003,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 4000 mieszkańców.",
+        "Ma status sołectwa.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Besko",
+        "Bukowsko",
+        "Tyrawa Wołoska"
+      ],
+      "summary": "Komańcza - wieś w południowo-wschodniej Polsce położona w województwie podkarpackim, w powiecie sanockim, w gminie Komańcza. Ma status sołectwa. Leży w Dolinie rzeki Osławicy i potoku Barbarka. Siedziba gminy Komańcza.",
+      "teryt": "1817042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "czeremcha",
+      "gmina": "Czeremcha",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-hajnowski",
+      "lat": 52.493,
+      "lng": 23.328,
+      "population": 2567,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 2570 mieszkańców.",
+        "W latach 1975-1998 gmina administracyjnie należała do województwa białostockiego.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Narewka",
+        "Narew",
+        "Kleszczele"
+      ],
+      "summary": "Czeremcha - gmina wiejska w Polsce w województwie podlaskim, w powiecie hajnowskim. W latach 1975-1998 gmina administracyjnie należała do województwa białostockiego.",
+      "teryt": "2005032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "jastarnia",
+      "gmina": "Jastarnia",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-pucki",
+      "lat": 54.704,
+      "lng": 18.61,
+      "population": 3369,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 3370 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Adam Łapeta, polski koszykarz.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Hel",
+        "Puck",
+        "Krokowa"
+      ],
+      "summary": "Jastarnia - miasto w województwie pomorskim, w powiecie puckim. Leży na Mierzei Helskiej. Jest siedziba gminy Jastarnia,.",
+      "teryt": "2211023",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "slemien",
+      "gmina": "Ślemień",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-zywiecki",
+      "lat": 49.735,
+      "lng": 19.391,
+      "population": 3480,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3480 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Zbigniew Raubo, polski pięściarz i trener bokserski.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Ujsoły",
+        "Łękawica",
+        "Koszarawa"
+      ],
+      "summary": "Ślemień - wieś w Polsce położona w województwie śląskim, w powiecie żywieckim, w gminie Ślemień.",
+      "teryt": "2417122",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "piekoszow",
+      "gmina": "Piekoszów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-kielecki",
+      "lat": 50.87,
+      "lng": 20.412,
+      "population": 16901,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 16 900 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Mieczysław Porzuczek, polski polityk.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Daleszyce",
+        "Morawica",
+        "Górno"
+      ],
+      "summary": "Piekoszów - miasto w Polsce położone w województwie świętokrzyskim, w powiecie kieleckim, w gminie Piekoszów.",
+      "teryt": "2604143",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "godkowo",
+      "gmina": "Godkowo",
+      "type": "wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-elblaski",
+      "lat": 54.077,
+      "lng": 19.897,
+      "population": 2644,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2640 mieszkańców.",
+        "W okolicy opisany jest obiekt: Parafia Opieki Matki Bożej w ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Milejewo",
+        "Rychliki",
+        "Markusy"
+      ],
+      "summary": "Godkowo - wieś w Polsce położona w województwie warmińsko-mazurskim, w powiecie elbląskim, w gminie Godkowo.",
+      "teryt": "2804022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "kleczew",
+      "gmina": "Kleczew",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-koninski",
+      "lat": 52.408,
+      "lng": 18.133,
+      "population": 9489,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 9490 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Stefan Dybowski, nauczyciel, polityk, b. minister kultury i sztuki.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Sompolno",
+        "Krzymów",
+        "Rychwał"
+      ],
+      "summary": "Kleczew - miasto położone we wschodniej części województwa wielkopolskiego, w powiecie konińskim, siedziba gminy miejsko-wiejskiej Kleczew.",
+      "teryt": "3010043",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "brzezno",
+      "gmina": "Brzeżno",
+      "type": "wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-swidwinski",
+      "lat": 53.697,
+      "lng": 15.816,
+      "population": 2477,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2480 mieszkańców.",
+        "Jest siedzibą tejże gminy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Rąbino",
+        "Sławoborze",
+        "Połczyn-Zdrój"
+      ],
+      "summary": "Brzeżno - wieś w Polsce położona w województwie zachodniopomorskim, w powiecie świdwińskim, w gminie Brzeżno. Jest siedzibą tejże gminy.",
+      "teryt": "3216022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "jordanow-slaski",
+      "gmina": "Jordanów Śląski",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-wroclawski",
+      "lat": 50.851,
+      "lng": 16.855,
+      "population": 3274,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 3270 mieszkańców.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej.",
+        "Jej obszar to około 57 km2."
+      ],
+      "decoys": [
+        "Mietków",
+        "Sobótka",
+        "Żórawina"
+      ],
+      "summary": "Jordanów Śląski - wieś w Polsce położona w województwie dolnośląskim, w powiecie wrocławskim, w gminie Jordanów Śląski.",
+      "teryt": "0223032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "kcynia",
+      "gmina": "Kcynia",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-nakielski",
+      "lat": 53.006,
+      "lng": 17.489,
+      "population": 11873,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 11 870 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jan Czochralski, polski chemik, metaloznawca, twórca metody hodowania monokryształów.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Mrocza",
+        "Sadki",
+        "Szubin"
+      ],
+      "summary": "Kcynia - miasto w Polsce w województwie kujawsko-pomorskim, w powiecie nakielskim, siedziba gminy miejsko-wiejskiej Kcynia.",
+      "teryt": "0410013",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "reczno",
+      "gmina": "Ręczno",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-piotrkowski",
+      "lat": 51.192,
+      "lng": 19.882,
+      "population": 3246,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3250 mieszkańców.",
+        "W okolicy opisany jest obiekt: Łęg Ręczyński.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Łęki Szlacheckie",
+        "Czarnocin",
+        "Aleksandrów"
+      ],
+      "summary": "Ręczno - gmina wiejska w województwie łódzkim, w powiecie piotrkowskim. W latach 1975-1998 gmina położona była w województwie piotrkowskim.",
+      "teryt": "1010072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "lesniowice",
+      "gmina": "Leśniowice",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-chelmski",
+      "lat": 50.994,
+      "lng": 23.502,
+      "population": 3204,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3200 mieszkańców.",
+        "W okolicy opisany jest obiekt: Alojzów.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Wojsławice",
+        "Białopole",
+        "Żmudź"
+      ],
+      "summary": "Leśniowice - gmina wiejska w województwie lubelskim, w powiecie chełmskim. W latach 1975-1998 gmina położona była w województwie chełmskim.",
+      "teryt": "0603072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "szprotawa",
+      "gmina": "Szprotawa",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-zaganski",
+      "lat": 51.584,
+      "lng": 15.608,
+      "population": 18604,
+      "sizeLabel": "Średnia gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 18 600 mieszkańców.",
+        "W okolicy opisany jest obiekt: Brama Głogowska w ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Żagań",
+        "Iłowa",
+        "Małomice"
+      ],
+      "summary": "Szprotawa - miasto w województwie lubuskim, w powiecie żagańskim, siedziba gminy miejsko-wiejskiej Szprotawa. Położone nad Bobrem i Szprotawą.",
+      "teryt": "0810073",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "leszno",
+      "gmina": "Leszno",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-warszawski-zachodni",
+      "lat": 52.266,
+      "lng": 20.598,
+      "population": 11214,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 11 210 mieszkańców.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej.",
+        "Jej obszar to około 125 km2."
+      ],
+      "decoys": [
+        "Izabelin",
+        "Kampinos",
+        "Błonie"
+      ],
+      "summary": "Leszno - miasto na prawach powiatu w województwie wielkopolskim, położone w zachodniej części Polski, pomiędzy dwoma dużymi centrami gospodarczymi - Poznaniem i Wrocławiem. Siedziba władz powiatu leszczyńskiego.",
+      "teryt": "1432042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "korfantow",
+      "gmina": "Korfantów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-nyski",
+      "lat": 50.471,
+      "lng": 17.582,
+      "population": 8222,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8220 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Carl Friedrich von Pückler-Burghauss.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Łambinowice",
+        "Skoroszyce",
+        "Paczków"
+      ],
+      "summary": "Korfantów - miasto w Polsce położone w województwie opolskim, w powiecie nyskim, siedziba gminy miejsko-wiejskiej Korfantów.",
+      "teryt": "1607033",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "stary-dzikow",
+      "gmina": "Stary Dzików",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-lubaczowski",
+      "lat": 50.234,
+      "lng": 22.937,
+      "population": 3849,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3850 mieszkańców.",
+        "Miejscowość jest siedzibą gminy ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Wielkie Oczy",
+        "Horyniec-Zdrój",
+        "Oleszyce"
+      ],
+      "summary": "Stary Dzików - wieś w Polsce położona w województwie podkarpackim, w powiecie lubaczowskim, na Płaskowyżu Tarnogrodzkim. Miejscowość jest siedzibą gminy Stary Dzików. Ma status sołectwa.",
+      "teryt": "1809072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "szypliszki",
+      "gmina": "Szypliszki",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-suwalski",
+      "lat": 54.224,
+      "lng": 23.053,
+      "population": 3861,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3860 mieszkańców.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Filipów",
+        "Jeleniewo",
+        "Bakałarzewo"
+      ],
+      "summary": "Szypliszki - wieś w Polsce położona na Pojezierzu Wschodniosuwalskim, w województwie podlaskim, w powiecie suwalskim, w gminie Szypliszki.",
+      "teryt": "2012082",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bobowo",
+      "gmina": "Bobowo",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-starogardzki",
+      "lat": 53.88,
+      "lng": 18.557,
+      "population": 3197,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 3200 mieszkańców.",
+        "Leży przy drodze wojewódzkiej nr 222 i na trasie linii kolejowej nr 243 tutejszy Gdański-Skórcz.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Czarna Woda",
+        "Osieczna",
+        "Osiek"
+      ],
+      "summary": "Bobowo - wieś kociewska w Polsce położona w województwie pomorskim, w powiecie starogardzkim, siedziba gminy Bobowo. Leży przy drodze wojewódzkiej nr 222 i na trasie linii kolejowej nr 243 Starogard Gdański-Skórcz. Ma status sołectwa.",
+      "teryt": "2213042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "nowy-korczyn",
+      "gmina": "Nowy Korczyn",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-buski",
+      "lat": 50.327,
+      "lng": 20.822,
+      "population": 5323,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5320 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Zahava Burack.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Wiślica",
+        "Solec-Zdrój",
+        "Gnojno"
+      ],
+      "summary": "Nowy Korczyn - miasto w Polsce położone w województwie świętokrzyskim, w powiecie buskim, siedziba gminy Nowy Korczyn. Liczy ok. 1000 mieszkańców.",
+      "teryt": "2601033",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "ploskinia",
+      "gmina": "Płoskinia",
+      "type": "wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-braniewski",
+      "lat": 54.252,
+      "lng": 19.912,
+      "population": 2279,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2280 mieszkańców.",
+        "W okolicy opisany jest obiekt: Parafia św. Katarzyny w ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lelkowo",
+        "Wilczęta",
+        "Frombork"
+      ],
+      "summary": "Płoskinia - wieś w Polsce, położona w województwie warmińsko-mazurskim, w powiecie braniewskim, w gminie Płoskinia.",
+      "teryt": "2802062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "ustronie-morskie",
+      "gmina": "Ustronie Morskie",
+      "type": "wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-kolobrzeski",
+      "lat": 54.176,
+      "lng": 15.753,
+      "population": 3654,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3650 mieszkańców.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rymań",
+        "Siemyśl",
+        "Dygowo"
+      ],
+      "summary": "Ustronie Morskie - wieś letniskowa w północnej Polsce, w województwie zachodniopomorskim, w powiecie kołobrzeskim, siedziba gminy Ustronie Morskie, nad Morzem Bałtyckim, nad Zatoką Pomorską, na Wybrzeżu Słowińskim, pomiędzy Kołobrzegiem a Koszalinem. Funkcjonuje tu letnie kąpieli",
+      "teryt": "3208072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "zagrodno",
+      "gmina": "Zagrodno",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-zlotoryjski",
+      "lat": 51.201,
+      "lng": 15.845,
+      "population": 4740,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 4740 mieszkańców.",
+        "W okolicy opisany jest obiekt: Brochocin.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Pielgrzymka",
+        "Wojcieszów",
+        "Świerzawa"
+      ],
+      "summary": "Zagrodno - gmina wiejska w województwie dolnośląskim, w powiecie złotoryjskim. W latach 1975-1998 gmina położona była w województwie legnickim.",
+      "teryt": "0226052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "wiecbork",
+      "gmina": "Więcbork",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-sepolenski",
+      "lat": 53.364,
+      "lng": 17.425,
+      "population": 12695,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 12 700 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Dobber, polski śpiewak operowy.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Sępólno Krajeńskie",
+        "Kamień Krajeński",
+        "Sośno"
+      ],
+      "summary": "Więcbork - miasto w Polsce położone w województwie kujawsko-pomorskim, w powiecie sępoleńskim, siedziba gminy miejsko-wiejskiej Więcbork.",
+      "teryt": "0413043",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "rusiec",
+      "gmina": "Rusiec",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-belchatowski",
+      "lat": 51.323,
+      "lng": 18.971,
+      "population": 4707,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "elita",
+      "hints": [
+        "To gmina wiejska licząca około 4710 mieszkańców.",
+        "Siedzibą gminy jest ta gmina.",
+        "Wynagrodzenia w tym powiecie należą do najwyższych w kraju."
+      ],
+      "decoys": [
+        "Kluki",
+        "Drużbice",
+        "Kleszczów"
+      ],
+      "summary": "Rusiec - gmina wiejska w województwie łódzkim, w powiecie bełchatowskim. W latach 1975-1998 gmina położona była w województwie sieradzkim. Siedzibą gminy jest Rusiec.",
+      "teryt": "1001062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "sosnowka",
+      "gmina": "Sosnówka",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-bialski",
+      "lat": 51.752,
+      "lng": 23.348,
+      "population": 2030,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2030 mieszkańców.",
+        "W okolicy opisany jest obiekt: Żeszczynka.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rossosz",
+        "Sławatycze",
+        "Rokitno"
+      ],
+      "summary": "Sosnówka - gmina wiejska w województwie lubelskim, w powiecie bialskim. W latach 1975-1998 gmina położona była w województwie bialskopodlaskim.",
+      "teryt": "0601152",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "witnica",
+      "gmina": "Witnica",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-gorzowski",
+      "lat": 52.691,
+      "lng": 14.885,
+      "population": 12044,
+      "sizeLabel": "Średnia gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 12 040 mieszkańców.",
+        "W okolicy opisany jest obiekt: Kościół Matki Bożej Nieustającej Pomocy w ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Deszczno",
+        "Santok",
+        "Kłodawa"
+      ],
+      "summary": "Witnica - miasto w zachodniej Polsce, w woj. lubuskim, w powiecie gorzowskim, siedziba gminy miejsko-wiejskiej Witnica.",
+      "teryt": "0801073",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "koscielisko",
+      "gmina": "Kościelisko",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-tatrzanski",
+      "lat": 49.266,
+      "lng": 19.851,
+      "population": 9087,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 9090 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Stanisław Szczepaniak, polski biathlonista.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Biały Dunajec",
+        "Poronin",
+        "Bukowina Tatrzańska"
+      ],
+      "summary": "Kościelisko - wieś podhalańska w Polsce w województwie małopolskim, w powiecie tatrzańskim, siedziba gminy Kościelisko.",
+      "teryt": "1217042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "wiskitki",
+      "gmina": "Wiskitki",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-zyrardowski",
+      "lat": 52.079,
+      "lng": 20.361,
+      "population": 9870,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 9870 mieszkańców.",
+        "Siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Puszcza Mariańska",
+        "Mszczonów",
+        "Radziejowice"
+      ],
+      "summary": "Wiskitki - miasto w Polsce położone w województwie mazowieckim, w powiecie żyrardowskim, w gminie Wiskitki nad Pisią Gągoliną. Siedziba gminy miejsko-wiejskiej Wiskitki. Administracyjnie ma status sołectwa. Leżą 4 km od Żyrardowa, przy węźle autostrady A2 z drogą krajową nr 50.",
+      "teryt": "1438053",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "branice",
+      "gmina": "Branice",
+      "type": "wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-glubczycki",
+      "lat": 50.063,
+      "lng": 17.824,
+      "population": 6090,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 6090 mieszkańców.",
+        "W okolicy opisany jest obiekt: Parafia Wniebowzięcia Najświętszej Maryi Panny w ta gmina.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Baborów",
+        "Kietrz",
+        "Głubczyce"
+      ],
+      "summary": "Branice - miasto w Polsce, położone w województwie opolskim, w powiecie głubczyckim. Siedziba gminy Branice.",
+      "teryt": "1602022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "baligrod",
+      "gmina": "Baligród",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-leski",
+      "lat": 49.32,
+      "lng": 22.279,
+      "population": 2998,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3000 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Lubomyr Kuzmak.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Cisna",
+        "Olszanica",
+        "Solina"
+      ],
+      "summary": "Baligród - wieś w Polsce położona w województwie podkarpackim, w powiecie leskim, w gminie Baligród. Ma statut sołectwa.",
+      "teryt": "1821012",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "wasosz",
+      "gmina": "Wąsosz",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-grajewski",
+      "lat": 53.499,
+      "lng": 22.328,
+      "population": 3212,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3210 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Radziłów",
+        "Rajgród",
+        "Szczuczyn"
+      ],
+      "summary": "Wąsosz - miasto w woj. dolnośląskim, w powiecie górowskim, siedziba władz gminy miejsko-wiejskiej Wąsosz, położone w dorzeczu Orli i Baryczy, dzieli się na Wąsosz Wschodni i Wąsosz Zachodni.",
+      "teryt": "2004062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "glowczyce",
+      "gmina": "Główczyce",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-slupski",
+      "lat": 54.611,
+      "lng": 17.387,
+      "population": 8086,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 8090 mieszkańców.",
+        "W okolicy opisany jest obiekt: Żelkowo.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Kępice",
+        "Dębnica Kaszubska",
+        "Potęgowo"
+      ],
+      "summary": "Główczyce - gmina wiejska w województwie pomorskim, w powiecie słupskim. W latach 1975-1998 gmina położona była w województwie słupskim.",
+      "teryt": "2212042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "rajcza",
+      "gmina": "Rajcza",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-zywiecki",
+      "lat": 49.481,
+      "lng": 19.036,
+      "population": 8139,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 8140 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Maciej Kreczmer, polski biegacz narciarski.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Świnna",
+        "Milówka",
+        "Gilowice"
+      ],
+      "summary": "Rajcza - wieś w Polsce, położona w województwie śląskim, w powiecie żywieckim, w gminie Rajcza.",
+      "teryt": "2417112",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "klimontow",
+      "gmina": "Klimontów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-sandomierski",
+      "lat": 50.656,
+      "lng": 21.442,
+      "population": 7272,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 7270 mieszkańców.",
+        "Siedziba gminy ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Łoniów",
+        "Samborzec",
+        "Dwikozy"
+      ],
+      "summary": "Klimontów - miasto w Polsce położone w województwie świętokrzyskim, w powiecie sandomierskim, na Wyżynie Sandomierskiej. Siedziba gminy Klimontów. Miasto jest członkiem Unii Miasteczek Polskich.",
+      "teryt": "2609033",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "sulmierzyce",
+      "gmina": "Sulmierzyce",
+      "type": "miejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-krotoszynski",
+      "lat": 51.621,
+      "lng": 17.529,
+      "population": 2690,
+      "sizeLabel": "Małe miasteczko",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To miasto liczące około 2690 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Sebastian Fabian Klonowic, polski poeta, kompozytor i wykładowca, sympatyk ruchu reformacyjnego.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Rozdrażew",
+        "Zduny",
+        "Kobylin"
+      ],
+      "summary": "Sulmierzyce - miasto w województwie wielkopolskim, w powiecie krotoszyńskim. Miasto stanowi gminę miejską.",
+      "teryt": "3012011",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bielice",
+      "gmina": "Bielice",
+      "type": "wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-pyrzycki",
+      "lat": 53.199,
+      "lng": 14.753,
+      "population": 2915,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2920 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Stanisław Stępień, polski samorządowiec i działacz komunistyczny.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Warnice",
+        "Kozielice",
+        "Przelewice"
+      ],
+      "summary": "Bielice - gmina wiejska położona w województwie zachodniopomorskim, w północno-zachodniej części powiatu pyrzyckiego.",
+      "teryt": "3212012",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "radkow",
+      "gmina": "Radków",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-klodzki",
+      "lat": 50.504,
+      "lng": 16.435,
+      "population": 8257,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8260 mieszkańców.",
+        "Siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Kudowa-Zdrój",
+        "Lądek-Zdrój",
+        "Szczytna"
+      ],
+      "summary": "Radków - miasto w Polsce, położone w województwie dolnośląskim. w powiecie kłodzkim, w gminie Radków, u podnóża Szczelińców, na ziemi kłodzkiej. Siedziba gminy miejsko-wiejskiej Radków. W latach 1975-1998 miasto administracyjnie należało do woj. wałbrzyskiego.",
+      "teryt": "0208123",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bobrowniki",
+      "gmina": "Bobrowniki",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-lipnowski",
+      "lat": 52.777,
+      "lng": 19.01,
+      "population": 2945,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 2950 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Gracjan Bojar-Fijałkowski, polski pisarz i historyk.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Chrostkowo",
+        "Tłuchowo",
+        "Kikół"
+      ],
+      "summary": "Bobrowniki - miasto w Polsce, położone w województwie kujawsko-pomorskim, w powiecie lipnowskim, siedziba miejsko-wiejskiej gminy Bobrowniki.",
+      "teryt": "0408023",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "rzeczyca",
+      "gmina": "Rzeczyca",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-tomaszowski",
+      "lat": 51.611,
+      "lng": 20.319,
+      "population": 4351,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 4350 mieszkańców.",
+        "W okolicy opisany jest obiekt: Poniatówka (tym województwie).",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Czerniewice",
+        "Inowłódz",
+        "Będków"
+      ],
+      "summary": "Rzeczyca - gmina wiejska w województwie łódzkim, w powiecie tomaszowskim. W latach 1975-1998 gmina położona była w województwie piotrkowskim.",
+      "teryt": "1016082",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "biala-podlaska",
+      "gmina": "Biała Podlaska",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-bialski",
+      "lat": 52.035,
+      "lng": 23.11,
+      "population": 15859,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 15 860 mieszkańców.",
+        "W latach 1975-1998 miasto wojewódzkie.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Międzyrzec Podlaski",
+        "Piszczac",
+        "Terespol"
+      ],
+      "summary": "Biała Podlaska - miasto na prawach powiatu we wschodniej Polsce, w województwie lubelskim, siedziba powiatu bialskiego i gminy Biała Podlaska. W latach 1975-1998 miasto wojewódzkie. Leży 36 km od przejścia granicznego z Republiką Białorusi.",
+      "teryt": "0601032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bojadla",
+      "gmina": "Bojadła",
+      "type": "wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-zielonogorski",
+      "lat": 51.968,
+      "lng": 15.826,
+      "population": 3092,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3090 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Zofia Sadecka, polska profesor inżynier.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Trzebiechów",
+        "Zabór",
+        "Kargowa"
+      ],
+      "summary": "Bojadła - wieś w Polsce położona w Kotlinie Kargowskiej w województwie lubuskim, w powiecie zielonogórskim, w gminie Bojadła.",
+      "teryt": "0809022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "boguty-pianki",
+      "gmina": "Boguty-Pianki",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-ostrowski",
+      "lat": 52.727,
+      "lng": 22.394,
+      "population": 2306,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2310 mieszkańców.",
+        "Obok przepływa rzeczka Pukawka, dopływ Bugu.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Nur",
+        "Brok",
+        "Szulborze Wielkie"
+      ],
+      "summary": "Boguty-Pianki - wieś sołecka w Polsce położona w województwie mazowieckim, w powiecie ostrowskim, w gminie Boguty-Pianki. Obok przepływa rzeczka Pukawka, dopływ Bugu.",
+      "teryt": "1416032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "wolczyn",
+      "gmina": "Wołczyn",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-kluczborski",
+      "lat": 51.033,
+      "lng": 18.053,
+      "population": 11897,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 11 900 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Frida Brock-Oley, niemiecka polityk.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Byczyna",
+        "Lasowice Wielkie",
+        "Kluczbork"
+      ],
+      "summary": "Wołczyn - miasto w województwie opolskim, w powiecie kluczborskim, w gminie miejsko-wiejskiej Wołczyn, której jest siedzibą.",
+      "teryt": "1604043",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "oleszyce",
+      "gmina": "Oleszyce",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-lubaczowski",
+      "lat": 50.144,
+      "lng": 22.979,
+      "population": 5933,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5930 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jan Nepomucen Potocki, hrabia, właściciel Zakładu Zdrojowego w Rymanowie, poseł do Rady Państwa i Sejmu Krajowego Galicji.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Cieszanów",
+        "Narol",
+        "Horyniec-Zdrój"
+      ],
+      "summary": "Oleszyce - miasto w województwie podkarpackim, w powiecie lubaczowskim, położone na Płaskowyżu Tarnogrodzkim, nad rzeczką Przerwą, dopływem Lubaczówki.",
+      "teryt": "1809063",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "filipow",
+      "gmina": "Filipów",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-suwalski",
+      "lat": 54.185,
+      "lng": 22.615,
+      "population": 3997,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 4000 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Andrzej Wiszowaty, polski filozof protestancki.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Szypliszki",
+        "Jeleniewo",
+        "Bakałarzewo"
+      ],
+      "summary": "Filipów - wieś w Polsce położona w województwie podlaskim, w powiecie suwalskim, w gminie Filipów. Siedziba gminy Filipów.",
+      "teryt": "2012022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "miastko",
+      "gmina": "Miastko",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-bytowski",
+      "lat": 54.044,
+      "lng": 17,
+      "population": 17423,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 17 420 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej.",
+        "Jej obszar to około 467 km2."
+      ],
+      "decoys": [
+        "Bytów",
+        "Czarna Dąbrówka",
+        "Lipnica"
+      ],
+      "summary": "Miastko - miasto w województwie pomorskim, w południowo-zachodniej części powiatu bytowskiego, położone na Pomorzu Zachodnim, nad rzekami Studnicą oraz Pląsą, siedziba gminy miejsko-wiejskiej Miastko.",
+      "teryt": "2201063",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "radziechowy-wieprz",
+      "gmina": "Radziechowy-Wieprz",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-zywiecki",
+      "lat": 49.629,
+      "lng": 19.148,
+      "population": 12844,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 12 840 mieszkańców.",
+        "Gmina leży w granicach trzech mezoregionów: Kotliny tutejszy, Beskidu to województwo i Beskidu tutejszy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Jeleśnia",
+        "Węgierska Górka",
+        "Lipowa"
+      ],
+      "summary": "Radziechowy-Wieprz - gmina wiejska w województwie śląskim, w powiecie żywieckim. Gmina leży w granicach trzech mezoregionów: Kotliny Żywieckiej, Beskidu Śląskiego i Beskidu Żywieckiego. W skład gminy wchodzą następujące wsie (sołectwa): Radziechowy, Wieprz, Przybędza, Juszczyna, ",
+      "teryt": "2417102",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "zagnansk",
+      "gmina": "Zagnańsk",
+      "type": "wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-kielecki",
+      "lat": 50.999,
+      "lng": 20.641,
+      "population": 11987,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 11 990 mieszkańców.",
+        "Ma status sołectwa.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Masłów",
+        "Miedziana Góra",
+        "Strawczyn"
+      ],
+      "summary": "Zagnańsk - wieś w Polsce położona w województwie świętokrzyskim, w powiecie kieleckim. Ma status sołectwa. Jest siedzibą gminy Zagnańsk.",
+      "teryt": "2604192",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "jonkowo",
+      "gmina": "Jonkowo",
+      "type": "wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-olsztynski",
+      "lat": 53.82,
+      "lng": 20.261,
+      "population": 8044,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 8040 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Walenty Barczewski, polski działacz narodowy na Warmii, ksiądz katolicki.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Gietrzwałd",
+        "Purda",
+        "Jeziorany"
+      ],
+      "summary": "Jonkowo - wieś w Polsce położona w województwie warmińsko-mazurskim, w powiecie olsztyńskim, w gminie Jonkowo.",
+      "teryt": "2814072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "krzymow",
+      "gmina": "Krzymów",
+      "type": "wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-koninski",
+      "lat": 52.185,
+      "lng": 18.373,
+      "population": 8304,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 8300 mieszkańców.",
+        "Gmina leży w dolinie Warty.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Rychwał",
+        "Kleczew",
+        "Rzgów"
+      ],
+      "summary": "Krzymów - gmina wiejska w województwie wielkopolskim, w powiecie konińskim. W latach 1975-1998 gmina położona była w województwie konińskim. Gmina leży w dolinie Warty. Na południu gminy znajduje się Wysoczyzna Turecka z największym wzniesieniem powiatu konińskiego, Złotą Górą.",
+      "teryt": "3010062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "swierzno",
+      "gmina": "Świerzno",
+      "type": "wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-kamienski",
+      "lat": 53.962,
+      "lng": 14.947,
+      "population": 3928,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3930 mieszkańców.",
+        "W okolicy opisany jest obiekt: Gostyń.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Dziwnów",
+        "Golczewo",
+        "Międzyzdroje"
+      ],
+      "summary": "Świerzno - gmina wiejska w województwie zachodniopomorskim, w powiecie kamieńskim. Siedzibą gminy jest wieś Świerzno.",
+      "teryt": "3207052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "pielgrzymka",
+      "gmina": "Pielgrzymka",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-zlotoryjski",
+      "lat": 51.114,
+      "lng": 15.788,
+      "population": 4079,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 4080 mieszkańców.",
+        "Ta gmina - podróż podjęta z pobudek religijnych do miejsc świętych.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Zagrodno",
+        "Wojcieszów",
+        "Świerzawa"
+      ],
+      "summary": "Pielgrzymka - podróż podjęta z pobudek religijnych do miejsc świętych. Motywem podjęcia trudu pielgrzymowania może być chęć zadośćuczynienia za popełnione występki lub też chęć wyrażenia prośby, np. o zdrowie, o pomyślność. Pątnicy pielgrzymują również, ażeby wyrazić wdzięczność,",
+      "teryt": "0226032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "fabianki",
+      "gmina": "Fabianki",
+      "type": "wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-wloclawski",
+      "lat": 52.717,
+      "lng": 19.1,
+      "population": 10391,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 10 390 mieszkańców.",
+        "Siedziba gminy to ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Brześć Kujawski",
+        "Lubraniec",
+        "Włocławek"
+      ],
+      "summary": "Fabianki - gmina wiejska w Polsce położona w województwie kujawsko-pomorskim, w powiecie włocławskim. W latach 1975-1998 gmina administracyjnie należała do województwa włocławskiego. Siedziba gminy to Fabianki.",
+      "teryt": "0418072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "klonowa",
+      "gmina": "Klonowa",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-sieradzki",
+      "lat": 51.43,
+      "lng": 18.423,
+      "population": 2702,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2700 mieszkańców.",
+        "W okolicy opisany jest obiekt: Górka ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Brąszewice",
+        "Goszczanów",
+        "Burzenin"
+      ],
+      "summary": "Klonowa - gmina wiejska w województwie łódzkim, w powiecie sieradzkim. W latach 1975-1998 gmina położona była w województwie sieradzkim.",
+      "teryt": "1014072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bialopole",
+      "gmina": "Białopole",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-chelmski",
+      "lat": 50.971,
+      "lng": 23.777,
+      "population": 2762,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2760 mieszkańców.",
+        "W okolicy opisany jest obiekt: Horeszkowice.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Żmudź",
+        "Leśniowice",
+        "Wojsławice"
+      ],
+      "summary": "Białopole - gmina wiejska w województwie lubelskim, w powiecie chełmskim. W latach 1975-1998 gmina położona była w województwie chełmskim.",
+      "teryt": "0603022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "szczaniec",
+      "gmina": "Szczaniec",
+      "type": "wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-swiebodzinski",
+      "lat": 52.239,
+      "lng": 15.68,
+      "population": 3646,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3650 mieszkańców.",
+        "Obszar o charakterze rolniczym.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Lubrza",
+        "Łagów",
+        "Skąpe"
+      ],
+      "summary": "Szczaniec - wieś w Polsce położona w województwie lubuskim, w powiecie świebodzińskim, w gminie Szczaniec, nad strugą Lubinica. Obszar o charakterze rolniczym. W pobliżu wsi znajduje się rezerwat przyrody typu leśnego \"Grodziszcze\". Wieś jest siedzibą gminy.",
+      "teryt": "0808042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "bukowina-tatrzanska",
+      "gmina": "Bukowina Tatrzańska",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-tatrzanski",
+      "lat": 49.308,
+      "lng": 20.09,
+      "population": 13556,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 13 560 mieszkańców.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Poronin",
+        "Kościelisko",
+        "Biały Dunajec"
+      ],
+      "summary": "Bukowina Tatrzańska - wieś podhalańska w Polsce położona w województwie małopolskim, w powiecie tatrzańskim, siedziba gminy Bukowina Tatrzańska. W latach 1975-1998 miejscowość należała do województwa nowosądeckiego.",
+      "teryt": "1217032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "klwow",
+      "gmina": "Klwów",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-przysuski",
+      "lat": 51.517,
+      "lng": 20.628,
+      "population": 3066,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3070 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Henryk Bagiński, polski historyk wojskowości, instruktor harcerski (1888-1973).",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Odrzywół",
+        "Rusinów",
+        "Borkowice"
+      ],
+      "summary": "Klwów - wieś w Polsce, położona w województwie mazowieckim, w powiecie przysuskim, w gminie Klwów. Leży nad rzeką Sławną. Wieś ma status sołectwa.",
+      "teryt": "1423032",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "lubsza",
+      "gmina": "Lubsza",
+      "type": "wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-brzeski",
+      "lat": 50.925,
+      "lng": 17.568,
+      "population": 8997,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 9000 mieszkańców.",
+        "W okolicy opisany jest obiekt: Śmiechowice (tym województwie).",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Skarbimierz",
+        "Lewin Brzeski",
+        "Olszanka"
+      ],
+      "summary": "Lubsza - gmina wiejska w województwie opolskim, w powiecie brzeskim. W latach 1975-1998 gmina położona była w ówczesnym województwie opolskim.",
+      "teryt": "1601052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "kroscienko-wyzne",
+      "gmina": "Krościenko Wyżne",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-krosnienski",
+      "lat": 49.675,
+      "lng": 21.831,
+      "population": 5269,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5270 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Michał Józefczyk.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Jaśliska",
+        "Wojaszówka",
+        "Iwonicz-Zdrój"
+      ],
+      "summary": "Krościenko Wyżne - wieś w Polsce, położona w województwie podkarpackim, w powiecie krośnieńskim, w gminie Krościenko Wyżne.",
+      "teryt": "1807062",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "punsk",
+      "gmina": "Puńsk",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-sejnenski",
+      "lat": 54.229,
+      "lng": 23.214,
+      "population": 3873,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3870 mieszkańców.",
+        "Ta gmina - wieś, w latach 1647-1852 miasto, w północno-wschodniej Polsce, położone na Pojezierzu Wschodniosuwalskim, w północno-wschodniej części tym województwie, w powiecie tutejszy, siedziba gminy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Krasnopol",
+        "Giby",
+        "Czyże"
+      ],
+      "summary": "Puńsk - wieś, w latach 1647-1852 miasto, w północno-wschodniej Polsce, położone na Pojezierzu Wschodniosuwalskim, w północno-wschodniej części województwa podlaskiego, w powiecie sejneńskim, siedziba gminy Puńsk.",
+      "teryt": "2009042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "stara-kiszewa",
+      "gmina": "Stara Kiszewa",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-koscierski",
+      "lat": 53.993,
+      "lng": 18.16,
+      "population": 6730,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6730 mieszkańców.",
+        "Leży na pograniczu Kaszub i Kociewia, nad rzeką Wierzycą, przy drodze wojewódzkiej nr 214.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Karsin",
+        "Nowa Karczma",
+        "Liniewo"
+      ],
+      "summary": "Stara Kiszewa - wieś w Polsce, położona w województwie pomorskim, w powiecie kościerskim, w gminie Stara Kiszewa. Leży na pograniczu Kaszub i Kociewia, nad rzeką Wierzycą, przy drodze wojewódzkiej nr 214. Ma status sołectwa.",
+      "teryt": "2206082",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "lazy",
+      "gmina": "Łazy",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-zawiercianski",
+      "lat": 50.428,
+      "lng": 19.366,
+      "population": 15472,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 15 470 mieszkańców.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Ogrodzieniec",
+        "Poręba",
+        "Pilica"
+      ],
+      "summary": "Łazy - miasto w Polsce położone w województwie śląskim, w powiecie zawierciańskim, siedziba władz gminy miejsko-wiejskiej Łazy. Do 1947 r. miejscowość była siedzibą gminy Rokitno-Szlacheckie.",
+      "teryt": "2416053",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "loniow",
+      "gmina": "Łoniów",
+      "type": "wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-sandomierski",
+      "lat": 50.571,
+      "lng": 21.505,
+      "population": 6995,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7000 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Antoni Tworek, polski duchowny katolicki, Sługa Boży Kościoła katolickiego.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Klimontów",
+        "Samborzec",
+        "Koprzywnica"
+      ],
+      "summary": "Łoniów - wieś w Polsce, położona w województwie świętokrzyskim, w powiecie sandomierskim, w gminie Łoniów. Ma status sołectwa.",
+      "teryt": "2609052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "lelkowo",
+      "gmina": "Lelkowo",
+      "type": "wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-braniewski",
+      "lat": 54.336,
+      "lng": 20.182,
+      "population": 2312,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2310 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Louis von der Groeben.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Płoskinia",
+        "Wilczęta",
+        "Frombork"
+      ],
+      "summary": "Lelkowo - wieś w Polsce położona w województwie warmińsko-mazurskim, w powiecie braniewskim, w gminie Lelkowo. Miejscowość jest siedzibą gminy Lelkowo.",
+      "teryt": "2802042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "slesin",
+      "gmina": "Ślesin",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-koninski",
+      "lat": 52.359,
+      "lng": 18.331,
+      "population": 13758,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 13 760 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Wiktor Potrzebski, polski duchowny rzymskokatolicki.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Stare Miasto",
+        "Golina",
+        "Kramsk"
+      ],
+      "summary": "Ślesin - miasto w Polsce położone w województwie wielkopolskim, w powiecie konińskim, siedziba gminy miejsko-wiejskiej Ślesin.",
+      "teryt": "3010123",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "resko",
+      "gmina": "Resko",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-lobeski",
+      "lat": 53.766,
+      "lng": 15.426,
+      "population": 6984,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6980 mieszkańców.",
+        "Siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Węgorzyno",
+        "Dobra",
+        "Radowo Małe"
+      ],
+      "summary": "Resko - miasto w północno-zachodniej Polsce, w województwie zachodniopomorskim, w powiecie łobeskim. Siedziba gminy miejsko-wiejskiej Resko. Ośrodek usługowy dla rolnictwa, drobny przemysł spożywczy i drzewny.",
+      "teryt": "3218043",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "gostycyn",
+      "gmina": "Gostycyn",
+      "type": "wiejska",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "powiatId": "kujawsko-pomorskie-tucholski",
+      "lat": 53.489,
+      "lng": 17.83,
+      "population": 4841,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 4840 mieszkańców.",
+        "W okolicy opisany jest obiekt: ta gmina (przystanek kolejowy).",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Kęsowo",
+        "Śliwice",
+        "Lubiewo"
+      ],
+      "summary": "Gostycyn - wieś w Polsce, położona w województwie kujawsko-pomorskim, w powiecie tucholskim, w gminie Gostycyn.",
+      "teryt": "0416022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "kowiesy",
+      "gmina": "Kowiesy",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-skierniewicki",
+      "lat": 51.901,
+      "lng": 20.418,
+      "population": 2750,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2750 mieszkańców.",
+        "W okolicy opisany jest obiekt: Jeruzal.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Godzianów",
+        "Słupia",
+        "Lipce Reymontowskie"
+      ],
+      "summary": "Kowiesy - gmina wiejska w województwie łódzkim, w powiecie skierniewickim. W latach 1975-1998 gmina położona była w województwie skierniewickim.",
+      "teryt": "1015042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "stary-zamosc",
+      "gmina": "Stary Zamość",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-zamojski",
+      "lat": 50.83,
+      "lng": 23.221,
+      "population": 4722,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 4720 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Wiktor Lamot.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Miączyn",
+        "Skierbieszów",
+        "Radecznica"
+      ],
+      "summary": "Stary Zamość - wieś w Polsce położona w województwie lubelskim, w powiecie zamojskim, w gminie Stary Zamość. Leży przy drodze krajowej nr 17.",
+      "teryt": "0620112",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "torzym",
+      "gmina": "Torzym",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-sulecinski",
+      "lat": 52.302,
+      "lng": 15.047,
+      "population": 6131,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6130 mieszkańców.",
+        "Siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Słońsk",
+        "Krzeszyce",
+        "Lubniewice"
+      ],
+      "summary": "Torzym - miasto w województwie lubuskim, w powiecie sulęcińskim, położone nad rzeką Ilanką i jeziorem Ilno. Siedziba gminy miejsko-wiejskiej Torzym. W latach 1975-1998 miasto administracyjnie należało do woj. zielonogórskiego.",
+      "teryt": "0807053",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "wiazowna",
+      "gmina": "Wiązowna",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-otwocki",
+      "lat": 52.161,
+      "lng": 21.351,
+      "population": 16528,
+      "sizeLabel": "Duża gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 16 530 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Leon Bąkowski.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Karczew",
+        "Józefów",
+        "Celestynów"
+      ],
+      "summary": "Wiązowna - wieś w Polsce położona w województwie mazowieckim, w powiecie otwockim, siedziba gminy Wiązowna.",
+      "teryt": "1417082",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "walce",
+      "gmina": "Walce",
+      "type": "wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-krapkowicki",
+      "lat": 50.391,
+      "lng": 18,
+      "population": 5097,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 5100 mieszkańców.",
+        "W 2006 roku w gminie wprowadzono język niemiecki jako język pomocniczy.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Strzeleczki",
+        "Gogolin",
+        "Zdzieszowice"
+      ],
+      "summary": "Walce - gmina wiejska w województwie opolskim, w powiecie krapkowickim, na ziemi prudnickiej. W latach 1975-1998 gmina położona była w województwie opolskim. W 2006 roku w gminie wprowadzono język niemiecki jako język pomocniczy.",
+      "teryt": "1605042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "lutowiska",
+      "gmina": "Lutowiska",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-bieszczadzki",
+      "lat": 49.15,
+      "lng": 22.694,
+      "population": 1925,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 1930 mieszkańców.",
+        "Leży nad potokiem Smolnik, na styku pasm Ostre i Otryt przy drodze wojewódzkiej nr 896.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Czarna",
+        "Ustrzyki Dolne",
+        "Żołynia"
+      ],
+      "summary": "Lutowiska - wieś w Polsce położona w województwie podkarpackim, w powiecie bieszczadzkim, w gminie Lutowiska. Leży nad potokiem Smolnik, na styku pasm Ostre i Otryt przy drodze wojewódzkiej nr 896.",
+      "teryt": "1801052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "przerosl",
+      "gmina": "Przerośl",
+      "type": "wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-suwalski",
+      "lat": 54.24,
+      "lng": 22.699,
+      "population": 2670,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 2670 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jan Sienkiewicz, polski historyk sztuki.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Bakałarzewo",
+        "Jeleniewo",
+        "Rutka-Tartak"
+      ],
+      "summary": "Przerośl - wieś w Polsce położona na Pojezierzu Zachodniosuwalskim, w województwie podlaskim, w powiecie suwalskim, w gminie Przerośl.",
+      "teryt": "2012042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "brenna",
+      "gmina": "Brenna",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-cieszynski",
+      "lat": 49.73,
+      "lng": 18.899,
+      "population": 11611,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 11 610 mieszkańców.",
+        "Siedziba gminy ta gmina, obejmującej również Górki Wielkie i Górki Małe.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Istebna",
+        "Hażlach",
+        "Zebrzydowice"
+      ],
+      "summary": "Brenna - wieś w Polsce, położona w województwie śląskim, w powiecie cieszyńskim, w gminie Brenna. Siedziba gminy Brenna, obejmującej również Górki Wielkie i Górki Małe.",
+      "teryt": "2403042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "dzwierzuty",
+      "gmina": "Dźwierzuty",
+      "type": "wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-szczycienski",
+      "lat": 53.705,
+      "lng": 21.017,
+      "population": 5730,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5730 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Emil Kaschub, niemiecki zbrodniarz wojenny, lekarz obozowy.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Wielbark",
+        "Świętajno",
+        "Rozogi"
+      ],
+      "summary": "Dźwierzuty - wieś w Polsce położona w województwie warmińsko-mazurskim, w powiecie szczycieńskim, w gminie Dźwierzuty.",
+      "teryt": "2817022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "kwilcz",
+      "gmina": "Kwilcz",
+      "type": "wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-miedzychodzki",
+      "lat": 52.543,
+      "lng": 16.109,
+      "population": 6086,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6090 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Zdzisław Kwaśny, polski lekkoatleta.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Sieraków",
+        "Chrzypsko Wielkie",
+        "Międzychód"
+      ],
+      "summary": "Kwilcz - wieś sołecka i gminna w zachodniej Polsce położona w województwie wielkopolskim, w powiecie międzychodzkim, siedziba gminy Kwilcz.",
+      "teryt": "3014022",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "polczyn-zdroj",
+      "gmina": "Połczyn-Zdrój",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-swidwinski",
+      "lat": 53.76,
+      "lng": 16.081,
+      "population": 13420,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 13 420 mieszkańców.",
+        "Siedziba gminy miejsko-wiejskiej ta gmina, dekanatu, nadleśnictwa.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Świdwin",
+        "Sławoborze",
+        "Rąbino"
+      ],
+      "summary": "Połczyn-Zdrój - miasto w północno-zachodniej Polsce, w województwie zachodniopomorskim, w powiecie świdwińskim, uzdrowisko lecznicze na Pomorzu Zachodnim, położone nad rzeką Wogrą. Siedziba gminy miejsko-wiejskiej Połczyn-Zdrój, dekanatu, nadleśnictwa. Ośrodek turystyczny na Poje",
+      "teryt": "3216033",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "slaboszow",
+      "gmina": "Słaboszów",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-miechowski",
+      "lat": 50.383,
+      "lng": 20.23,
+      "population": 3258,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 3260 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Jerzy Bielecki, polski więzień obozu Auschwitz-Birkenau.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Racławice",
+        "Kozłów",
+        "Książ Wielki"
+      ],
+      "summary": "Słaboszów - wieś w Polsce położona w województwie małopolskim, w powiecie miechowskim, w gminie Słaboszów.",
+      "teryt": "1208072",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "krupski-mlyn",
+      "gmina": "Krupski Młyn",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-tarnogorski",
+      "lat": 50.564,
+      "lng": 18.661,
+      "population": 2924,
+      "sizeLabel": "Mała gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 2920 mieszkańców.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej.",
+        "Jej obszar to około 39 km2."
+      ],
+      "decoys": [
+        "Ożarowice",
+        "Miasteczko Śląskie",
+        "Kalety"
+      ],
+      "summary": "Krupski Młyn - wieś w Polsce położona w województwie śląskim, w powiecie tarnogórskim, w gminie Krupski Młyn, siedziba tejże gminy.",
+      "teryt": "2413052",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "olsztynek",
+      "gmina": "Olsztynek",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-olsztynski",
+      "lat": 53.56,
+      "lng": 20.342,
+      "population": 13051,
+      "sizeLabel": "Średnia gmina",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 13 050 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych."
+      ],
+      "decoys": [
+        "Dywity",
+        "Dobre Miasto",
+        "Stawiguda"
+      ],
+      "summary": "Olsztynek - miasto w woj. warmińsko-mazurskim, w powiecie olsztyńskim, siedziba gminy miejsko-wiejskiej Olsztynek. Położone jest w północnej Polsce, 28 km na południe od Olsztyna. Olsztynek leży na Mazurach, na obszarze dawnej ziemi Sasinów, w historycznych Prusach Górnych.",
+      "teryt": "2814093",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "miasteczko-krajenskie",
+      "gmina": "Miasteczko Krajeńskie",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-pilski",
+      "lat": 53.107,
+      "lng": 17.024,
+      "population": 2987,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 2990 mieszkańców.",
+        "Z tutejszą miejscowością związana jest postać: Janusz Ratajczak, polski lekkoatleta.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Białośliwie",
+        "Wysoka",
+        "Kaczory"
+      ],
+      "summary": "Miasteczko Krajeńskie - miasto w Polsce, położone w województwie wielkopolskim, w powiecie pilskim, w gminie Miasteczko Krajeńskie.",
+      "teryt": "3019053",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "jerzmanowice-przeginia",
+      "gmina": "Jerzmanowice-Przeginia",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-krakowski",
+      "lat": 50.211,
+      "lng": 19.727,
+      "population": 11094,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 11 090 mieszkańców.",
+        "W okolicy opisany jest obiekt: Dół.",
+        "Wynagrodzenia w tym powiecie są blisko krajowej średniej."
+      ],
+      "decoys": [
+        "Świątniki Górne",
+        "Skała",
+        "Iwanowice"
+      ],
+      "summary": "Jerzmanowice-Przeginia - gmina wiejska w województwie małopolskim, w powiecie krakowskim. W latach 1975-1998 gmina położona była w województwie krakowskim.",
+      "teryt": "1206042",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "uscie-gorlickie",
+      "gmina": "Uście Gorlickie",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-gorlicki",
+      "lat": 49.49,
+      "lng": 21.159,
+      "population": 6642,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Turystyka",
+      "characterIcon": "🏖️",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6640 mieszkańców.",
+        "Na jednego mieszkańca przypada tu wyjątkowo dużo noclegów turystycznych.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lipinki",
+        "Ropa",
+        "Łużna"
+      ],
+      "summary": "Uście Gorlickie - wieś w Polsce, położona w dolinie rzeki Ropy, w województwie małopolskim, w powiecie gorlickim, w gminie Uście Gorlickie. Wieś jest siedzibą gminy Uście Gorlickie oraz sołectwa Uście Gorlickie.",
+      "teryt": "1205102",
+      "bucket": "niszowa",
+      "tier": "wyroznik"
+    },
+    {
+      "id": "krosnice",
+      "gmina": "Krośnice",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-milicki",
+      "lat": 51.455,
+      "lng": 17.403,
+      "population": 7902,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7900 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w województwie wrocławskim.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Cieszków",
+        "Milicz",
+        "Kłodzko"
+      ],
+      "summary": "Krośnice - gmina wiejska w województwie dolnośląskim, w powiecie milickim. W latach 1975-1998 gmina położona była w województwie wrocławskim.",
+      "teryt": "0213022",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "galewice",
+      "gmina": "Galewice",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-wieruszowski",
+      "lat": 51.38,
+      "lng": 18.27,
+      "population": 6129,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6130 mieszkańców.",
+        "Wieś jest podzielona na 2 sołectwa: ta gmina i ta gmina A.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Sokolniki",
+        "Lututów",
+        "Czastary"
+      ],
+      "summary": "Galewice - wieś w Polsce, położona w województwie łódzkim, w powiecie wieruszowskim, w gminie Galewice, w Kotlinie Grabowskiej. Wieś jest podzielona na 2 sołectwa: Galewice i Galewice A.",
+      "teryt": "1018032",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "firlej",
+      "gmina": "Firlej",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-lubartowski",
+      "lat": 51.575,
+      "lng": 22.484,
+      "population": 5542,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5540 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w tym województwie.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Kock",
+        "Michów",
+        "Niedźwiada"
+      ],
+      "summary": "Firlej - gmina wiejska w województwie lubelskim, w powiecie lubartowskim. W latach 1975-1998 gmina położona była w województwie lubelskim.",
+      "teryt": "0608032",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "bogdaniec",
+      "gmina": "Bogdaniec",
+      "type": "wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-gorzowski",
+      "lat": 52.692,
+      "lng": 15.092,
+      "population": 7139,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7140 mieszkańców.",
+        "Ta gmina - gmina w tym województwie, w powiecie tutejszy ziemskim.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lubiszyn",
+        "Kłodawa",
+        "Santok"
+      ],
+      "summary": "Bogdaniec - gmina w województwie lubuskim, w powiecie gorzowskim ziemskim. W latach 1975-1998 gmina położona była w województwie gorzowskim.",
+      "teryt": "0801022",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "gromnik",
+      "gmina": "Gromnik",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-tarnowski",
+      "lat": 49.841,
+      "lng": 20.935,
+      "population": 8751,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 8750 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w województwie tutejszy.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Radłów",
+        "Szerzyny",
+        "Wierzchosławice"
+      ],
+      "summary": "Gromnik - gmina wiejska w województwie małopolskim, w powiecie tarnowskim. W latach 1975-1998 gmina położona była w województwie tarnowskim.",
+      "teryt": "1216022",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "dobre",
+      "gmina": "Dobre",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-minski",
+      "lat": 52.335,
+      "lng": 21.674,
+      "population": 5826,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5830 mieszkańców.",
+        "Ta gmina - miasto w Polsce, położone w tym województwie, w powiecie tutejszy, siedziba miejsko-wiejskiej gminy ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Cegłów",
+        "Kałuszyn",
+        "Latowicz"
+      ],
+      "summary": "Dobre - miasto w Polsce, położone w województwie mazowieckim, w powiecie mińskim, siedziba miejsko-wiejskiej gminy Dobre.",
+      "teryt": "1412063",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "komprachcice",
+      "gmina": "Komprachcice",
+      "type": "wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-opolski",
+      "lat": 50.627,
+      "lng": 17.814,
+      "population": 9374,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 9370 mieszkańców.",
+        "Jest siedzibą gminy ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Tarnów Opolski",
+        "Dobrzeń Wielki",
+        "Prószków"
+      ],
+      "summary": "Komprachcice - wieś w Polsce położona w województwie opolskim, w powiecie opolskim. Jest siedzibą gminy Komprachcice.",
+      "teryt": "1609042",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "medyka",
+      "gmina": "Medyka",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-przemyski",
+      "lat": 49.804,
+      "lng": 22.898,
+      "population": 6217,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6220 mieszkańców.",
+        "Ma status sołectwa.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Bircza",
+        "Fredropol",
+        "Krasiczyn"
+      ],
+      "summary": "Medyka - wieś w Polsce położona w województwie podkarpackim, w powiecie przemyskim, w gminie Medyka. Ma status sołectwa.",
+      "teryt": "1813062",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "czyzew",
+      "gmina": "Czyżew",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-wysokomazowiecki",
+      "lat": 52.826,
+      "lng": 22.344,
+      "population": 5875,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5880 mieszkańców.",
+        "Leży na Mazowszu, w dawnej ziemi nurskiej, siedziba gminy ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Szepietowo",
+        "Sokoły",
+        "Ciechanowiec"
+      ],
+      "summary": "Czyżew - miasto w Polsce położone w województwie podlaskim, w powiecie wysokomazowieckim, nad rzeką Brok, oddalone o 2,5 km od granicy z województwem mazowieckim. Leży na Mazowszu, w dawnej ziemi nurskiej, siedziba gminy Czyżew.",
+      "teryt": "2013033",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "suleczyno",
+      "gmina": "Sulęczyno",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-kartuski",
+      "lat": 54.229,
+      "lng": 17.773,
+      "population": 5761,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5760 mieszkańców.",
+        "Leży na Pojezierzu Kaszubskim, nad rzeką Słupią, przy trasie drogi wojewódzkiej nr 228.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Chmielno",
+        "Somonino",
+        "Stężyca"
+      ],
+      "summary": "Sulęczyno - duża kaszubska wieś letniskowa w Polsce położona w województwie pomorskim, w powiecie kartuskim, w gminie Sulęczyno. Leży na Pojezierzu Kaszubskim, nad rzeką Słupią, przy trasie drogi wojewódzkiej nr 228.",
+      "teryt": "2205072",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "ornontowice",
+      "gmina": "Ornontowice",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-mikolowski",
+      "lat": 50.186,
+      "lng": 18.753,
+      "population": 6199,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6200 mieszkańców.",
+        "Ta gmina - wieś w Polsce położona w tym województwie, w powiecie tutejszy, w gminie ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Wyry",
+        "Łaziska Górne",
+        "Orzesze"
+      ],
+      "summary": "Ornontowice - wieś w Polsce położona w województwie śląskim, w powiecie mikołowskim, w gminie Ornontowice.",
+      "teryt": "2408042",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "iwaniska",
+      "gmina": "Iwaniska",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-opatowski",
+      "lat": 50.719,
+      "lng": 21.278,
+      "population": 5953,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5950 mieszkańców.",
+        "Ta gmina - miasto w Polsce położone w tym województwie, w powiecie tutejszy, siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lipnik",
+        "Tarłów",
+        "Baćkowice"
+      ],
+      "summary": "Iwaniska - miasto w Polsce położone w województwie świętokrzyskim, w powiecie opatowskim, siedziba gminy miejsko-wiejskiej Iwaniska.",
+      "teryt": "2606023",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "bisztynek",
+      "gmina": "Bisztynek",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-bartoszycki",
+      "lat": 54.085,
+      "lng": 20.956,
+      "population": 5481,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5480 mieszkańców.",
+        "Ta gmina - miasto w Polsce, w tym województwie, w powiecie tutejszy, siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Sępopol",
+        "Bartoszyce",
+        "Kalinowo"
+      ],
+      "summary": "Bisztynek - miasto w Polsce, w województwie warmińsko-mazurskim, w powiecie bartoszyckim, siedziba gminy miejsko-wiejskiej Bisztynek.",
+      "teryt": "2801043",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "ksiaz-wielkopolski",
+      "gmina": "Książ Wielkopolski",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-sremski",
+      "lat": 52.054,
+      "lng": 17.205,
+      "population": 7930,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 7930 mieszkańców.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej.",
+        "Jej obszar to około 148 km2."
+      ],
+      "decoys": [
+        "Dolsk",
+        "Brodnica",
+        "Śrem"
+      ],
+      "summary": "Książ Wielkopolski - miasto w woj. wielkopolskim, w powiecie śremskim, siedziba gminy miejsko-wiejskiej Książ Wielkopolski. W latach 1975-1998 miasto administracyjnie należało do woj. poznańskiego.",
+      "teryt": "3026033",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "pelczyce",
+      "gmina": "Pełczyce",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-choszczenski",
+      "lat": 53.042,
+      "lng": 15.324,
+      "population": 7053,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 7050 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Recz",
+        "Drawno",
+        "Bierzwnik"
+      ],
+      "summary": "Pełczyce - miasto w woj. zachodniopomorskim, w powiecie choszczeńskim, siedziba gminy miejsko-wiejskiej Pełczyce. W latach 1975-1998 miasto administracyjnie należało do woj. gorzowskiego.",
+      "teryt": "3202053",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "lagiewniki",
+      "gmina": "Łagiewniki",
+      "type": "wiejska",
+      "voivodeshipId": "dolnoslaskie",
+      "powiatId": "dolnoslaskie-dzierzoniowski",
+      "lat": 50.799,
+      "lng": 16.781,
+      "population": 6987,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 6990 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w województwie wrocławskim.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Piława Górna",
+        "Pieszyce",
+        "Niemcza"
+      ],
+      "summary": "Łagiewniki - gmina wiejska w województwie dolnośląskim, w powiecie dzierżoniowskim. W latach 1975-1998 gmina położona była w województwie wrocławskim.",
+      "teryt": "0202062",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "gidle",
+      "gmina": "Gidle",
+      "type": "wiejska",
+      "voivodeshipId": "lodzkie",
+      "powiatId": "lodzkie-radomszczanski",
+      "lat": 50.958,
+      "lng": 19.485,
+      "population": 5625,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5630 mieszkańców.",
+        "Ta gmina - wieś w Polsce położona w tym województwie, w powiecie tutejszy, w gminie ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Gomunice",
+        "Kamieńsk",
+        "Przedbórz"
+      ],
+      "summary": "Gidle - wieś w Polsce położona w województwie łódzkim, w powiecie radomszczańskim, w gminie Gidle.",
+      "teryt": "1012032",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "trawniki",
+      "gmina": "Trawniki",
+      "type": "wiejska",
+      "voivodeshipId": "lubelskie",
+      "powiatId": "lubelskie-swidnicki",
+      "lat": 51.144,
+      "lng": 22.997,
+      "population": 8313,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "sredni",
+      "hints": [
+        "To gmina wiejska licząca około 8310 mieszkańców.",
+        "Stanowi część aglomeracji to województwo zgodnie z koncepcją P.",
+        "Jej obszar to około 84 km2."
+      ],
+      "decoys": [
+        "Piaski",
+        "Mełgiew",
+        "Rybczewice"
+      ],
+      "summary": "Trawniki - gmina wiejska w województwie lubelskim, w powiecie świdnickim. W latach 1975-1998 gmina położona była w województwie lubelskim. Stanowi część aglomeracji lubelskiej zgodnie z koncepcją P. Swianiewicza i U. Klimskiej.",
+      "teryt": "0617052",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "santok",
+      "gmina": "Santok",
+      "type": "wiejska",
+      "voivodeshipId": "lubuskie",
+      "powiatId": "lubuskie-gorzowski",
+      "lat": 52.746,
+      "lng": 15.433,
+      "population": 9824,
+      "sizeLabel": "Średnia gmina wiejska",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 9820 mieszkańców.",
+        "Ta gmina - wieś w Polsce położona w tym województwie, w powiecie tutejszy, w gminie ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Kłodawa",
+        "Deszczno",
+        "Witnica"
+      ],
+      "summary": "Santok - wieś w Polsce położona w województwie lubuskim, w powiecie gorzowskim, w gminie Santok.",
+      "teryt": "0801062",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "trzciana",
+      "gmina": "Trzciana",
+      "type": "wiejska",
+      "voivodeshipId": "malopolskie",
+      "powiatId": "malopolskie-bochenski",
+      "lat": 49.834,
+      "lng": 20.368,
+      "population": 5711,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5710 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w województwie tarnowskim.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Żegocina",
+        "Lipnica Murowana",
+        "Drwinia"
+      ],
+      "summary": "Trzciana - gmina wiejska w województwie małopolskim, w powiecie bocheńskim. W latach 1975-1998 gmina położona była w województwie tarnowskim.",
+      "teryt": "1201082",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "trojanow",
+      "gmina": "Trojanów",
+      "type": "wiejska",
+      "voivodeshipId": "mazowieckie",
+      "powiatId": "mazowieckie-garwolinski",
+      "lat": 51.701,
+      "lng": 21.784,
+      "population": 7010,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7010 mieszkańców.",
+        "W latach 1975-1998 gmina położona była w województwie siedleckim.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Górzno",
+        "Żelechów",
+        "Sobolew"
+      ],
+      "summary": "Trojanów - gmina wiejska w województwie mazowieckim, w powiecie garwolińskim. W latach 1975-1998 gmina położona była w województwie siedleckim.",
+      "teryt": "1403122",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "byczyna",
+      "gmina": "Byczyna",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "opolskie",
+      "powiatId": "opolskie-kluczborski",
+      "lat": 51.111,
+      "lng": 18.19,
+      "population": 8363,
+      "sizeLabel": "Średnia gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8360 mieszkańców.",
+        "Ta gmina - miasto w Polsce, w tym województwie, w powiecie tutejszy, siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Lasowice Wielkie",
+        "Wołczyn",
+        "Kluczbork"
+      ],
+      "summary": "Byczyna - miasto w Polsce, w województwie opolskim, w powiecie kluczborskim, siedziba gminy miejsko-wiejskiej Byczyna.",
+      "teryt": "1604013",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "wielopole-skrzynskie",
+      "gmina": "Wielopole Skrzyńskie",
+      "type": "wiejska",
+      "voivodeshipId": "podkarpackie",
+      "powiatId": "podkarpackie-ropczycko-sedziszowski",
+      "lat": 49.946,
+      "lng": 21.59,
+      "population": 7681,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7680 mieszkańców.",
+        "Wieś ma status sołectwa, lecz 1 stycznia 2027 roku uzyska prawa miejskie.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Iwierzyce",
+        "Ostrów",
+        "Sędziszów Małopolski"
+      ],
+      "summary": "Wielopole Skrzyńskie - wieś w Polsce, położona w województwie podkarpackim, w powiecie ropczycko-sędziszowskim, w gminie Wielopole Skrzyńskie. Wieś ma status sołectwa, lecz 1 stycznia 2027 roku uzyska prawa miejskie. Leży nad potokiem Podliwek i rzeką Wielopolką, dopływem Wisłoki",
+      "teryt": "1815052",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "stawiski",
+      "gmina": "Stawiski",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "podlaskie",
+      "powiatId": "podlaskie-kolnenski",
+      "lat": 53.37,
+      "lng": 22.148,
+      "population": 5436,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 5440 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Turośl",
+        "Mały Płock",
+        "Grabowo"
+      ],
+      "summary": "Stawiski - miasto w woj. podlaskim, w powiecie kolneńskim, siedziba gminy miejsko-wiejskiej Stawiski. W latach 1975-1998 miasto administracyjnie należało do woj. łomżyńskiego.",
+      "teryt": "2006053",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "gniewino",
+      "gmina": "Gniewino",
+      "type": "wiejska",
+      "voivodeshipId": "pomorskie",
+      "powiatId": "pomorskie-wejherowski",
+      "lat": 54.693,
+      "lng": 17.988,
+      "population": 7390,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 7390 mieszkańców.",
+        "Leży na trasie linii kolejowej tutejszy-Choczewo-Lębork.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Linia",
+        "Choczewo",
+        "Łęczyce"
+      ],
+      "summary": "Gniewino - wieś kaszubska w Polsce położona w województwie pomorskim, w powiecie wejherowskim, w gminie Gniewino. Leży na trasie linii kolejowej Wejherowo-Choczewo-Lębork.",
+      "teryt": "2215052",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "przystajn",
+      "gmina": "Przystajń",
+      "type": "wiejska",
+      "voivodeshipId": "slaskie",
+      "powiatId": "slaskie-klobucki",
+      "lat": 50.862,
+      "lng": 18.687,
+      "population": 5633,
+      "sizeLabel": "Niewielka gmina wiejska",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina wiejska licząca około 5630 mieszkańców.",
+        "Ta gmina - wieś w Polsce, położona w tym województwie, w powiecie tutejszy, w gminie ta gmina, w Częstochowskim Obszarze Rudonośnym.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Popów",
+        "Lipie",
+        "Opatów"
+      ],
+      "summary": "Przystajń - wieś w Polsce, położona w województwie śląskim, w powiecie kłobuckim, w gminie Przystajń, w Częstochowskim Obszarze Rudonośnym.",
+      "teryt": "2406082",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "cmielow",
+      "gmina": "Ćmielów",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "swietokrzyskie",
+      "powiatId": "swietokrzyskie-ostrowiecki",
+      "lat": 50.906,
+      "lng": 21.537,
+      "population": 6502,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6500 mieszkańców.",
+        "Siedziba władz miejsko-wiejskiej gminy ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Waśniów",
+        "Kunów",
+        "Bałtów"
+      ],
+      "summary": "Ćmielów - miasto w powiecie ostrowieckim, w województwie świętokrzyskim. Siedziba władz miejsko-wiejskiej gminy Ćmielów. Według danych z 30 czerwca 2025 Ćmielów liczył 2733 mieszkańców.",
+      "teryt": "2607043",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "nekla",
+      "gmina": "Nekla",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "wielkopolskie",
+      "powiatId": "wielkopolskie-wrzesinski",
+      "lat": 52.338,
+      "lng": 17.431,
+      "population": 8060,
+      "sizeLabel": "Średnia gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8060 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Miłosław",
+        "Pyzdry",
+        "Kołaczkowo"
+      ],
+      "summary": "Nekla - miasto w woj. wielkopolskim, w powiecie wrzesińskim, położone przy drodze krajowej nr 92 z Poznania do Wrześni. Siedziba gminy miejsko-wiejskiej Nekla.",
+      "teryt": "3030033",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "karlino",
+      "gmina": "Karlino",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "zachodniopomorskie",
+      "powiatId": "zachodniopomorskie-bialogardzki",
+      "lat": 54.047,
+      "lng": 15.832,
+      "population": 8355,
+      "sizeLabel": "Średnia gmina",
+      "character": "Przemysł/Biznes",
+      "characterIcon": "🏭",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 8360 mieszkańców.",
+        "Ta gmina - miasto w północno-zachodniej Polsce, w tym województwie, w powiecie tutejszy, siedziba gminy miejsko-wiejskiej ta gmina.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Tychowo",
+        "Białogard",
+        "Pyrzyce"
+      ],
+      "summary": "Karlino - miasto w północno-zachodniej Polsce, w województwie zachodniopomorskim, w powiecie białogardzkim, siedziba gminy miejsko-wiejskiej Karlino.",
+      "teryt": "3201033",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    },
+    {
+      "id": "reszel",
+      "gmina": "Reszel",
+      "type": "miejsko-wiejska",
+      "voivodeshipId": "warminsko-mazurskie",
+      "powiatId": "warminsko-mazurskie-ketrzynski",
+      "lat": 54.016,
+      "lng": 21.187,
+      "population": 6395,
+      "sizeLabel": "Niewielka gmina",
+      "character": "Region rolniczy",
+      "characterIcon": "🌾",
+      "wealth": "skromny",
+      "hints": [
+        "To gmina miejsko-wiejska licząca około 6400 mieszkańców.",
+        "Ta gmina - miasto w woj.",
+        "Wynagrodzenia w tym powiecie zostają poniżej krajowej średniej."
+      ],
+      "decoys": [
+        "Barciany",
+        "Korsze",
+        "Srokowo"
+      ],
+      "summary": "Reszel - miasto w woj. warmińsko-mazurskim, w powiecie kętrzyńskim, siedziba gminy miejsko-wiejskiej Reszel. Położone jest na Pojezierzu Mrągowskim, nad rzeką Sajną, dopływem Gubra wpadającego do Łyny.",
+      "teryt": "2808053",
+      "bucket": "niszowa",
+      "tier": "no-name"
+    }
+  ]
+}

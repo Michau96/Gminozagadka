@@ -1,3 +1,4 @@
+import generatedFile from "./generated-zagadki.json";
 import { POWIAT_BY_ID } from "./powiaty";
 
 export type GminaType = "miejska" | "miejsko-wiejska" | "wiejska";
@@ -21,7 +22,7 @@ export interface Puzzle {
   summary: string;
 }
 
-export const ZAGADKI: Puzzle[] = [
+const AUTHORED: Puzzle[] = [
   {
     id: "kleszczow",
     gmina: "Kleszczów",
@@ -759,14 +760,54 @@ export const ZAGADKI: Puzzle[] = [
   },
 ];
 
+const authoredIds = new Set(AUTHORED.map((puzzle) => puzzle.id));
+const extra: Puzzle[] = generatedFile.puzzles.flatMap((puzzle) => {
+  if (!puzzle.id || authoredIds.has(puzzle.id)) return [];
+  const hints = puzzle.hints;
+  const decoys = puzzle.decoys;
+  if (hints.length !== 3 || decoys.length !== 3) {
+    throw new Error(`Zagadka ${puzzle.id} ma złe tropy albo zmyłki`);
+  }
+  const type = puzzle.type;
+  const wealth = puzzle.wealth;
+  if (type !== "miejska" && type !== "wiejska" && type !== "miejsko-wiejska") {
+    throw new Error(`Zagadka ${puzzle.id} ma zły typ`);
+  }
+  if (wealth !== "skromny" && wealth !== "sredni" && wealth !== "bogaty" && wealth !== "elita") {
+    throw new Error(`Zagadka ${puzzle.id} ma zły poziom zamożności`);
+  }
+  return [{
+    id: puzzle.id,
+    gmina: puzzle.gmina,
+    type,
+    voivodeshipId: puzzle.voivodeshipId,
+    powiatId: puzzle.powiatId,
+    lat: puzzle.lat,
+    lng: puzzle.lng,
+    population: puzzle.population,
+    sizeLabel: puzzle.sizeLabel,
+    character: puzzle.character,
+    characterIcon: puzzle.characterIcon,
+    wealth,
+    hints: [hints[0], hints[1], hints[2]],
+    decoys: [decoys[0], decoys[1], decoys[2]],
+    summary: puzzle.summary,
+  }];
+});
+
+export const ZAGADKI: Puzzle[] = [...AUTHORED, ...extra];
+
 const covered = new Set(ZAGADKI.map((puzzle) => puzzle.voivodeshipId));
-if (ZAGADKI.length !== 35 || covered.size !== 16) {
+if (ZAGADKI.length < 220 || covered.size !== 16) {
   throw new Error(`Zagadki: ${ZAGADKI.length}, województwa: ${covered.size}`);
 }
 for (const puzzle of ZAGADKI) {
   const powiat = POWIAT_BY_ID[puzzle.powiatId];
   if (!powiat || powiat.voivodeshipId !== puzzle.voivodeshipId) {
     throw new Error(`Zagadka ${puzzle.id} wskazuje zły powiat ${puzzle.powiatId}`);
+  }
+  if (puzzle.hints.length !== 3 || puzzle.decoys.length !== 3) {
+    throw new Error(`Zagadka ${puzzle.id} ma złe tropy albo zmyłki`);
   }
 }
 

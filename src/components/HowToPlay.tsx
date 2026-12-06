@@ -1,4 +1,5 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
+import { useDialog } from "../hooks/useDialog";
 import { Compass, Flame, MapPinned, Rows3, X } from "lucide-react";
 
 const FAQ = [
@@ -64,22 +65,18 @@ const FAQ = [
 export function HowToPlay({ welcome, onClose }: { welcome: boolean; onClose: () => void }) {
   const [tab, setTab] = useState<"play" | "faq">("play");
   const [open, setOpen] = useState<number | null>(0);
-
-  useEffect(() => {
-    function onKey(event: KeyboardEvent) {
-      if (event.key === "Escape") onClose();
-    }
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  const dialogRef = useDialog(onClose);
 
   return (
     <div className="fixed inset-0 z-30 flex items-end justify-center bg-stone-950/50 p-3 sm:items-center" onClick={onClose}>
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
+        aria-label="Jak grać?"
         aria-labelledby="howto-title"
-        className="sheet flex max-h-[85vh] w-full max-w-[540px] flex-col overflow-hidden"
+        tabIndex={-1}
+        className="sheet flex max-h-[85vh] w-full max-w-[540px] flex-col overflow-hidden outline-none"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3 px-5 pb-3 pt-5">

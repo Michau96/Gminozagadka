@@ -1,17 +1,19 @@
-import { useEffect, useState, type RefObject } from "react";
+import { useEffect, useState, type ReactNode, type RefObject } from "react";
 import { Eye, EyeOff } from "lucide-react";
 import { TARGET_FILL } from "../lib/geo";
 
-export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: boolean): number {
-  const [size, setSize] = useState(16);
+export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: boolean): { fontSize: number; strokeWidth: number } {
+  const [size, setSize] = useState({ fontSize: 16, strokeWidth: 4 });
 
   useEffect(() => {
     const node = svgRef.current;
     if (!node) return;
     const update = () => {
-      const width = node.clientWidth || 320;
+      const width = node.clientWidth || 360;
       const viewWidth = node.viewBox.baseVal.width || 640;
-      setSize(Math.min(28, Math.max(12, (10.5 * viewWidth) / width)));
+      const visual = width < 400 ? 9.5 : 10.5;
+      const scale = viewWidth / width;
+      setSize({ fontSize: visual * scale, strokeWidth: 2.5 * scale });
     };
     update();
     const observer = new ResizeObserver(update);
@@ -20,6 +22,27 @@ export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: bo
   }, [svgRef, active]);
 
   return size;
+}
+
+export function MapFrame({
+  names,
+  onToggle,
+  children,
+}: {
+  names: boolean;
+  onToggle: () => void;
+  children: ReactNode;
+}) {
+  return (
+    <div className="relative">
+      {children}
+      <div className="pointer-events-none absolute right-1 top-1 z-10">
+        <div className="pointer-events-auto">
+          <NameToggle shown={names} onToggle={onToggle} />
+        </div>
+      </div>
+    </div>
+  );
 }
 
 export function NameToggle({ shown, onToggle }: { shown: boolean; onToggle: () => void }) {
@@ -42,6 +65,7 @@ export interface RegionChip {
   distance?: number;
   color?: string;
   correct?: boolean;
+  mark?: string;
 }
 
 export function RegionChips({
@@ -60,7 +84,7 @@ export function RegionChips({
   onHover: (id: string | null) => void;
 }) {
   return (
-    <div className="grid max-h-60 grid-cols-2 gap-1.5 overflow-y-auto pr-1">
+    <div className="grid max-h-72 grid-cols-2 gap-1.5 overflow-y-auto pr-0.5">
       {items.map((item) => {
         const used = item.distance != null;
         const armed = item.id === armedId;
@@ -78,7 +102,7 @@ export function RegionChips({
             onClick={() => onArm(item.id)}
             className={`min-h-9 rounded-md border px-2 py-1 text-left text-[11px] font-semibold leading-tight ${
               used
-                ? "cursor-default text-stone-500 opacity-80 dark:text-slate-300"
+                ? "cursor-default text-stone-400 dark:text-slate-500"
                 : armed
                   ? "border-blue-700 bg-blue-600 text-white"
                   : hovered
@@ -90,9 +114,9 @@ export function RegionChips({
             {used ? (
               <>
                 <span className={item.correct ? "text-emerald-800 dark:text-emerald-200" : undefined}>{item.label}</span>
-                <span className="font-medium">
+                <span className="font-medium text-stone-500 dark:text-slate-400">
                   {" "}
-                  · {item.distance} km
+                  · {item.distance} km{item.mark ? ` ${item.mark}` : ""}
                 </span>
               </>
             ) : (

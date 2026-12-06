@@ -1,4 +1,5 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useDialog } from "./hooks/useDialog";
 import { Calendar, CircleHelp, Coffee, Moon, Sun, Trophy, X } from "lucide-react";
 import { Archive } from "./components/Archive";
 import { PolandMark } from "./components/cartography";
@@ -7,18 +8,32 @@ import { HowToPlay } from "./components/HowToPlay";
 import { Game } from "./components/Game";
 import { ZAGADKI } from "./data/zagadki";
 import { warsawDate } from "./lib/daily";
-import { loadHelpSeen, loadHistory, loadStreak, loadTheme, saveHelpSeen, saveTheme } from "./lib/storage";
+import { loadHelpSeen, loadHistory, loadStreak, loadTheme, saveHelpSeen, saveTheme, subscribeProgress } from "./lib/storage";
+import { ProgressBackup, ScoreSpread } from "./components/ProgressBackup";
 
-const devMode = new URLSearchParams(window.location.search).get("dev") === "1";
+const devParams = new URLSearchParams(window.location.search);
+const devMode = devParams.get("dev") === "1";
 
 export default function App() {
   const [theme, setTheme] = useState<"light" | "dark">(loadTheme);
-  const [testId, setTestId] = useState<string | null>(null);
+  const [testId, setTestId] = useState<string | null>(devMode ? devParams.get("puzzle") : null);
   const [helpOpen, setHelpOpen] = useState(() => !loadHelpSeen());
   const [welcome, setWelcome] = useState(() => !loadHelpSeen());
   const [statsOpen, setStatsOpen] = useState(false);
   const [screen, setScreen] = useState<"play" | "archive">("play");
   const [archiveDate, setArchiveDate] = useState<string | null>(null);
+  const [progressVersion, setProgressVersion] = useState(0);
+
+  useEffect(() => subscribeProgress(() => setProgressVersion((version) => version + 1)), []);
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key !== "Escape" || document.querySelector("[role='dialog']")) return;
+      if (screen === "archive") setScreen("play");
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [screen]);
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
@@ -35,8 +50,8 @@ export default function App() {
     });
   }
 
-  const history = statsOpen ? loadHistory() : [];
-  const streak = statsOpen ? loadStreak() : null;
+  const history = useMemo(() => (statsOpen ? loadHistory() : []), [statsOpen, progressVersion]);
+  const streak = useMemo(() => (statsOpen ? loadStreak() : null), [statsOpen, progressVersion]);
   const played = history.length;
   const average = played ? Math.round(history.reduce((sum, entry) => sum + entry.score, 0) / played) : 0;
 
@@ -158,6 +173,8 @@ export default function App() {
           <p className="mt-3 text-xs leading-relaxed text-stone-500 dark:text-slate-400">
             Ukończone zagadki z tego urządzenia. Seria rośnie tylko za zagadkę zagrana w dniu publikacji.
           </p>
+          <ScoreSpread scores={history.map((entry) => entry.score)} />
+          <ProgressBackup />
         </Modal>
       )}
     </main>
@@ -175,25 +192,22 @@ function Stat({ label, value }: { label: string; value: string }) {
 }
 
 function Modal({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
-  useEffect(() => {
-    function onKey(event: KeyboardEvent) {
-      if (event.key === "Escape") onClose();
-    }
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  const dialogRef = useDialog(onClose);
 
   return (
     <div className="fixed inset-0 z-30 flex items-end justify-center bg-stone-950/50 p-3 sm:items-center" onClick={onClose}>
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="sheet max-h-[85vh] w-full max-w-[540px] overflow-y-auto p-5"
+        aria-labelledby="stats-title"
+        tabIndex={-1}
+        className="sheet max-h-[85vh] w-full max-w-[540px] overflow-y-auto p-5 outline-none"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="mb-4 flex items-start justify-between gap-3">
-          <h2 className="font-display text-xl font-extrabold tracking-tight">{title}</h2>
+          <h2 id="stats-title" className="font-display text-xl font-extrabold tracking-tight">{title}</h2>
           <button type="button" aria-label="Zamknij" onClick={onClose} className="grid h-10 w-10 place-items-center rounded-md border border-stone-300 bg-stone-100 dark:border-slate-600 dark:bg-slate-800">
             <X className="h-5 w-5" />
           </button>

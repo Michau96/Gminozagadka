@@ -7,8 +7,9 @@ import { puzzleById } from "../data/zagadki";
 import { enrichmentFor, type Enrichment } from "../data/enrichment";
 import { wikiForPuzzle, type WikiEntry } from "../data/wiki";
 import { useGame } from "../hooks/useGame";
-import { addDays, formatPuzzleNumber, polishDate, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
-import { ATTEMPT_LIMITS, formatClock, isWin, revealedHintCount, scoreGame, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
+import { trackEvent } from "../utils/analytics";
+import { addDays, formatPuzzleNumber, polishDate, puzzleNumberFor, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
+import { ATTEMPT_LIMITS, attemptCount, formatClock, isWin, revealedHintCount, scoreGame, sessionDay, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
 import { dailyField } from "../lib/ranking";
 import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
@@ -17,6 +18,7 @@ import { ReportButton, useFeedback } from "./Feedback";
 import { GminaStamp, LocalitySign, PlaceOnMap, StageFunnel } from "./cartography";
 import { PolandMap } from "./PolandMap";
 import { PowiatMap } from "./PowiatMap";
+import { PolandCompare } from "./PolandCompare";
 import { ProfileCard } from "./ProfileCard";
 
 interface GameProps {
@@ -89,6 +91,22 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
   }, [revealed]);
 
   useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key !== "Enter" || event.repeat) return;
+      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement || event.target instanceof HTMLSelectElement) return;
+      if (document.querySelector("[role='dialog']")) return;
+      if (state.review || state.stage === "done" || state.stage === 3) return;
+      const armed = state.stage === 1 ? armedVoivodeship : armedPowiat;
+      if (!armed) return;
+      event.preventDefault();
+      if (state.stage === 1) game.guessVoivodeship(armed);
+      else game.guessPowiat(armed);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [armedPowiat, armedVoivodeship, game, state.review, state.stage]);
+
+  useEffect(() => {
     if (!state.review || (state.stage !== 1 && state.stage !== 2)) return;
     const timer = window.setTimeout(() => game.advance(), 1100);
     return () => window.clearTimeout(timer);
@@ -151,10 +169,11 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
     <div className="space-y-4">
       {state.mode !== "test" && (
         <DayBanner
-          archive={state.mode === "archive" || state.date !== warsawDate()}
+          archive={state.mode === "archive" || (state.mode === "daily" && state.date !== warsawDate() && attemptCount(state) === 0)}
+          held={state.mode === "daily" && state.date !== warsawDate() && attemptCount(state) > 0}
           number={formatPuzzleNumber(state.puzzleNumber)}
           date={polishDate(state.date)}
-          onBackToToday={onBackToToday}
+          onBackToToday={state.mode === "archive" || attemptCount(state) === 0 ? onBackToToday : undefined}
         />
       )}
       <div className="flex flex-wrap items-center gap-2">
@@ -196,6 +215,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           summary={puzzle.summary}
           wiki={wikiForPuzzle(puzzle.id)}
           enrichment={enrichmentFor(puzzle.id)}
+          population={puzzle.population}
           revealed={revealed}
           won={isWin(state)}
           score={score}
@@ -205,6 +225,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           puzzleNumber={state.puzzleNumber}
           mode={state.mode}
           puzzleDate={state.date}
+          sessionDayNumber={sessionDay(state)}
           onPlayNext={game.reloadToday}
         />
       ) : (
@@ -367,6 +388,7 @@ function Result({
   summary,
   wiki,
   enrichment,
+  population,
   revealed,
   won,
   score,
@@ -376,6 +398,7 @@ function Result({
   puzzleNumber,
   mode,
   puzzleDate,
+  sessionDayNumber,
   onPlayNext,
 }: {
   gmina: string;
@@ -388,6 +411,7 @@ function Result({
   summary: string;
   wiki: WikiEntry | null;
   enrichment: Enrichment | null;
+  population: number;
   revealed: number;
   won: boolean;
   score: ScoreBreakdown;
@@ -397,13 +421,22 @@ function Result({
   puzzleNumber: number;
   mode: GameState["mode"];
   puzzleDate: string;
+  sessionDayNumber: number;
   onPlayNext: () => void;
 }) {
+  const [now, setNow] = useState(() => new Date());
   const [nextPuzzle] = useState(() =>
     mode === "daily" && puzzleDate === warsawDate() ? { date: puzzleDate, number: puzzleNumber } : null,
   );
   const [copied, setCopied] = useState(false);
   const [fallback, setFallback] = useState("");
+  const currentDay = puzzleNumberFor(warsawDate(now));
+  const rolledOver = mode === "daily" && currentDay > sessionDayNumber;
+
+  useEffect(() => {
+    const timer = window.setInterval(() => setNow(new Date()), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
 
   async function share() {
     try {
@@ -418,7 +451,11 @@ function Result({
 
   return (
     <section className="space-y-4 sheet p-4 sm:p-5">
-      {nextPuzzle && <NextPuzzle puzzleDate={nextPuzzle.date} puzzleNumber={nextPuzzle.number} onPlay={onPlayNext} />}
+      {rolledOver ? (
+        <RolloverNotice sessionDayNumber={sessionDayNumber} currentDayNumber={currentDay} onPlay={onPlayNext} />
+      ) : (
+        nextPuzzle && <NextPuzzle puzzleDate={nextPuzzle.date} puzzleNumber={nextPuzzle.number} onPlay={onPlayNext} />
+      )}
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
       <div className="relative">
         <div className="mx-auto flex w-full max-w-sm flex-col items-center">
@@ -458,13 +495,17 @@ function Result({
       </p>
       <p className="text-base leading-relaxed">{summary.replace(/[—–]/g, "-")}</p>
       {(wiki || enrichment) && <Compendium wiki={wiki} enrichment={enrichment} revealed={revealed} />}
+      <PolandCompare population={population} teryt={enrichment?.teryt} />
       <div className="flex justify-center">
         <ReportButton />
       </div>
       <pre className="overflow-x-auto rounded-lg bg-stone-50 p-3 text-sm leading-6 dark:bg-slate-800">{text}</pre>
       <button
         type="button"
-        onClick={share}
+        onClick={() => {
+          trackEvent("result_shared", { day: puzzleNumber, score: score.total });
+          void share();
+        }}
         className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-stone-900 text-base font-semibold text-white dark:bg-slate-100 dark:text-slate-900"
       >
         <Share2 className="h-5 w-5" />
@@ -530,11 +571,13 @@ function Compendium({ wiki, enrichment, revealed }: { wiki: WikiEntry | null; en
 
 function DayBanner({
   archive,
+  held,
   number,
   date,
   onBackToToday,
 }: {
   archive: boolean;
+  held: boolean;
   number: string;
   date: string;
   onBackToToday?: () => void;
@@ -548,7 +591,11 @@ function DayBanner({
       }`}
     >
       <p className="text-sm font-semibold">
-        {archive ? `Tryb Archiwum · Zagadka #${number} (${date})` : `Dzisiejsza zagadka · #${number} (${date})`}
+        {archive
+          ? `Tryb Archiwum · Zagadka #${number} (${date})`
+          : held
+            ? `Zagadka #${number} (${date})`
+            : `Dzisiejsza zagadka · #${number} (${date})`}
       </p>
       {archive && onBackToToday && (
         <button type="button" onClick={onBackToToday} className="mt-2 text-sm font-semibold underline-offset-2 hover:underline">
@@ -556,6 +603,31 @@ function DayBanner({
         </button>
       )}
     </div>
+  );
+}
+
+function RolloverNotice({
+  sessionDayNumber,
+  currentDayNumber,
+  onPlay,
+}: {
+  sessionDayNumber: number;
+  currentDayNumber: number;
+  onPlay: () => void;
+}) {
+  return (
+    <section className="rounded-lg border border-emerald-300 bg-emerald-50 px-4 py-3 text-emerald-950 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-100">
+      <p className="text-sm font-semibold leading-relaxed">
+        Zakończyłeś zagadkę z Dnia {sessionDayNumber}. Nowa zagadka na Dzień {currentDayNumber} jest już dostępna!
+      </p>
+      <button
+        type="button"
+        onClick={onPlay}
+        className="mt-3 flex min-h-11 w-full items-center justify-center rounded-lg border border-[#006837] bg-[#006837] px-3 text-sm font-semibold leading-snug text-white"
+      >
+        Przejdź do dzisiejszej zagadki (Dzień {currentDayNumber})
+      </button>
+    </section>
   );
 }
 

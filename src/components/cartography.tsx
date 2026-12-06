@@ -1,10 +1,5 @@
-import { VOIVODESHIP_PATHS } from "../data/mapPaths";
+import { projectCountryPoint, VOIVODESHIP_PATHS } from "../data/mapPaths";
 import type { Stage } from "../lib/game";
-
-const WEST = 14.12;
-const EAST = 24.15;
-const NORTH = 54.84;
-const SOUTH = 49.0;
 
 export function PolandMark({ className }: { className?: string }) {
   return (
@@ -196,9 +191,7 @@ function stepStatus(step: 1 | 2 | 3, stage: Stage, review: boolean, solved: bool
 }
 
 function projectPoland(lat: number, lng: number): { x: number; y: number } {
-  const x = ((lng - WEST) / (EAST - WEST)) * 640;
-  const y = ((NORTH - lat) / (NORTH - SOUTH)) * 700;
-  return { x, y };
+  return projectCountryPoint(lat, lng);
 }
 
 function pathBounds(d: string): { minX: number; minY: number; width: number; height: number } {

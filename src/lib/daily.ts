@@ -1,5 +1,5 @@
-/** Pierwszy dzień publikacji. 14 dni przed 22.11.2026, więc ten dzień jest zagadką #015. */
-export const START_DATE = "2026-11-08";
+/** Dzień 1 nowego harmonogramu. */
+export const START_DATE = "2026-11-30";
 
 export function warsawDate(date = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", {

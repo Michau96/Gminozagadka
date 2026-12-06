@@ -1,10 +1,10 @@
 import { useRef, useState } from "react";
 import { MAP_VIEWBOX, VOIVODESHIP_PATHS } from "../data/mapPaths";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
-import { closenessPercent, DISTANCE_SCALE, heatColor, heatInk, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
-import { mapLabel, shapeAnchor } from "../lib/svgShape";
+import { closenessPercent, DISTANCE_SCALE, heatColor, heatInk, heatMark, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
+import { layoutMapLabels } from "../lib/svgShape";
 import type { VoivodeshipGuess } from "../lib/game";
-import { NameToggle, RegionChips, ShotButton, useLabelSize } from "./mapUi";
+import { MapFrame, RegionChips, ShotButton, useLabelSize } from "./mapUi";
 
 interface PolandMapProps {
   guesses: VoivodeshipGuess[];
@@ -25,25 +25,33 @@ export function PolandMap({ guesses, targetId, revealTarget, disabled, pendingId
   const target = VOIVODESHIP_BY_ID[targetId];
   const pending = pendingId ? VOIVODESHIP_BY_ID[pendingId] : undefined;
   const chips = [...VOIVODESHIPS]
-    .sort((left, right) => left.name.localeCompare(right.name, "pl"))
+    .sort((left, right) => left.name.localeCompare(right.name, "pl", { sensitivity: "base" }))
     .map((voivodeship) => {
       const guess = guessed.get(voivodeship.id);
       const neighbor = target.neighbors.includes(voivodeship.id);
+      const closeness = guess ? closenessPercent(guess.distance, neighbor, VOIVODESHIP_SPAN_KM) : 0;
       return {
         id: voivodeship.id,
         label: voivodeship.name,
         distance: guess?.distance,
         correct: guess?.correct,
         color: guess ? heatColor(guess.distance, neighbor) : undefined,
+        mark: guess && !guess.correct ? heatMark(closeness) : undefined,
       };
     });
+  const labels = layoutMapLabels(
+    VOIVODESHIPS.filter((voivodeship) => names || guessed.has(voivodeship.id) || pendingId === voivodeship.id || hoverId === voivodeship.id).map((voivodeship) => ({
+      id: voivodeship.id,
+      name: voivodeship.name,
+      path: VOIVODESHIP_PATHS[voivodeship.id],
+      emphasize: Boolean(guessed.has(voivodeship.id) || pendingId === voivodeship.id || hoverId === voivodeship.id),
+    })),
+    labelSize.fontSize,
+  );
 
   return (
     <div className="space-y-3">
-      <div className="relative">
-        <div className="mb-1 flex justify-end">
-          <NameToggle shown={names} onToggle={() => setNames((current) => !current)} />
-        </div>
+      <MapFrame names={names} onToggle={() => setNames((current) => !current)}>
         <svg ref={svgRef} viewBox={MAP_VIEWBOX} className="h-auto w-full touch-manipulation" role="group" aria-label="Mapa województw Polski">
           {VOIVODESHIPS.map((voivodeship) => {
             const guess = guessed.get(voivodeship.id);
@@ -59,7 +67,8 @@ export function PolandMap({ guesses, targetId, revealTarget, disabled, pendingId
                 d={VOIVODESHIP_PATHS[voivodeship.id]}
                 fill={fill}
                 className={isTarget ? "stroke-[#052e16]" : fill ? "stroke-white dark:stroke-slate-950" : "fill-stone-200 stroke-white dark:fill-slate-700 dark:stroke-slate-950"}
-                strokeWidth={isTarget ? 3.4 : armed || hovered ? 2.8 : 1.6}
+                fillRule="evenodd"
+                strokeWidth={isTarget ? 2.4 : armed || hovered ? 1.8 : 1}
                 style={{ cursor: disabled || guess ? "default" : "pointer" }}
                 onMouseEnter={() => setHoverId(voivodeship.id)}
                 onMouseLeave={() => setHoverId((current) => (current === voivodeship.id ? null : current))}
@@ -71,36 +80,32 @@ export function PolandMap({ guesses, targetId, revealTarget, disabled, pendingId
               </path>
             );
           })}
-          {VOIVODESHIPS.map((voivodeship) => {
-            const guess = guessed.get(voivodeship.id);
-            const armed = pendingId === voivodeship.id;
-            const hovered = hoverId === voivodeship.id;
-            const emphasize = Boolean(guess || armed || hovered);
-            const marked = revealTarget && voivodeship.id === targetId;
-            const ink = marked ? "light" : guess ? heatInk(closenessPercent(guess.distance, target.neighbors.includes(voivodeship.id), VOIVODESHIP_SPAN_KM)) : null;
-            if (!names && !emphasize) return null;
-            const anchor = shapeAnchor(voivodeship.id, VOIVODESHIP_PATHS[voivodeship.id]);
+          {labels.map((label) => {
+            const guess = guessed.get(label.id);
+            const armed = pendingId === label.id;
+            const marked = revealTarget && label.id === targetId;
+            const ink = marked || armed ? "light" : guess ? heatInk(closenessPercent(guess.distance, target.neighbors.includes(label.id), VOIVODESHIP_SPAN_KM)) : null;
             return (
               <text
-                key={`${voivodeship.id}-label`}
-                x={anchor.x}
-                y={anchor.y}
+                key={`${label.id}-label`}
+                x={label.x}
+                y={label.y}
                 textAnchor="middle"
                 dominantBaseline="central"
-                fontSize={labelSize}
-                fontWeight={guess ? 700 : 600}
+                fontSize={labelSize.fontSize}
+                fontWeight={guess || armed ? 700 : 600}
                 fontFamily="Google Sans Flex, ui-sans-serif, system-ui, sans-serif"
                 paintOrder="stroke"
-                strokeWidth={Math.max(2.2, labelSize * 0.22)}
+                strokeWidth={labelSize.strokeWidth}
                 strokeLinejoin="round"
                 className={`pointer-events-none ${ink === "light" ? "fill-white stroke-slate-950" : ink === "dark" ? "fill-slate-950 stroke-white" : "fill-stone-950 stroke-white dark:fill-white dark:stroke-slate-950"}`}
               >
-                {mapLabel(voivodeship.name, anchor, labelSize, emphasize)}
+                {label.text}
               </text>
             );
           })}
         </svg>
-      </div>
+      </MapFrame>
       <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-wide text-stone-600 dark:text-slate-300">
         <span>Daleko</span>
         <span className="h-2 flex-1 rounded-full" style={{ background: DISTANCE_SCALE }} />

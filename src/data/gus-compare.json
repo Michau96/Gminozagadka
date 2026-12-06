@@ -1,0 +1,254 @@
+{
+  "source": "BDL GUS",
+  "generatedAt": "2026-11-29T18:13:42.219Z",
+  "byTeryt": {
+    "1001042": {
+      "teryt": "1001042",
+      "puzzleId": "kleszczow",
+      "areaKm2": 104,
+      "areaYear": 2025,
+      "wageIndex": 117.1,
+      "wageYear": 2025
+    },
+    "1011044": {
+      "teryt": "1011044",
+      "puzzleId": "uniejow",
+      "areaKm2": 129,
+      "areaYear": 2025,
+      "wageIndex": 111.2,
+      "wageYear": 2025
+    },
+    "1217011": {
+      "teryt": "1217011",
+      "puzzleId": "zakopane",
+      "areaKm2": 84,
+      "areaYear": 2025,
+      "wageIndex": 87,
+      "wageYear": 2025
+    },
+    "1418024": {
+      "teryt": "1418024",
+      "puzzleId": "konstancin-jeziorna",
+      "areaKm2": 79,
+      "areaYear": 2025,
+      "wageIndex": 98.9,
+      "wageYear": 2025
+    },
+    "1462011": {
+      "teryt": "1462011",
+      "puzzleId": "plock",
+      "areaKm2": 88,
+      "areaYear": 2025,
+      "wageIndex": 122.9,
+      "wageYear": 2025
+    },
+    "1607074": {
+      "teryt": "1607074",
+      "puzzleId": "paczkow",
+      "areaKm2": 80,
+      "areaYear": 2025,
+      "wageIndex": 87.6,
+      "wageYear": 2025
+    },
+    "1610044": {
+      "teryt": "1610044",
+      "puzzleId": "prudnik",
+      "areaKm2": 122,
+      "areaYear": 2025,
+      "wageIndex": 85.3,
+      "wageYear": 2025
+    },
+    "1821022": {
+      "teryt": "1821022",
+      "puzzleId": "cisna",
+      "areaKm2": 287,
+      "areaYear": 2025,
+      "wageIndex": 89.3,
+      "wageYear": 2025
+    },
+    "2002124": {
+      "teryt": "2002124",
+      "puzzleId": "tykocin",
+      "areaKm2": 207,
+      "areaYear": 2025,
+      "wageIndex": 83.8,
+      "wageYear": 2025
+    },
+    "2005022": {
+      "teryt": "2005022",
+      "puzzleId": "bialowieza",
+      "areaKm2": 203,
+      "areaYear": 2025,
+      "wageIndex": 92.6,
+      "wageYear": 2025
+    },
+    "2205024": {
+      "teryt": "2205024",
+      "puzzleId": "kartuzy",
+      "areaKm2": 206,
+      "areaYear": 2025,
+      "wageIndex": 85.3,
+      "wageYear": 2025
+    },
+    "2208021": {
+      "teryt": "2208021",
+      "puzzleId": "leba",
+      "areaKm2": 17,
+      "areaYear": 2025,
+      "wageIndex": 88.5,
+      "wageYear": 2025
+    },
+    "2211011": {
+      "teryt": "2211011",
+      "puzzleId": "hel",
+      "areaKm2": 95,
+      "areaYear": 2025,
+      "wageIndex": 87.8,
+      "wageYear": 2025
+    },
+    "2403031": {
+      "teryt": "2403031",
+      "puzzleId": "wisla",
+      "areaKm2": 110,
+      "areaYear": 2025,
+      "wageIndex": 88,
+      "wageYear": 2025
+    },
+    "2416064": {
+      "teryt": "2416064",
+      "puzzleId": "ogrodzieniec",
+      "areaKm2": 85,
+      "areaYear": 2025,
+      "wageIndex": 91.2,
+      "wageYear": 2025
+    },
+    "2601014": {
+      "teryt": "2601014",
+      "puzzleId": "busko-zdroj",
+      "areaKm2": 236,
+      "areaYear": 2025,
+      "wageIndex": 84.6,
+      "wageYear": 2025
+    },
+    "2604034": {
+      "teryt": "2604034",
+      "puzzleId": "checiny",
+      "areaKm2": 127,
+      "areaYear": 2025,
+      "wageIndex": 82.2,
+      "wageYear": 2025
+    },
+    "2604074": {
+      "teryt": "2604074",
+      "puzzleId": "lagow",
+      "areaKm2": 199,
+      "areaYear": 2025,
+      "wageIndex": 89.4,
+      "wageYear": 2025
+    },
+    "2609011": {
+      "teryt": "2609011",
+      "puzzleId": "sandomierz",
+      "areaKm2": 29,
+      "areaYear": 2025,
+      "wageIndex": 89.8,
+      "wageYear": 2025
+    },
+    "2818034": {
+      "teryt": "2818034",
+      "puzzleId": "goldap",
+      "areaKm2": 362,
+      "areaYear": 2025,
+      "wageIndex": 79.9,
+      "wageYear": 2025
+    },
+    "3003011": {
+      "teryt": "3003011",
+      "puzzleId": "gniezno",
+      "areaKm2": 41,
+      "areaYear": 2025,
+      "wageIndex": 85.2,
+      "wageYear": 2025
+    },
+    "3014034": {
+      "teryt": "3014034",
+      "puzzleId": "miedzychod",
+      "areaKm2": 307,
+      "areaYear": 2025,
+      "wageIndex": 82.4,
+      "wageYear": 2025
+    },
+    "3207044": {
+      "teryt": "3207044",
+      "puzzleId": "miedzyzdroje",
+      "areaKm2": 116,
+      "areaYear": 2025,
+      "wageIndex": 82.7,
+      "wageYear": 2025
+    },
+    "3213011": {
+      "teryt": "3213011",
+      "puzzleId": "darlowo",
+      "areaKm2": 20,
+      "areaYear": 2025,
+      "wageIndex": 82.7,
+      "wageYear": 2025
+    },
+    "0201011": {
+      "teryt": "0201011",
+      "puzzleId": "boleslawiec",
+      "areaKm2": 23,
+      "areaYear": 2025,
+      "wageIndex": 90.3,
+      "wageYear": 2025
+    },
+    "0216044": {
+      "teryt": "0216044",
+      "puzzleId": "polkowice",
+      "areaKm2": 168,
+      "areaYear": 2025,
+      "wageIndex": 94.9,
+      "wageYear": 2025
+    },
+    "0401021": {
+      "teryt": "0401021",
+      "puzzleId": "ciechocinek",
+      "areaKm2": 15,
+      "areaYear": 2025,
+      "wageIndex": 83.7,
+      "wageYear": 2025
+    },
+    "0419023": {
+      "teryt": "0419023",
+      "puzzleId": "gasawa",
+      "areaKm2": 136,
+      "areaYear": 2023,
+      "wageIndex": 82.7,
+      "wageYear": 2025
+    },
+    "0614044": {
+      "teryt": "0614044",
+      "puzzleId": "kazimierz-dolny",
+      "areaKm2": 72,
+      "areaYear": 2025,
+      "wageIndex": 85.8,
+      "wageYear": 2025
+    },
+    "0620153": {
+      "teryt": "0620153",
+      "puzzleId": "zwierzyniec",
+      "areaKm2": 154,
+      "areaYear": 2025,
+      "wageIndex": 77.1,
+      "wageYear": 2025
+    },
+    "0810021": {
+      "teryt": "0810021",
+      "puzzleId": "zagan",
+      "areaKm2": 40,
+      "areaYear": 2025,
+      "wageIndex": 83.7,
+      "wageYear": 2025
+    }
+  }
+}

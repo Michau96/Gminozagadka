@@ -71,6 +71,10 @@ export function heatInk(percent: number): "light" | "dark" {
   return percent >= 30 && percent < 68 ? "dark" : "light";
 }
 
+export function heatMark(percent: number): string {
+  return percent >= 68 ? "🔥" : "";
+}
+
 export function heatWord(percent: number): string {
   if (percent >= 88) return "Blisko";
   if (percent >= 68) return "Niedaleko";

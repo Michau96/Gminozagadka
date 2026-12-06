@@ -1,0 +1,8015 @@
+{
+  "generatedAt": "2026-12-06T14:16:37.744Z",
+  "startDate": "2026-11-30",
+  "days": 1000,
+  "counts": {
+    "popularna": 88,
+    "niszowa": 136,
+    "nowePopularna": 66,
+    "noweNiszowa": 123,
+    "noweWyroznik": 93,
+    "noweNoName": 30
+  },
+  "schedule": [
+    {
+      "day": 1,
+      "date": "2026-11-30",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-01",
+      "puzzleId": "koden",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kodeń"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-02",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-03",
+      "puzzleId": "bukowina-tatrzanska",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bukowina Tatrzańska"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-04",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-05",
+      "puzzleId": "kazimierz-dolny",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kazimierz Dolny"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-06",
+      "puzzleId": "zagan",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Żagań"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-07",
+      "puzzleId": "karlino",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Karlino"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-08",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-09",
+      "puzzleId": "ploskinia",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Płoskinia"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-10",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-11",
+      "puzzleId": "stawiski",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Stawiski"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-12",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-13",
+      "puzzleId": "slaboszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Słaboszów"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-14",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 16,
+      "date": "2026-12-15",
+      "puzzleId": "kleczew",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kleczew"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-16",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 18,
+      "date": "2026-12-17",
+      "puzzleId": "jonkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Jonkowo"
+    },
+    {
+      "day": 19,
+      "date": "2026-12-18",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 20,
+      "date": "2026-12-19",
+      "puzzleId": "stary-zamosc",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Stary Zamość"
+    },
+    {
+      "day": 21,
+      "date": "2026-12-20",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 22,
+      "date": "2026-12-21",
+      "puzzleId": "witnica",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Witnica"
+    },
+    {
+      "day": 23,
+      "date": "2026-12-22",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 24,
+      "date": "2026-12-23",
+      "puzzleId": "miastko",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Miastko"
+    },
+    {
+      "day": 25,
+      "date": "2026-12-24",
+      "puzzleId": "pobiedziska",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Pobiedziska"
+    },
+    {
+      "day": 26,
+      "date": "2026-12-25",
+      "puzzleId": "glowczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Główczyce"
+    },
+    {
+      "day": 27,
+      "date": "2026-12-26",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 28,
+      "date": "2026-12-27",
+      "puzzleId": "bobowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bobowa"
+    },
+    {
+      "day": 29,
+      "date": "2026-12-28",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 30,
+      "date": "2026-12-29",
+      "puzzleId": "mikolajki",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mikołajki"
+    },
+    {
+      "day": 31,
+      "date": "2026-12-30",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 32,
+      "date": "2026-12-31",
+      "puzzleId": "dobre",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Dobre"
+    },
+    {
+      "day": 33,
+      "date": "2027-01-01",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 34,
+      "date": "2027-01-02",
+      "puzzleId": "szczaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szczaniec"
+    },
+    {
+      "day": 35,
+      "date": "2027-01-03",
+      "puzzleId": "boleslawiec",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Bolesławiec"
+    },
+    {
+      "day": 36,
+      "date": "2027-01-04",
+      "puzzleId": "boguty-pianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Boguty-Pianki"
+    },
+    {
+      "day": 37,
+      "date": "2027-01-05",
+      "puzzleId": "lapy",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łapy"
+    },
+    {
+      "day": 38,
+      "date": "2027-01-06",
+      "puzzleId": "ksiaz-wielkopolski",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Książ Wielkopolski"
+    },
+    {
+      "day": 39,
+      "date": "2027-01-07",
+      "puzzleId": "prudnik",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Prudnik"
+    },
+    {
+      "day": 40,
+      "date": "2027-01-08",
+      "puzzleId": "klonowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Klonowa"
+    },
+    {
+      "day": 41,
+      "date": "2027-01-09",
+      "puzzleId": "gryfino",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Gryfino"
+    },
+    {
+      "day": 42,
+      "date": "2027-01-10",
+      "puzzleId": "gniewino",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Gniewino"
+    },
+    {
+      "day": 43,
+      "date": "2027-01-11",
+      "puzzleId": "opole",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Opole"
+    },
+    {
+      "day": 44,
+      "date": "2027-01-12",
+      "puzzleId": "oleszyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Oleszyce"
+    },
+    {
+      "day": 45,
+      "date": "2027-01-13",
+      "puzzleId": "zakopane",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Zakopane"
+    },
+    {
+      "day": 46,
+      "date": "2027-01-14",
+      "puzzleId": "ustronie-morskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Ustronie Morskie"
+    },
+    {
+      "day": 47,
+      "date": "2027-01-15",
+      "puzzleId": "karpacz",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Karpacz"
+    },
+    {
+      "day": 48,
+      "date": "2027-01-16",
+      "puzzleId": "kcynia",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Kcynia"
+    },
+    {
+      "day": 49,
+      "date": "2027-01-17",
+      "puzzleId": "tarnow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Tarnów"
+    },
+    {
+      "day": 50,
+      "date": "2027-01-18",
+      "puzzleId": "lubsza",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Lubsza"
+    },
+    {
+      "day": 51,
+      "date": "2027-01-19",
+      "puzzleId": "kielce",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Kielce"
+    },
+    {
+      "day": 52,
+      "date": "2027-01-20",
+      "puzzleId": "bojadla",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bojadła"
+    },
+    {
+      "day": 53,
+      "date": "2027-01-21",
+      "puzzleId": "szczecin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Szczecin"
+    },
+    {
+      "day": 54,
+      "date": "2027-01-22",
+      "puzzleId": "komprachcice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Komprachcice"
+    },
+    {
+      "day": 55,
+      "date": "2027-01-23",
+      "puzzleId": "andrychow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Andrychów"
+    },
+    {
+      "day": 56,
+      "date": "2027-01-24",
+      "puzzleId": "suleczyno",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Sulęczyno"
+    },
+    {
+      "day": 57,
+      "date": "2027-01-25",
+      "puzzleId": "ustron",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ustroń"
+    },
+    {
+      "day": 58,
+      "date": "2027-01-26",
+      "puzzleId": "leszno",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Leszno"
+    },
+    {
+      "day": 59,
+      "date": "2027-01-27",
+      "puzzleId": "strzegom",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Strzegom"
+    },
+    {
+      "day": 60,
+      "date": "2027-01-28",
+      "puzzleId": "wiecbork",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Więcbork"
+    },
+    {
+      "day": 61,
+      "date": "2027-01-29",
+      "puzzleId": "konstancin-jeziorna",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Konstancin-Jeziorna"
+    },
+    {
+      "day": 62,
+      "date": "2027-01-30",
+      "puzzleId": "pelczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Pełczyce"
+    },
+    {
+      "day": 63,
+      "date": "2027-01-31",
+      "puzzleId": "kartuzy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kartuzy"
+    },
+    {
+      "day": 64,
+      "date": "2027-02-01",
+      "puzzleId": "leczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łęczyca"
+    },
+    {
+      "day": 65,
+      "date": "2027-02-02",
+      "puzzleId": "nowa-sarzyna",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Nowa Sarzyna"
+    },
+    {
+      "day": 66,
+      "date": "2027-02-03",
+      "puzzleId": "bisztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bisztynek"
+    },
+    {
+      "day": 67,
+      "date": "2027-02-04",
+      "puzzleId": "bilgoraj",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biłgoraj"
+    },
+    {
+      "day": 68,
+      "date": "2027-02-05",
+      "puzzleId": "gogolin",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Gogolin"
+    },
+    {
+      "day": 69,
+      "date": "2027-02-06",
+      "puzzleId": "kolbudy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kolbudy"
+    },
+    {
+      "day": 70,
+      "date": "2027-02-07",
+      "puzzleId": "czyzew",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czyżew"
+    },
+    {
+      "day": 71,
+      "date": "2027-02-08",
+      "puzzleId": "police",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Police"
+    },
+    {
+      "day": 72,
+      "date": "2027-02-09",
+      "puzzleId": "trojanow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Trojanów"
+    },
+    {
+      "day": 73,
+      "date": "2027-02-10",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 74,
+      "date": "2027-02-11",
+      "puzzleId": "reszel",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Reszel"
+    },
+    {
+      "day": 75,
+      "date": "2027-02-12",
+      "puzzleId": "zielona-gora",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Zielona Góra"
+    },
+    {
+      "day": 76,
+      "date": "2027-02-13",
+      "puzzleId": "radziechowy-wieprz",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Radziechowy-Wieprz"
+    },
+    {
+      "day": 77,
+      "date": "2027-02-14",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 78,
+      "date": "2027-02-15",
+      "puzzleId": "paczkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Paczków"
+    },
+    {
+      "day": 79,
+      "date": "2027-02-16",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 80,
+      "date": "2027-02-17",
+      "puzzleId": "biala-podlaska",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biała Podlaska"
+    },
+    {
+      "day": 81,
+      "date": "2027-02-18",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 82,
+      "date": "2027-02-19",
+      "puzzleId": "czeremcha",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czeremcha"
+    },
+    {
+      "day": 83,
+      "date": "2027-02-20",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 84,
+      "date": "2027-02-21",
+      "puzzleId": "lagow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Łagów"
+    },
+    {
+      "day": 85,
+      "date": "2027-02-22",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 86,
+      "date": "2027-02-23",
+      "puzzleId": "resko",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Resko"
+    },
+    {
+      "day": 87,
+      "date": "2027-02-24",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 88,
+      "date": "2027-02-25",
+      "puzzleId": "stary-dzikow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Stary Dzików"
+    },
+    {
+      "day": 89,
+      "date": "2027-02-26",
+      "puzzleId": "szubin",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Szubin"
+    },
+    {
+      "day": 90,
+      "date": "2027-02-27",
+      "puzzleId": "klwow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Klwów"
+    },
+    {
+      "day": 91,
+      "date": "2027-02-28",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 92,
+      "date": "2027-03-01",
+      "puzzleId": "bobrowniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Bobrowniki"
+    },
+    {
+      "day": 93,
+      "date": "2027-03-02",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 94,
+      "date": "2027-03-03",
+      "puzzleId": "branice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Branice"
+    },
+    {
+      "day": 95,
+      "date": "2027-03-04",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 96,
+      "date": "2027-03-05",
+      "puzzleId": "sulmierzyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Sulmierzyce"
+    },
+    {
+      "day": 97,
+      "date": "2027-03-06",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 98,
+      "date": "2027-03-07",
+      "puzzleId": "kroscienko-wyzne",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Krościenko Wyżne"
+    },
+    {
+      "day": 99,
+      "date": "2027-03-08",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 100,
+      "date": "2027-03-09",
+      "puzzleId": "przystajn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Przystajń"
+    },
+    {
+      "day": 101,
+      "date": "2027-03-10",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 102,
+      "date": "2027-03-11",
+      "puzzleId": "punsk",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Puńsk"
+    },
+    {
+      "day": 103,
+      "date": "2027-03-12",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 104,
+      "date": "2027-03-13",
+      "puzzleId": "sliwice",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Śliwice"
+    },
+    {
+      "day": 105,
+      "date": "2027-03-14",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 106,
+      "date": "2027-03-15",
+      "puzzleId": "firlej",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Firlej"
+    },
+    {
+      "day": 107,
+      "date": "2027-03-16",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 108,
+      "date": "2027-03-17",
+      "puzzleId": "cisna",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Cisna"
+    },
+    {
+      "day": 109,
+      "date": "2027-03-18",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 110,
+      "date": "2027-03-19",
+      "puzzleId": "piekoszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Piekoszów"
+    },
+    {
+      "day": 111,
+      "date": "2027-03-20",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 112,
+      "date": "2027-03-21",
+      "puzzleId": "wasosz",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Wąsosz"
+    },
+    {
+      "day": 113,
+      "date": "2027-03-22",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 114,
+      "date": "2027-03-23",
+      "puzzleId": "korfantow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Korfantów"
+    },
+    {
+      "day": 115,
+      "date": "2027-03-24",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 116,
+      "date": "2027-03-25",
+      "puzzleId": "zagnansk",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Zagnańsk"
+    },
+    {
+      "day": 117,
+      "date": "2027-03-26",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 118,
+      "date": "2027-03-27",
+      "puzzleId": "winsko",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Wińsko"
+    },
+    {
+      "day": 119,
+      "date": "2027-03-28",
+      "puzzleId": "tarnobrzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Tarnobrzeg"
+    },
+    {
+      "day": 120,
+      "date": "2027-03-29",
+      "puzzleId": "bogdaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bogdaniec"
+    },
+    {
+      "day": 121,
+      "date": "2027-03-30",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 122,
+      "date": "2027-03-31",
+      "puzzleId": "szypliszki",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Szypliszki"
+    },
+    {
+      "day": 123,
+      "date": "2027-04-01",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 124,
+      "date": "2027-04-02",
+      "puzzleId": "lesniowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Leśniowice"
+    },
+    {
+      "day": 125,
+      "date": "2027-04-03",
+      "puzzleId": "siemianowice-slaskie",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Siemianowice Śląskie"
+    },
+    {
+      "day": 126,
+      "date": "2027-04-04",
+      "puzzleId": "godkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Godkowo"
+    },
+    {
+      "day": 127,
+      "date": "2027-04-05",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 128,
+      "date": "2027-04-06",
+      "puzzleId": "wielopole-skrzynskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Wielopole Skrzyńskie"
+    },
+    {
+      "day": 129,
+      "date": "2027-04-07",
+      "puzzleId": "polkowice",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Polkowice"
+    },
+    {
+      "day": 130,
+      "date": "2027-04-08",
+      "puzzleId": "nowy-korczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Nowy Korczyn"
+    },
+    {
+      "day": 131,
+      "date": "2027-04-09",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 132,
+      "date": "2027-04-10",
+      "puzzleId": "lelkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Lelkowo"
+    },
+    {
+      "day": 133,
+      "date": "2027-04-11",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 134,
+      "date": "2027-04-12",
+      "puzzleId": "gostycyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gostycyn"
+    },
+    {
+      "day": 135,
+      "date": "2027-04-13",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 136,
+      "date": "2027-04-14",
+      "puzzleId": "rzeczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rzeczyca"
+    },
+    {
+      "day": 137,
+      "date": "2027-04-15",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 138,
+      "date": "2027-04-16",
+      "puzzleId": "jastarnia",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Jastarnia"
+    },
+    {
+      "day": 139,
+      "date": "2027-04-17",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 140,
+      "date": "2027-04-18",
+      "puzzleId": "lazy",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Łazy"
+    },
+    {
+      "day": 141,
+      "date": "2027-04-19",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 142,
+      "date": "2027-04-20",
+      "puzzleId": "strzegowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Strzegowo"
+    },
+    {
+      "day": 143,
+      "date": "2027-04-21",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 144,
+      "date": "2027-04-22",
+      "puzzleId": "zagrodno",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Zagrodno"
+    },
+    {
+      "day": 145,
+      "date": "2027-04-23",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 146,
+      "date": "2027-04-24",
+      "puzzleId": "swierzno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świerzno"
+    },
+    {
+      "day": 147,
+      "date": "2027-04-25",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 148,
+      "date": "2027-04-26",
+      "puzzleId": "baligrod",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Baligród"
+    },
+    {
+      "day": 149,
+      "date": "2027-04-27",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 150,
+      "date": "2027-04-28",
+      "puzzleId": "krupski-mlyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Krupski Młyn"
+    },
+    {
+      "day": 151,
+      "date": "2027-04-29",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 152,
+      "date": "2027-04-30",
+      "puzzleId": "medyka",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Medyka"
+    },
+    {
+      "day": 153,
+      "date": "2027-05-01",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 154,
+      "date": "2027-05-02",
+      "puzzleId": "slemien",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ślemień"
+    },
+    {
+      "day": 155,
+      "date": "2027-05-03",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 156,
+      "date": "2027-05-04",
+      "puzzleId": "dzwierzuty",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Dźwierzuty"
+    },
+    {
+      "day": 157,
+      "date": "2027-05-05",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 158,
+      "date": "2027-05-06",
+      "puzzleId": "wolczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Wołczyn"
+    },
+    {
+      "day": 159,
+      "date": "2027-05-07",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 160,
+      "date": "2027-05-08",
+      "puzzleId": "bielice",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Bielice"
+    },
+    {
+      "day": 161,
+      "date": "2027-05-09",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 162,
+      "date": "2027-05-10",
+      "puzzleId": "jordanow-slaski",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Jordanów Śląski"
+    },
+    {
+      "day": 163,
+      "date": "2027-05-11",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 164,
+      "date": "2027-05-12",
+      "puzzleId": "koscielisko",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Kościelisko"
+    },
+    {
+      "day": 165,
+      "date": "2027-05-13",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 166,
+      "date": "2027-05-14",
+      "puzzleId": "bobowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Bobowo"
+    },
+    {
+      "day": 167,
+      "date": "2027-05-15",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 168,
+      "date": "2027-05-16",
+      "puzzleId": "bialowieza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Białowieża"
+    },
+    {
+      "day": 169,
+      "date": "2027-05-17",
+      "puzzleId": "wschowa",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Wschowa"
+    },
+    {
+      "day": 170,
+      "date": "2027-05-18",
+      "puzzleId": "gromnik",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Gromnik"
+    },
+    {
+      "day": 171,
+      "date": "2027-05-19",
+      "puzzleId": "gorzow-wielkopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Gorzów Wielkopolski"
+    },
+    {
+      "day": 172,
+      "date": "2027-05-20",
+      "puzzleId": "loniow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Łoniów"
+    },
+    {
+      "day": 173,
+      "date": "2027-05-21",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 174,
+      "date": "2027-05-22",
+      "puzzleId": "przerosl",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Przerośl"
+    },
+    {
+      "day": 175,
+      "date": "2027-05-23",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 176,
+      "date": "2027-05-24",
+      "puzzleId": "uniejow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Uniejów"
+    },
+    {
+      "day": 177,
+      "date": "2027-05-25",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 178,
+      "date": "2027-05-26",
+      "puzzleId": "santok",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Santok"
+    },
+    {
+      "day": 179,
+      "date": "2027-05-27",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 180,
+      "date": "2027-05-28",
+      "puzzleId": "polczyn-zdroj",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Połczyn-Zdrój"
+    },
+    {
+      "day": 181,
+      "date": "2027-05-29",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 182,
+      "date": "2027-05-30",
+      "puzzleId": "szprotawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szprotawa"
+    },
+    {
+      "day": 183,
+      "date": "2027-05-31",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 184,
+      "date": "2027-06-01",
+      "puzzleId": "drezdenko",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Drezdenko"
+    },
+    {
+      "day": 185,
+      "date": "2027-06-02",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 186,
+      "date": "2027-06-03",
+      "puzzleId": "rajcza",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Rajcza"
+    },
+    {
+      "day": 187,
+      "date": "2027-06-04",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 188,
+      "date": "2027-06-05",
+      "puzzleId": "radkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Radków"
+    },
+    {
+      "day": 189,
+      "date": "2027-06-06",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 190,
+      "date": "2027-06-07",
+      "puzzleId": "cmielow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ćmielów"
+    },
+    {
+      "day": 191,
+      "date": "2027-06-08",
+      "puzzleId": "wschowa",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Wschowa"
+    },
+    {
+      "day": 192,
+      "date": "2027-06-09",
+      "puzzleId": "byczyna",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Byczyna"
+    },
+    {
+      "day": 193,
+      "date": "2027-06-10",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 194,
+      "date": "2027-06-11",
+      "puzzleId": "stara-kiszewa",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Stara Kiszewa"
+    },
+    {
+      "day": 195,
+      "date": "2027-06-12",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 196,
+      "date": "2027-06-13",
+      "puzzleId": "fabianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Fabianki"
+    },
+    {
+      "day": 197,
+      "date": "2027-06-14",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 198,
+      "date": "2027-06-15",
+      "puzzleId": "galewice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Galewice"
+    },
+    {
+      "day": 199,
+      "date": "2027-06-16",
+      "puzzleId": "zagan",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Żagań"
+    },
+    {
+      "day": 200,
+      "date": "2027-06-17",
+      "puzzleId": "sosnowka",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Sosnówka"
+    },
+    {
+      "day": 201,
+      "date": "2027-06-18",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 202,
+      "date": "2027-06-19",
+      "puzzleId": "jerzmanowice-przeginia",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jerzmanowice-Przeginia"
+    },
+    {
+      "day": 203,
+      "date": "2027-06-20",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 204,
+      "date": "2027-06-21",
+      "puzzleId": "krzymow",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Krzymów"
+    },
+    {
+      "day": 205,
+      "date": "2027-06-22",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 206,
+      "date": "2027-06-23",
+      "puzzleId": "kleszczow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kleszczów"
+    },
+    {
+      "day": 207,
+      "date": "2027-06-24",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 208,
+      "date": "2027-06-25",
+      "puzzleId": "walce",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Walce"
+    },
+    {
+      "day": 209,
+      "date": "2027-06-26",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 210,
+      "date": "2027-06-27",
+      "puzzleId": "wiskitki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiskitki"
+    },
+    {
+      "day": 211,
+      "date": "2027-06-28",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 212,
+      "date": "2027-06-29",
+      "puzzleId": "reczno",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Ręczno"
+    },
+    {
+      "day": 213,
+      "date": "2027-06-30",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 214,
+      "date": "2027-07-01",
+      "puzzleId": "pielgrzymka",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Pielgrzymka"
+    },
+    {
+      "day": 215,
+      "date": "2027-07-02",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 216,
+      "date": "2027-07-03",
+      "puzzleId": "rusiec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rusiec"
+    },
+    {
+      "day": 217,
+      "date": "2027-07-04",
+      "puzzleId": "pobiedziska",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Pobiedziska"
+    },
+    {
+      "day": 218,
+      "date": "2027-07-05",
+      "puzzleId": "trzciana",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Trzciana"
+    },
+    {
+      "day": 219,
+      "date": "2027-07-06",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 220,
+      "date": "2027-07-07",
+      "puzzleId": "slesin",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Ślesin"
+    },
+    {
+      "day": 221,
+      "date": "2027-07-08",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 222,
+      "date": "2027-07-09",
+      "puzzleId": "nekla",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Nekla"
+    },
+    {
+      "day": 223,
+      "date": "2027-07-10",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 224,
+      "date": "2027-07-11",
+      "puzzleId": "bialopole",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Białopole"
+    },
+    {
+      "day": 225,
+      "date": "2027-07-12",
+      "puzzleId": "gorzow-wielkopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Gorzów Wielkopolski"
+    },
+    {
+      "day": 226,
+      "date": "2027-07-13",
+      "puzzleId": "brzezno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Brzeżno"
+    },
+    {
+      "day": 227,
+      "date": "2027-07-14",
+      "puzzleId": "boleslawiec",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Bolesławiec"
+    },
+    {
+      "day": 228,
+      "date": "2027-07-15",
+      "puzzleId": "olsztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Olsztynek"
+    },
+    {
+      "day": 229,
+      "date": "2027-07-16",
+      "puzzleId": "lapy",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łapy"
+    },
+    {
+      "day": 230,
+      "date": "2027-07-17",
+      "puzzleId": "komancza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Komańcza"
+    },
+    {
+      "day": 231,
+      "date": "2027-07-18",
+      "puzzleId": "prudnik",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Prudnik"
+    },
+    {
+      "day": 232,
+      "date": "2027-07-19",
+      "puzzleId": "iwaniska",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Iwaniska"
+    },
+    {
+      "day": 233,
+      "date": "2027-07-20",
+      "puzzleId": "gryfino",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Gryfino"
+    },
+    {
+      "day": 234,
+      "date": "2027-07-21",
+      "puzzleId": "ornontowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ornontowice"
+    },
+    {
+      "day": 235,
+      "date": "2027-07-22",
+      "puzzleId": "opole",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Opole"
+    },
+    {
+      "day": 236,
+      "date": "2027-07-23",
+      "puzzleId": "lagiewniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Łagiewniki"
+    },
+    {
+      "day": 237,
+      "date": "2027-07-24",
+      "puzzleId": "zakopane",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Zakopane"
+    },
+    {
+      "day": 238,
+      "date": "2027-07-25",
+      "puzzleId": "zwierzyniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Zwierzyniec"
+    },
+    {
+      "day": 239,
+      "date": "2027-07-26",
+      "puzzleId": "karpacz",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Karpacz"
+    },
+    {
+      "day": 240,
+      "date": "2027-07-27",
+      "puzzleId": "gasawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gąsawa"
+    },
+    {
+      "day": 241,
+      "date": "2027-07-28",
+      "puzzleId": "tarnow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Tarnów"
+    },
+    {
+      "day": 242,
+      "date": "2027-07-29",
+      "puzzleId": "filipow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Filipów"
+    },
+    {
+      "day": 243,
+      "date": "2027-07-30",
+      "puzzleId": "kielce",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Kielce"
+    },
+    {
+      "day": 244,
+      "date": "2027-07-31",
+      "puzzleId": "trawniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Trawniki"
+    },
+    {
+      "day": 245,
+      "date": "2027-08-01",
+      "puzzleId": "szczecin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Szczecin"
+    },
+    {
+      "day": 246,
+      "date": "2027-08-02",
+      "puzzleId": "klimontow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Klimontów"
+    },
+    {
+      "day": 247,
+      "date": "2027-08-03",
+      "puzzleId": "andrychow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Andrychów"
+    },
+    {
+      "day": 248,
+      "date": "2027-08-04",
+      "puzzleId": "lutowiska",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Lutowiska"
+    },
+    {
+      "day": 249,
+      "date": "2027-08-05",
+      "puzzleId": "ustron",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ustroń"
+    },
+    {
+      "day": 250,
+      "date": "2027-08-06",
+      "puzzleId": "tykocin",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Tykocin"
+    },
+    {
+      "day": 251,
+      "date": "2027-08-07",
+      "puzzleId": "strzegom",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Strzegom"
+    },
+    {
+      "day": 252,
+      "date": "2027-08-08",
+      "puzzleId": "ogrodzieniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ogrodzieniec"
+    },
+    {
+      "day": 253,
+      "date": "2027-08-09",
+      "puzzleId": "konstancin-jeziorna",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Konstancin-Jeziorna"
+    },
+    {
+      "day": 254,
+      "date": "2027-08-10",
+      "puzzleId": "brenna",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Brenna"
+    },
+    {
+      "day": 255,
+      "date": "2027-08-11",
+      "puzzleId": "kartuzy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kartuzy"
+    },
+    {
+      "day": 256,
+      "date": "2027-08-12",
+      "puzzleId": "krosnice",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Krośnice"
+    },
+    {
+      "day": 257,
+      "date": "2027-08-13",
+      "puzzleId": "nowa-sarzyna",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Nowa Sarzyna"
+    },
+    {
+      "day": 258,
+      "date": "2027-08-14",
+      "puzzleId": "gidle",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Gidle"
+    },
+    {
+      "day": 259,
+      "date": "2027-08-15",
+      "puzzleId": "bilgoraj",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biłgoraj"
+    },
+    {
+      "day": 260,
+      "date": "2027-08-16",
+      "puzzleId": "wiazowna",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiązowna"
+    },
+    {
+      "day": 261,
+      "date": "2027-08-17",
+      "puzzleId": "kolbudy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kolbudy"
+    },
+    {
+      "day": 262,
+      "date": "2027-08-18",
+      "puzzleId": "torzym",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Torzym"
+    },
+    {
+      "day": 263,
+      "date": "2027-08-19",
+      "puzzleId": "police",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Police"
+    },
+    {
+      "day": 264,
+      "date": "2027-08-20",
+      "puzzleId": "uscie-gorlickie",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Uście Gorlickie"
+    },
+    {
+      "day": 265,
+      "date": "2027-08-21",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 266,
+      "date": "2027-08-22",
+      "puzzleId": "kwilcz",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kwilcz"
+    },
+    {
+      "day": 267,
+      "date": "2027-08-23",
+      "puzzleId": "zielona-gora",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Zielona Góra"
+    },
+    {
+      "day": 268,
+      "date": "2027-08-24",
+      "puzzleId": "miasteczko-krajenskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Miasteczko Krajeńskie"
+    },
+    {
+      "day": 269,
+      "date": "2027-08-25",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 270,
+      "date": "2027-08-26",
+      "puzzleId": "checiny",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Chęciny"
+    },
+    {
+      "day": 271,
+      "date": "2027-08-27",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 272,
+      "date": "2027-08-28",
+      "puzzleId": "kowiesy",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kowiesy"
+    },
+    {
+      "day": 273,
+      "date": "2027-08-29",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 274,
+      "date": "2027-08-30",
+      "puzzleId": "szprotawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szprotawa"
+    },
+    {
+      "day": 275,
+      "date": "2027-08-31",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 276,
+      "date": "2027-09-01",
+      "puzzleId": "drezdenko",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Drezdenko"
+    },
+    {
+      "day": 277,
+      "date": "2027-09-02",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 278,
+      "date": "2027-09-03",
+      "puzzleId": "rajcza",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Rajcza"
+    },
+    {
+      "day": 279,
+      "date": "2027-09-04",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 280,
+      "date": "2027-09-05",
+      "puzzleId": "radkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Radków"
+    },
+    {
+      "day": 281,
+      "date": "2027-09-06",
+      "puzzleId": "szubin",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Szubin"
+    },
+    {
+      "day": 282,
+      "date": "2027-09-07",
+      "puzzleId": "cmielow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ćmielów"
+    },
+    {
+      "day": 283,
+      "date": "2027-09-08",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 284,
+      "date": "2027-09-09",
+      "puzzleId": "byczyna",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Byczyna"
+    },
+    {
+      "day": 285,
+      "date": "2027-09-10",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 286,
+      "date": "2027-09-11",
+      "puzzleId": "stara-kiszewa",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Stara Kiszewa"
+    },
+    {
+      "day": 287,
+      "date": "2027-09-12",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 288,
+      "date": "2027-09-13",
+      "puzzleId": "fabianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Fabianki"
+    },
+    {
+      "day": 289,
+      "date": "2027-09-14",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 290,
+      "date": "2027-09-15",
+      "puzzleId": "galewice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Galewice"
+    },
+    {
+      "day": 291,
+      "date": "2027-09-16",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 292,
+      "date": "2027-09-17",
+      "puzzleId": "sosnowka",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Sosnówka"
+    },
+    {
+      "day": 293,
+      "date": "2027-09-18",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 294,
+      "date": "2027-09-19",
+      "puzzleId": "jerzmanowice-przeginia",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jerzmanowice-Przeginia"
+    },
+    {
+      "day": 295,
+      "date": "2027-09-20",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 296,
+      "date": "2027-09-21",
+      "puzzleId": "krzymow",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Krzymów"
+    },
+    {
+      "day": 297,
+      "date": "2027-09-22",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 298,
+      "date": "2027-09-23",
+      "puzzleId": "kleszczow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kleszczów"
+    },
+    {
+      "day": 299,
+      "date": "2027-09-24",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 300,
+      "date": "2027-09-25",
+      "puzzleId": "walce",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Walce"
+    },
+    {
+      "day": 301,
+      "date": "2027-09-26",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 302,
+      "date": "2027-09-27",
+      "puzzleId": "wiskitki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiskitki"
+    },
+    {
+      "day": 303,
+      "date": "2027-09-28",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 304,
+      "date": "2027-09-29",
+      "puzzleId": "reczno",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Ręczno"
+    },
+    {
+      "day": 305,
+      "date": "2027-09-30",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 306,
+      "date": "2027-10-01",
+      "puzzleId": "pielgrzymka",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Pielgrzymka"
+    },
+    {
+      "day": 307,
+      "date": "2027-10-02",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 308,
+      "date": "2027-10-03",
+      "puzzleId": "rusiec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rusiec"
+    },
+    {
+      "day": 309,
+      "date": "2027-10-04",
+      "puzzleId": "tarnobrzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Tarnobrzeg"
+    },
+    {
+      "day": 310,
+      "date": "2027-10-05",
+      "puzzleId": "trzciana",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Trzciana"
+    },
+    {
+      "day": 311,
+      "date": "2027-10-06",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 312,
+      "date": "2027-10-07",
+      "puzzleId": "slesin",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Ślesin"
+    },
+    {
+      "day": 313,
+      "date": "2027-10-08",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 314,
+      "date": "2027-10-09",
+      "puzzleId": "nekla",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Nekla"
+    },
+    {
+      "day": 315,
+      "date": "2027-10-10",
+      "puzzleId": "siemianowice-slaskie",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Siemianowice Śląskie"
+    },
+    {
+      "day": 316,
+      "date": "2027-10-11",
+      "puzzleId": "bialopole",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Białopole"
+    },
+    {
+      "day": 317,
+      "date": "2027-10-12",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 318,
+      "date": "2027-10-13",
+      "puzzleId": "brzezno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Brzeżno"
+    },
+    {
+      "day": 319,
+      "date": "2027-10-14",
+      "puzzleId": "polkowice",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Polkowice"
+    },
+    {
+      "day": 320,
+      "date": "2027-10-15",
+      "puzzleId": "olsztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Olsztynek"
+    },
+    {
+      "day": 321,
+      "date": "2027-10-16",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 322,
+      "date": "2027-10-17",
+      "puzzleId": "komancza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Komańcza"
+    },
+    {
+      "day": 323,
+      "date": "2027-10-18",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 324,
+      "date": "2027-10-19",
+      "puzzleId": "iwaniska",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Iwaniska"
+    },
+    {
+      "day": 325,
+      "date": "2027-10-20",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 326,
+      "date": "2027-10-21",
+      "puzzleId": "lagiewniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Łagiewniki"
+    },
+    {
+      "day": 327,
+      "date": "2027-10-22",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 328,
+      "date": "2027-10-23",
+      "puzzleId": "zwierzyniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Zwierzyniec"
+    },
+    {
+      "day": 329,
+      "date": "2027-10-24",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 330,
+      "date": "2027-10-25",
+      "puzzleId": "gasawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gąsawa"
+    },
+    {
+      "day": 331,
+      "date": "2027-10-26",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 332,
+      "date": "2027-10-27",
+      "puzzleId": "filipow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Filipów"
+    },
+    {
+      "day": 333,
+      "date": "2027-10-28",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 334,
+      "date": "2027-10-29",
+      "puzzleId": "trawniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Trawniki"
+    },
+    {
+      "day": 335,
+      "date": "2027-10-30",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 336,
+      "date": "2027-10-31",
+      "puzzleId": "klimontow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Klimontów"
+    },
+    {
+      "day": 337,
+      "date": "2027-11-01",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 338,
+      "date": "2027-11-02",
+      "puzzleId": "lutowiska",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Lutowiska"
+    },
+    {
+      "day": 339,
+      "date": "2027-11-03",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 340,
+      "date": "2027-11-04",
+      "puzzleId": "tykocin",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Tykocin"
+    },
+    {
+      "day": 341,
+      "date": "2027-11-05",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 342,
+      "date": "2027-11-06",
+      "puzzleId": "ogrodzieniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ogrodzieniec"
+    },
+    {
+      "day": 343,
+      "date": "2027-11-07",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 344,
+      "date": "2027-11-08",
+      "puzzleId": "brenna",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Brenna"
+    },
+    {
+      "day": 345,
+      "date": "2027-11-09",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 346,
+      "date": "2027-11-10",
+      "puzzleId": "krosnice",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Krośnice"
+    },
+    {
+      "day": 347,
+      "date": "2027-11-11",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 348,
+      "date": "2027-11-12",
+      "puzzleId": "gidle",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Gidle"
+    },
+    {
+      "day": 349,
+      "date": "2027-11-13",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 350,
+      "date": "2027-11-14",
+      "puzzleId": "wiazowna",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiązowna"
+    },
+    {
+      "day": 351,
+      "date": "2027-11-15",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 352,
+      "date": "2027-11-16",
+      "puzzleId": "torzym",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Torzym"
+    },
+    {
+      "day": 353,
+      "date": "2027-11-17",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 354,
+      "date": "2027-11-18",
+      "puzzleId": "uscie-gorlickie",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Uście Gorlickie"
+    },
+    {
+      "day": 355,
+      "date": "2027-11-19",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 356,
+      "date": "2027-11-20",
+      "puzzleId": "kwilcz",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kwilcz"
+    },
+    {
+      "day": 357,
+      "date": "2027-11-21",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 358,
+      "date": "2027-11-22",
+      "puzzleId": "miasteczko-krajenskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Miasteczko Krajeńskie"
+    },
+    {
+      "day": 359,
+      "date": "2027-11-23",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 360,
+      "date": "2027-11-24",
+      "puzzleId": "koden",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kodeń"
+    },
+    {
+      "day": 361,
+      "date": "2027-11-25",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 362,
+      "date": "2027-11-26",
+      "puzzleId": "bukowina-tatrzanska",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bukowina Tatrzańska"
+    },
+    {
+      "day": 363,
+      "date": "2027-11-27",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 364,
+      "date": "2027-11-28",
+      "puzzleId": "kazimierz-dolny",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kazimierz Dolny"
+    },
+    {
+      "day": 365,
+      "date": "2027-11-29",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 366,
+      "date": "2027-11-30",
+      "puzzleId": "karlino",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Karlino"
+    },
+    {
+      "day": 367,
+      "date": "2027-12-01",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 368,
+      "date": "2027-12-02",
+      "puzzleId": "ploskinia",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Płoskinia"
+    },
+    {
+      "day": 369,
+      "date": "2027-12-03",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 370,
+      "date": "2027-12-04",
+      "puzzleId": "stawiski",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Stawiski"
+    },
+    {
+      "day": 371,
+      "date": "2027-12-05",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 372,
+      "date": "2027-12-06",
+      "puzzleId": "slaboszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Słaboszów"
+    },
+    {
+      "day": 373,
+      "date": "2027-12-07",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 374,
+      "date": "2027-12-08",
+      "puzzleId": "kleczew",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kleczew"
+    },
+    {
+      "day": 375,
+      "date": "2027-12-09",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 376,
+      "date": "2027-12-10",
+      "puzzleId": "jonkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Jonkowo"
+    },
+    {
+      "day": 377,
+      "date": "2027-12-11",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 378,
+      "date": "2027-12-12",
+      "puzzleId": "stary-zamosc",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Stary Zamość"
+    },
+    {
+      "day": 379,
+      "date": "2027-12-13",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 380,
+      "date": "2027-12-14",
+      "puzzleId": "miastko",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Miastko"
+    },
+    {
+      "day": 381,
+      "date": "2027-12-15",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 382,
+      "date": "2027-12-16",
+      "puzzleId": "glowczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Główczyce"
+    },
+    {
+      "day": 383,
+      "date": "2027-12-17",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 384,
+      "date": "2027-12-18",
+      "puzzleId": "bobowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bobowa"
+    },
+    {
+      "day": 385,
+      "date": "2027-12-19",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 386,
+      "date": "2027-12-20",
+      "puzzleId": "dobre",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Dobre"
+    },
+    {
+      "day": 387,
+      "date": "2027-12-21",
+      "puzzleId": "wschowa",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Wschowa"
+    },
+    {
+      "day": 388,
+      "date": "2027-12-22",
+      "puzzleId": "boguty-pianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Boguty-Pianki"
+    },
+    {
+      "day": 389,
+      "date": "2027-12-23",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 390,
+      "date": "2027-12-24",
+      "puzzleId": "ksiaz-wielkopolski",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Książ Wielkopolski"
+    },
+    {
+      "day": 391,
+      "date": "2027-12-25",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 392,
+      "date": "2027-12-26",
+      "puzzleId": "klonowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Klonowa"
+    },
+    {
+      "day": 393,
+      "date": "2027-12-27",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 394,
+      "date": "2027-12-28",
+      "puzzleId": "gniewino",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Gniewino"
+    },
+    {
+      "day": 395,
+      "date": "2027-12-29",
+      "puzzleId": "zagan",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Żagań"
+    },
+    {
+      "day": 396,
+      "date": "2027-12-30",
+      "puzzleId": "oleszyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Oleszyce"
+    },
+    {
+      "day": 397,
+      "date": "2027-12-31",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 398,
+      "date": "2028-01-01",
+      "puzzleId": "ustronie-morskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Ustronie Morskie"
+    },
+    {
+      "day": 399,
+      "date": "2028-01-02",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 400,
+      "date": "2028-01-03",
+      "puzzleId": "kcynia",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Kcynia"
+    },
+    {
+      "day": 401,
+      "date": "2028-01-04",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 402,
+      "date": "2028-01-05",
+      "puzzleId": "lubsza",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Lubsza"
+    },
+    {
+      "day": 403,
+      "date": "2028-01-06",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 404,
+      "date": "2028-01-07",
+      "puzzleId": "bojadla",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bojadła"
+    },
+    {
+      "day": 405,
+      "date": "2028-01-08",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 406,
+      "date": "2028-01-09",
+      "puzzleId": "komprachcice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Komprachcice"
+    },
+    {
+      "day": 407,
+      "date": "2028-01-10",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 408,
+      "date": "2028-01-11",
+      "puzzleId": "suleczyno",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Sulęczyno"
+    },
+    {
+      "day": 409,
+      "date": "2028-01-12",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 410,
+      "date": "2028-01-13",
+      "puzzleId": "leszno",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Leszno"
+    },
+    {
+      "day": 411,
+      "date": "2028-01-14",
+      "puzzleId": "pobiedziska",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Pobiedziska"
+    },
+    {
+      "day": 412,
+      "date": "2028-01-15",
+      "puzzleId": "wiecbork",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Więcbork"
+    },
+    {
+      "day": 413,
+      "date": "2028-01-16",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 414,
+      "date": "2028-01-17",
+      "puzzleId": "pelczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Pełczyce"
+    },
+    {
+      "day": 415,
+      "date": "2028-01-18",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 416,
+      "date": "2028-01-19",
+      "puzzleId": "leczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łęczyca"
+    },
+    {
+      "day": 417,
+      "date": "2028-01-20",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 418,
+      "date": "2028-01-21",
+      "puzzleId": "bisztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bisztynek"
+    },
+    {
+      "day": 419,
+      "date": "2028-01-22",
+      "puzzleId": "gorzow-wielkopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Gorzów Wielkopolski"
+    },
+    {
+      "day": 420,
+      "date": "2028-01-23",
+      "puzzleId": "gogolin",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Gogolin"
+    },
+    {
+      "day": 421,
+      "date": "2028-01-24",
+      "puzzleId": "boleslawiec",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Bolesławiec"
+    },
+    {
+      "day": 422,
+      "date": "2028-01-25",
+      "puzzleId": "czyzew",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czyżew"
+    },
+    {
+      "day": 423,
+      "date": "2028-01-26",
+      "puzzleId": "prudnik",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Prudnik"
+    },
+    {
+      "day": 424,
+      "date": "2028-01-27",
+      "puzzleId": "trojanow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Trojanów"
+    },
+    {
+      "day": 425,
+      "date": "2028-01-28",
+      "puzzleId": "gryfino",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Gryfino"
+    },
+    {
+      "day": 426,
+      "date": "2028-01-29",
+      "puzzleId": "reszel",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Reszel"
+    },
+    {
+      "day": 427,
+      "date": "2028-01-30",
+      "puzzleId": "opole",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Opole"
+    },
+    {
+      "day": 428,
+      "date": "2028-01-31",
+      "puzzleId": "radziechowy-wieprz",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Radziechowy-Wieprz"
+    },
+    {
+      "day": 429,
+      "date": "2028-02-01",
+      "puzzleId": "zakopane",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Zakopane"
+    },
+    {
+      "day": 430,
+      "date": "2028-02-02",
+      "puzzleId": "paczkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Paczków"
+    },
+    {
+      "day": 431,
+      "date": "2028-02-03",
+      "puzzleId": "karpacz",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Karpacz"
+    },
+    {
+      "day": 432,
+      "date": "2028-02-04",
+      "puzzleId": "biala-podlaska",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biała Podlaska"
+    },
+    {
+      "day": 433,
+      "date": "2028-02-05",
+      "puzzleId": "tarnow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Tarnów"
+    },
+    {
+      "day": 434,
+      "date": "2028-02-06",
+      "puzzleId": "czeremcha",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czeremcha"
+    },
+    {
+      "day": 435,
+      "date": "2028-02-07",
+      "puzzleId": "kielce",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Kielce"
+    },
+    {
+      "day": 436,
+      "date": "2028-02-08",
+      "puzzleId": "lagow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Łagów"
+    },
+    {
+      "day": 437,
+      "date": "2028-02-09",
+      "puzzleId": "szczecin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Szczecin"
+    },
+    {
+      "day": 438,
+      "date": "2028-02-10",
+      "puzzleId": "stary-dzikow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Stary Dzików"
+    },
+    {
+      "day": 439,
+      "date": "2028-02-11",
+      "puzzleId": "andrychow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Andrychów"
+    },
+    {
+      "day": 440,
+      "date": "2028-02-12",
+      "puzzleId": "klwow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Klwów"
+    },
+    {
+      "day": 441,
+      "date": "2028-02-13",
+      "puzzleId": "ustron",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ustroń"
+    },
+    {
+      "day": 442,
+      "date": "2028-02-14",
+      "puzzleId": "bobrowniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Bobrowniki"
+    },
+    {
+      "day": 443,
+      "date": "2028-02-15",
+      "puzzleId": "strzegom",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Strzegom"
+    },
+    {
+      "day": 444,
+      "date": "2028-02-16",
+      "puzzleId": "branice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Branice"
+    },
+    {
+      "day": 445,
+      "date": "2028-02-17",
+      "puzzleId": "konstancin-jeziorna",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Konstancin-Jeziorna"
+    },
+    {
+      "day": 446,
+      "date": "2028-02-18",
+      "puzzleId": "sulmierzyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Sulmierzyce"
+    },
+    {
+      "day": 447,
+      "date": "2028-02-19",
+      "puzzleId": "kartuzy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kartuzy"
+    },
+    {
+      "day": 448,
+      "date": "2028-02-20",
+      "puzzleId": "kroscienko-wyzne",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Krościenko Wyżne"
+    },
+    {
+      "day": 449,
+      "date": "2028-02-21",
+      "puzzleId": "bilgoraj",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biłgoraj"
+    },
+    {
+      "day": 450,
+      "date": "2028-02-22",
+      "puzzleId": "przystajn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Przystajń"
+    },
+    {
+      "day": 451,
+      "date": "2028-02-23",
+      "puzzleId": "kolbudy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kolbudy"
+    },
+    {
+      "day": 452,
+      "date": "2028-02-24",
+      "puzzleId": "punsk",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Puńsk"
+    },
+    {
+      "day": 453,
+      "date": "2028-02-25",
+      "puzzleId": "police",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Police"
+    },
+    {
+      "day": 454,
+      "date": "2028-02-26",
+      "puzzleId": "sliwice",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Śliwice"
+    },
+    {
+      "day": 455,
+      "date": "2028-02-27",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 456,
+      "date": "2028-02-28",
+      "puzzleId": "cisna",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Cisna"
+    },
+    {
+      "day": 457,
+      "date": "2028-02-29",
+      "puzzleId": "zielona-gora",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Zielona Góra"
+    },
+    {
+      "day": 458,
+      "date": "2028-03-01",
+      "puzzleId": "piekoszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Piekoszów"
+    },
+    {
+      "day": 459,
+      "date": "2028-03-02",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 460,
+      "date": "2028-03-03",
+      "puzzleId": "wasosz",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Wąsosz"
+    },
+    {
+      "day": 461,
+      "date": "2028-03-04",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 462,
+      "date": "2028-03-05",
+      "puzzleId": "korfantow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Korfantów"
+    },
+    {
+      "day": 463,
+      "date": "2028-03-06",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 464,
+      "date": "2028-03-07",
+      "puzzleId": "zagnansk",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Zagnańsk"
+    },
+    {
+      "day": 465,
+      "date": "2028-03-08",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 466,
+      "date": "2028-03-09",
+      "puzzleId": "winsko",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Wińsko"
+    },
+    {
+      "day": 467,
+      "date": "2028-03-10",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 468,
+      "date": "2028-03-11",
+      "puzzleId": "bogdaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bogdaniec"
+    },
+    {
+      "day": 469,
+      "date": "2028-03-12",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 470,
+      "date": "2028-03-13",
+      "puzzleId": "szypliszki",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Szypliszki"
+    },
+    {
+      "day": 471,
+      "date": "2028-03-14",
+      "puzzleId": "szubin",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Szubin"
+    },
+    {
+      "day": 472,
+      "date": "2028-03-15",
+      "puzzleId": "lesniowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Leśniowice"
+    },
+    {
+      "day": 473,
+      "date": "2028-03-16",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 474,
+      "date": "2028-03-17",
+      "puzzleId": "godkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Godkowo"
+    },
+    {
+      "day": 475,
+      "date": "2028-03-18",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 476,
+      "date": "2028-03-19",
+      "puzzleId": "wielopole-skrzynskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Wielopole Skrzyńskie"
+    },
+    {
+      "day": 477,
+      "date": "2028-03-20",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 478,
+      "date": "2028-03-21",
+      "puzzleId": "nowy-korczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Nowy Korczyn"
+    },
+    {
+      "day": 479,
+      "date": "2028-03-22",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 480,
+      "date": "2028-03-23",
+      "puzzleId": "lelkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Lelkowo"
+    },
+    {
+      "day": 481,
+      "date": "2028-03-24",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 482,
+      "date": "2028-03-25",
+      "puzzleId": "rzeczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rzeczyca"
+    },
+    {
+      "day": 483,
+      "date": "2028-03-26",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 484,
+      "date": "2028-03-27",
+      "puzzleId": "checiny",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Chęciny"
+    },
+    {
+      "day": 485,
+      "date": "2028-03-28",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 486,
+      "date": "2028-03-29",
+      "puzzleId": "jastarnia",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Jastarnia"
+    },
+    {
+      "day": 487,
+      "date": "2028-03-30",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 488,
+      "date": "2028-03-31",
+      "puzzleId": "lazy",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Łazy"
+    },
+    {
+      "day": 489,
+      "date": "2028-04-01",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 490,
+      "date": "2028-04-02",
+      "puzzleId": "zagrodno",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Zagrodno"
+    },
+    {
+      "day": 491,
+      "date": "2028-04-03",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 492,
+      "date": "2028-04-04",
+      "puzzleId": "swierzno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świerzno"
+    },
+    {
+      "day": 493,
+      "date": "2028-04-05",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 494,
+      "date": "2028-04-06",
+      "puzzleId": "baligrod",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Baligród"
+    },
+    {
+      "day": 495,
+      "date": "2028-04-07",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 496,
+      "date": "2028-04-08",
+      "puzzleId": "medyka",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Medyka"
+    },
+    {
+      "day": 497,
+      "date": "2028-04-09",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 498,
+      "date": "2028-04-10",
+      "puzzleId": "slemien",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ślemień"
+    },
+    {
+      "day": 499,
+      "date": "2028-04-11",
+      "puzzleId": "tarnobrzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Tarnobrzeg"
+    },
+    {
+      "day": 500,
+      "date": "2028-04-12",
+      "puzzleId": "dzwierzuty",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Dźwierzuty"
+    },
+    {
+      "day": 501,
+      "date": "2028-04-13",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 502,
+      "date": "2028-04-14",
+      "puzzleId": "wolczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Wołczyn"
+    },
+    {
+      "day": 503,
+      "date": "2028-04-15",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 504,
+      "date": "2028-04-16",
+      "puzzleId": "bielice",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Bielice"
+    },
+    {
+      "day": 505,
+      "date": "2028-04-17",
+      "puzzleId": "siemianowice-slaskie",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Siemianowice Śląskie"
+    },
+    {
+      "day": 506,
+      "date": "2028-04-18",
+      "puzzleId": "jordanow-slaski",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Jordanów Śląski"
+    },
+    {
+      "day": 507,
+      "date": "2028-04-19",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 508,
+      "date": "2028-04-20",
+      "puzzleId": "koscielisko",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Kościelisko"
+    },
+    {
+      "day": 509,
+      "date": "2028-04-21",
+      "puzzleId": "polkowice",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Polkowice"
+    },
+    {
+      "day": 510,
+      "date": "2028-04-22",
+      "puzzleId": "bobowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Bobowo"
+    },
+    {
+      "day": 511,
+      "date": "2028-04-23",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 512,
+      "date": "2028-04-24",
+      "puzzleId": "bialowieza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Białowieża"
+    },
+    {
+      "day": 513,
+      "date": "2028-04-25",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 514,
+      "date": "2028-04-26",
+      "puzzleId": "gromnik",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Gromnik"
+    },
+    {
+      "day": 515,
+      "date": "2028-04-27",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 516,
+      "date": "2028-04-28",
+      "puzzleId": "przerosl",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Przerośl"
+    },
+    {
+      "day": 517,
+      "date": "2028-04-29",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 518,
+      "date": "2028-04-30",
+      "puzzleId": "uniejow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Uniejów"
+    },
+    {
+      "day": 519,
+      "date": "2028-05-01",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 520,
+      "date": "2028-05-02",
+      "puzzleId": "santok",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Santok"
+    },
+    {
+      "day": 521,
+      "date": "2028-05-03",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 522,
+      "date": "2028-05-04",
+      "puzzleId": "polczyn-zdroj",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Połczyn-Zdrój"
+    },
+    {
+      "day": 523,
+      "date": "2028-05-05",
+      "puzzleId": "lapy",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łapy"
+    },
+    {
+      "day": 524,
+      "date": "2028-05-06",
+      "puzzleId": "kowiesy",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kowiesy"
+    },
+    {
+      "day": 525,
+      "date": "2028-05-07",
+      "puzzleId": "nowa-sarzyna",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Nowa Sarzyna"
+    },
+    {
+      "day": 526,
+      "date": "2028-05-08",
+      "puzzleId": "ornontowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ornontowice"
+    },
+    {
+      "day": 527,
+      "date": "2028-05-09",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 528,
+      "date": "2028-05-10",
+      "puzzleId": "witnica",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Witnica"
+    },
+    {
+      "day": 529,
+      "date": "2028-05-11",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 530,
+      "date": "2028-05-12",
+      "puzzleId": "mikolajki",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mikołajki"
+    },
+    {
+      "day": 531,
+      "date": "2028-05-13",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 532,
+      "date": "2028-05-14",
+      "puzzleId": "szczaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szczaniec"
+    },
+    {
+      "day": 533,
+      "date": "2028-05-15",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 534,
+      "date": "2028-05-16",
+      "puzzleId": "resko",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Resko"
+    },
+    {
+      "day": 535,
+      "date": "2028-05-17",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 536,
+      "date": "2028-05-18",
+      "puzzleId": "firlej",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Firlej"
+    },
+    {
+      "day": 537,
+      "date": "2028-05-19",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 538,
+      "date": "2028-05-20",
+      "puzzleId": "strzegowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Strzegowo"
+    },
+    {
+      "day": 539,
+      "date": "2028-05-21",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 540,
+      "date": "2028-05-22",
+      "puzzleId": "krupski-mlyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Krupski Młyn"
+    },
+    {
+      "day": 541,
+      "date": "2028-05-23",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 542,
+      "date": "2028-05-24",
+      "puzzleId": "loniow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Łoniów"
+    },
+    {
+      "day": 543,
+      "date": "2028-05-25",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 544,
+      "date": "2028-05-26",
+      "puzzleId": "gostycyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gostycyn"
+    },
+    {
+      "day": 545,
+      "date": "2028-05-27",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 546,
+      "date": "2028-05-28",
+      "puzzleId": "rzeczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rzeczyca"
+    },
+    {
+      "day": 547,
+      "date": "2028-05-29",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 548,
+      "date": "2028-05-30",
+      "puzzleId": "checiny",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Chęciny"
+    },
+    {
+      "day": 549,
+      "date": "2028-05-31",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 550,
+      "date": "2028-06-01",
+      "puzzleId": "jastarnia",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Jastarnia"
+    },
+    {
+      "day": 551,
+      "date": "2028-06-02",
+      "puzzleId": "tarnobrzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Tarnobrzeg"
+    },
+    {
+      "day": 552,
+      "date": "2028-06-03",
+      "puzzleId": "lazy",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Łazy"
+    },
+    {
+      "day": 553,
+      "date": "2028-06-04",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 554,
+      "date": "2028-06-05",
+      "puzzleId": "strzegowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Strzegowo"
+    },
+    {
+      "day": 555,
+      "date": "2028-06-06",
+      "puzzleId": "siemianowice-slaskie",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Siemianowice Śląskie"
+    },
+    {
+      "day": 556,
+      "date": "2028-06-07",
+      "puzzleId": "zagrodno",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Zagrodno"
+    },
+    {
+      "day": 557,
+      "date": "2028-06-08",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 558,
+      "date": "2028-06-09",
+      "puzzleId": "swierzno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świerzno"
+    },
+    {
+      "day": 559,
+      "date": "2028-06-10",
+      "puzzleId": "polkowice",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Polkowice"
+    },
+    {
+      "day": 560,
+      "date": "2028-06-11",
+      "puzzleId": "baligrod",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Baligród"
+    },
+    {
+      "day": 561,
+      "date": "2028-06-12",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 562,
+      "date": "2028-06-13",
+      "puzzleId": "krupski-mlyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Krupski Młyn"
+    },
+    {
+      "day": 563,
+      "date": "2028-06-14",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 564,
+      "date": "2028-06-15",
+      "puzzleId": "medyka",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Medyka"
+    },
+    {
+      "day": 565,
+      "date": "2028-06-16",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 566,
+      "date": "2028-06-17",
+      "puzzleId": "slemien",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ślemień"
+    },
+    {
+      "day": 567,
+      "date": "2028-06-18",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 568,
+      "date": "2028-06-19",
+      "puzzleId": "dzwierzuty",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Dźwierzuty"
+    },
+    {
+      "day": 569,
+      "date": "2028-06-20",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 570,
+      "date": "2028-06-21",
+      "puzzleId": "wolczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Wołczyn"
+    },
+    {
+      "day": 571,
+      "date": "2028-06-22",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 572,
+      "date": "2028-06-23",
+      "puzzleId": "bielice",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Bielice"
+    },
+    {
+      "day": 573,
+      "date": "2028-06-24",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 574,
+      "date": "2028-06-25",
+      "puzzleId": "jordanow-slaski",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Jordanów Śląski"
+    },
+    {
+      "day": 575,
+      "date": "2028-06-26",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 576,
+      "date": "2028-06-27",
+      "puzzleId": "koscielisko",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Kościelisko"
+    },
+    {
+      "day": 577,
+      "date": "2028-06-28",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 578,
+      "date": "2028-06-29",
+      "puzzleId": "bialowieza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Białowieża"
+    },
+    {
+      "day": 579,
+      "date": "2028-06-30",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 580,
+      "date": "2028-07-01",
+      "puzzleId": "gromnik",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Gromnik"
+    },
+    {
+      "day": 581,
+      "date": "2028-07-02",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 582,
+      "date": "2028-07-03",
+      "puzzleId": "loniow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Łoniów"
+    },
+    {
+      "day": 583,
+      "date": "2028-07-04",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 584,
+      "date": "2028-07-05",
+      "puzzleId": "przerosl",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Przerośl"
+    },
+    {
+      "day": 585,
+      "date": "2028-07-06",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 586,
+      "date": "2028-07-07",
+      "puzzleId": "uniejow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Uniejów"
+    },
+    {
+      "day": 587,
+      "date": "2028-07-08",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 588,
+      "date": "2028-07-09",
+      "puzzleId": "polczyn-zdroj",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Połczyn-Zdrój"
+    },
+    {
+      "day": 589,
+      "date": "2028-07-10",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 590,
+      "date": "2028-07-11",
+      "puzzleId": "kowiesy",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kowiesy"
+    },
+    {
+      "day": 591,
+      "date": "2028-07-12",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 592,
+      "date": "2028-07-13",
+      "puzzleId": "szprotawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szprotawa"
+    },
+    {
+      "day": 593,
+      "date": "2028-07-14",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 594,
+      "date": "2028-07-15",
+      "puzzleId": "drezdenko",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Drezdenko"
+    },
+    {
+      "day": 595,
+      "date": "2028-07-16",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 596,
+      "date": "2028-07-17",
+      "puzzleId": "rajcza",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Rajcza"
+    },
+    {
+      "day": 597,
+      "date": "2028-07-18",
+      "puzzleId": "wschowa",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Wschowa"
+    },
+    {
+      "day": 598,
+      "date": "2028-07-19",
+      "puzzleId": "radkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Radków"
+    },
+    {
+      "day": 599,
+      "date": "2028-07-20",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 600,
+      "date": "2028-07-21",
+      "puzzleId": "cmielow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ćmielów"
+    },
+    {
+      "day": 601,
+      "date": "2028-07-22",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 602,
+      "date": "2028-07-23",
+      "puzzleId": "byczyna",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Byczyna"
+    },
+    {
+      "day": 603,
+      "date": "2028-07-24",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 604,
+      "date": "2028-07-25",
+      "puzzleId": "stara-kiszewa",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Stara Kiszewa"
+    },
+    {
+      "day": 605,
+      "date": "2028-07-26",
+      "puzzleId": "zagan",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Żagań"
+    },
+    {
+      "day": 606,
+      "date": "2028-07-27",
+      "puzzleId": "fabianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Fabianki"
+    },
+    {
+      "day": 607,
+      "date": "2028-07-28",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 608,
+      "date": "2028-07-29",
+      "puzzleId": "galewice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Galewice"
+    },
+    {
+      "day": 609,
+      "date": "2028-07-30",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 610,
+      "date": "2028-07-31",
+      "puzzleId": "sosnowka",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Sosnówka"
+    },
+    {
+      "day": 611,
+      "date": "2028-08-01",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 612,
+      "date": "2028-08-02",
+      "puzzleId": "jerzmanowice-przeginia",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jerzmanowice-Przeginia"
+    },
+    {
+      "day": 613,
+      "date": "2028-08-03",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 614,
+      "date": "2028-08-04",
+      "puzzleId": "krzymow",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Krzymów"
+    },
+    {
+      "day": 615,
+      "date": "2028-08-05",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 616,
+      "date": "2028-08-06",
+      "puzzleId": "kleszczow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kleszczów"
+    },
+    {
+      "day": 617,
+      "date": "2028-08-07",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 618,
+      "date": "2028-08-08",
+      "puzzleId": "wiskitki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiskitki"
+    },
+    {
+      "day": 619,
+      "date": "2028-08-09",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 620,
+      "date": "2028-08-10",
+      "puzzleId": "reczno",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Ręczno"
+    },
+    {
+      "day": 621,
+      "date": "2028-08-11",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 622,
+      "date": "2028-08-12",
+      "puzzleId": "pielgrzymka",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Pielgrzymka"
+    },
+    {
+      "day": 623,
+      "date": "2028-08-13",
+      "puzzleId": "pobiedziska",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Pobiedziska"
+    },
+    {
+      "day": 624,
+      "date": "2028-08-14",
+      "puzzleId": "rusiec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rusiec"
+    },
+    {
+      "day": 625,
+      "date": "2028-08-15",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 626,
+      "date": "2028-08-16",
+      "puzzleId": "trzciana",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Trzciana"
+    },
+    {
+      "day": 627,
+      "date": "2028-08-17",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 628,
+      "date": "2028-08-18",
+      "puzzleId": "bialopole",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Białopole"
+    },
+    {
+      "day": 629,
+      "date": "2028-08-19",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 630,
+      "date": "2028-08-20",
+      "puzzleId": "brzezno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Brzeżno"
+    },
+    {
+      "day": 631,
+      "date": "2028-08-21",
+      "puzzleId": "gorzow-wielkopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Gorzów Wielkopolski"
+    },
+    {
+      "day": 632,
+      "date": "2028-08-22",
+      "puzzleId": "olsztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Olsztynek"
+    },
+    {
+      "day": 633,
+      "date": "2028-08-23",
+      "puzzleId": "boleslawiec",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Bolesławiec"
+    },
+    {
+      "day": 634,
+      "date": "2028-08-24",
+      "puzzleId": "komancza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Komańcza"
+    },
+    {
+      "day": 635,
+      "date": "2028-08-25",
+      "puzzleId": "lapy",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łapy"
+    },
+    {
+      "day": 636,
+      "date": "2028-08-26",
+      "puzzleId": "iwaniska",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Iwaniska"
+    },
+    {
+      "day": 637,
+      "date": "2028-08-27",
+      "puzzleId": "prudnik",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Prudnik"
+    },
+    {
+      "day": 638,
+      "date": "2028-08-28",
+      "puzzleId": "ornontowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ornontowice"
+    },
+    {
+      "day": 639,
+      "date": "2028-08-29",
+      "puzzleId": "gryfino",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Gryfino"
+    },
+    {
+      "day": 640,
+      "date": "2028-08-30",
+      "puzzleId": "lagiewniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Łagiewniki"
+    },
+    {
+      "day": 641,
+      "date": "2028-08-31",
+      "puzzleId": "opole",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Opole"
+    },
+    {
+      "day": 642,
+      "date": "2028-09-01",
+      "puzzleId": "zwierzyniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Zwierzyniec"
+    },
+    {
+      "day": 643,
+      "date": "2028-09-02",
+      "puzzleId": "zakopane",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Zakopane"
+    },
+    {
+      "day": 644,
+      "date": "2028-09-03",
+      "puzzleId": "gasawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gąsawa"
+    },
+    {
+      "day": 645,
+      "date": "2028-09-04",
+      "puzzleId": "karpacz",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Karpacz"
+    },
+    {
+      "day": 646,
+      "date": "2028-09-05",
+      "puzzleId": "filipow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Filipów"
+    },
+    {
+      "day": 647,
+      "date": "2028-09-06",
+      "puzzleId": "tarnow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Tarnów"
+    },
+    {
+      "day": 648,
+      "date": "2028-09-07",
+      "puzzleId": "trawniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Trawniki"
+    },
+    {
+      "day": 649,
+      "date": "2028-09-08",
+      "puzzleId": "kielce",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Kielce"
+    },
+    {
+      "day": 650,
+      "date": "2028-09-09",
+      "puzzleId": "lutowiska",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Lutowiska"
+    },
+    {
+      "day": 651,
+      "date": "2028-09-10",
+      "puzzleId": "szczecin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Szczecin"
+    },
+    {
+      "day": 652,
+      "date": "2028-09-11",
+      "puzzleId": "tykocin",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Tykocin"
+    },
+    {
+      "day": 653,
+      "date": "2028-09-12",
+      "puzzleId": "andrychow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Andrychów"
+    },
+    {
+      "day": 654,
+      "date": "2028-09-13",
+      "puzzleId": "ogrodzieniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ogrodzieniec"
+    },
+    {
+      "day": 655,
+      "date": "2028-09-14",
+      "puzzleId": "strzegom",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Strzegom"
+    },
+    {
+      "day": 656,
+      "date": "2028-09-15",
+      "puzzleId": "brenna",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Brenna"
+    },
+    {
+      "day": 657,
+      "date": "2028-09-16",
+      "puzzleId": "konstancin-jeziorna",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Konstancin-Jeziorna"
+    },
+    {
+      "day": 658,
+      "date": "2028-09-17",
+      "puzzleId": "krosnice",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Krośnice"
+    },
+    {
+      "day": 659,
+      "date": "2028-09-18",
+      "puzzleId": "kartuzy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kartuzy"
+    },
+    {
+      "day": 660,
+      "date": "2028-09-19",
+      "puzzleId": "gidle",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Gidle"
+    },
+    {
+      "day": 661,
+      "date": "2028-09-20",
+      "puzzleId": "nowa-sarzyna",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Nowa Sarzyna"
+    },
+    {
+      "day": 662,
+      "date": "2028-09-21",
+      "puzzleId": "wiazowna",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiązowna"
+    },
+    {
+      "day": 663,
+      "date": "2028-09-22",
+      "puzzleId": "bilgoraj",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biłgoraj"
+    },
+    {
+      "day": 664,
+      "date": "2028-09-23",
+      "puzzleId": "torzym",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Torzym"
+    },
+    {
+      "day": 665,
+      "date": "2028-09-24",
+      "puzzleId": "kolbudy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kolbudy"
+    },
+    {
+      "day": 666,
+      "date": "2028-09-25",
+      "puzzleId": "uscie-gorlickie",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Uście Gorlickie"
+    },
+    {
+      "day": 667,
+      "date": "2028-09-26",
+      "puzzleId": "police",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Police"
+    },
+    {
+      "day": 668,
+      "date": "2028-09-27",
+      "puzzleId": "kwilcz",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kwilcz"
+    },
+    {
+      "day": 669,
+      "date": "2028-09-28",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 670,
+      "date": "2028-09-29",
+      "puzzleId": "miasteczko-krajenskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Miasteczko Krajeńskie"
+    },
+    {
+      "day": 671,
+      "date": "2028-09-30",
+      "puzzleId": "zielona-gora",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Zielona Góra"
+    },
+    {
+      "day": 672,
+      "date": "2028-10-01",
+      "puzzleId": "koden",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kodeń"
+    },
+    {
+      "day": 673,
+      "date": "2028-10-02",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 674,
+      "date": "2028-10-03",
+      "puzzleId": "bukowina-tatrzanska",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bukowina Tatrzańska"
+    },
+    {
+      "day": 675,
+      "date": "2028-10-04",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 676,
+      "date": "2028-10-05",
+      "puzzleId": "kazimierz-dolny",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kazimierz Dolny"
+    },
+    {
+      "day": 677,
+      "date": "2028-10-06",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 678,
+      "date": "2028-10-07",
+      "puzzleId": "karlino",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Karlino"
+    },
+    {
+      "day": 679,
+      "date": "2028-10-08",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 680,
+      "date": "2028-10-09",
+      "puzzleId": "stawiski",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Stawiski"
+    },
+    {
+      "day": 681,
+      "date": "2028-10-10",
+      "puzzleId": "szubin",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Szubin"
+    },
+    {
+      "day": 682,
+      "date": "2028-10-11",
+      "puzzleId": "slaboszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Słaboszów"
+    },
+    {
+      "day": 683,
+      "date": "2028-10-12",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 684,
+      "date": "2028-10-13",
+      "puzzleId": "kleczew",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kleczew"
+    },
+    {
+      "day": 685,
+      "date": "2028-10-14",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 686,
+      "date": "2028-10-15",
+      "puzzleId": "jonkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Jonkowo"
+    },
+    {
+      "day": 687,
+      "date": "2028-10-16",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 688,
+      "date": "2028-10-17",
+      "puzzleId": "stary-zamosc",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Stary Zamość"
+    },
+    {
+      "day": 689,
+      "date": "2028-10-18",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 690,
+      "date": "2028-10-19",
+      "puzzleId": "witnica",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Witnica"
+    },
+    {
+      "day": 691,
+      "date": "2028-10-20",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 692,
+      "date": "2028-10-21",
+      "puzzleId": "miastko",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Miastko"
+    },
+    {
+      "day": 693,
+      "date": "2028-10-22",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 694,
+      "date": "2028-10-23",
+      "puzzleId": "glowczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Główczyce"
+    },
+    {
+      "day": 695,
+      "date": "2028-10-24",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 696,
+      "date": "2028-10-25",
+      "puzzleId": "bobowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bobowa"
+    },
+    {
+      "day": 697,
+      "date": "2028-10-26",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 698,
+      "date": "2028-10-27",
+      "puzzleId": "mikolajki",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mikołajki"
+    },
+    {
+      "day": 699,
+      "date": "2028-10-28",
+      "puzzleId": "ustron",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ustroń"
+    },
+    {
+      "day": 700,
+      "date": "2028-10-29",
+      "puzzleId": "dobre",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Dobre"
+    },
+    {
+      "day": 701,
+      "date": "2028-10-30",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 702,
+      "date": "2028-10-31",
+      "puzzleId": "szczaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szczaniec"
+    },
+    {
+      "day": 703,
+      "date": "2028-11-01",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 704,
+      "date": "2028-11-02",
+      "puzzleId": "boguty-pianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Boguty-Pianki"
+    },
+    {
+      "day": 705,
+      "date": "2028-11-03",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 706,
+      "date": "2028-11-04",
+      "puzzleId": "ksiaz-wielkopolski",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Książ Wielkopolski"
+    },
+    {
+      "day": 707,
+      "date": "2028-11-05",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 708,
+      "date": "2028-11-06",
+      "puzzleId": "klonowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Klonowa"
+    },
+    {
+      "day": 709,
+      "date": "2028-11-07",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 710,
+      "date": "2028-11-08",
+      "puzzleId": "gniewino",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Gniewino"
+    },
+    {
+      "day": 711,
+      "date": "2028-11-09",
+      "puzzleId": "szubin",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Szubin"
+    },
+    {
+      "day": 712,
+      "date": "2028-11-10",
+      "puzzleId": "oleszyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Oleszyce"
+    },
+    {
+      "day": 713,
+      "date": "2028-11-11",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 714,
+      "date": "2028-11-12",
+      "puzzleId": "ustronie-morskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Ustronie Morskie"
+    },
+    {
+      "day": 715,
+      "date": "2028-11-13",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 716,
+      "date": "2028-11-14",
+      "puzzleId": "kcynia",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Kcynia"
+    },
+    {
+      "day": 717,
+      "date": "2028-11-15",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 718,
+      "date": "2028-11-16",
+      "puzzleId": "lubsza",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Lubsza"
+    },
+    {
+      "day": 719,
+      "date": "2028-11-17",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 720,
+      "date": "2028-11-18",
+      "puzzleId": "bojadla",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bojadła"
+    },
+    {
+      "day": 721,
+      "date": "2028-11-19",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 722,
+      "date": "2028-11-20",
+      "puzzleId": "komprachcice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Komprachcice"
+    },
+    {
+      "day": 723,
+      "date": "2028-11-21",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 724,
+      "date": "2028-11-22",
+      "puzzleId": "suleczyno",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Sulęczyno"
+    },
+    {
+      "day": 725,
+      "date": "2028-11-23",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 726,
+      "date": "2028-11-24",
+      "puzzleId": "leszno",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Leszno"
+    },
+    {
+      "day": 727,
+      "date": "2028-11-25",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 728,
+      "date": "2028-11-26",
+      "puzzleId": "wiecbork",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Więcbork"
+    },
+    {
+      "day": 729,
+      "date": "2028-11-27",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 730,
+      "date": "2028-11-28",
+      "puzzleId": "pelczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Pełczyce"
+    },
+    {
+      "day": 731,
+      "date": "2028-11-29",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 732,
+      "date": "2028-11-30",
+      "puzzleId": "leczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łęczyca"
+    },
+    {
+      "day": 733,
+      "date": "2028-12-01",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 734,
+      "date": "2028-12-02",
+      "puzzleId": "bisztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bisztynek"
+    },
+    {
+      "day": 735,
+      "date": "2028-12-03",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 736,
+      "date": "2028-12-04",
+      "puzzleId": "gogolin",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Gogolin"
+    },
+    {
+      "day": 737,
+      "date": "2028-12-05",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 738,
+      "date": "2028-12-06",
+      "puzzleId": "czyzew",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czyżew"
+    },
+    {
+      "day": 739,
+      "date": "2028-12-07",
+      "puzzleId": "tarnobrzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Tarnobrzeg"
+    },
+    {
+      "day": 740,
+      "date": "2028-12-08",
+      "puzzleId": "trojanow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Trojanów"
+    },
+    {
+      "day": 741,
+      "date": "2028-12-09",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 742,
+      "date": "2028-12-10",
+      "puzzleId": "reszel",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Reszel"
+    },
+    {
+      "day": 743,
+      "date": "2028-12-11",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 744,
+      "date": "2028-12-12",
+      "puzzleId": "radziechowy-wieprz",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Radziechowy-Wieprz"
+    },
+    {
+      "day": 745,
+      "date": "2028-12-13",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 746,
+      "date": "2028-12-14",
+      "puzzleId": "paczkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Paczków"
+    },
+    {
+      "day": 747,
+      "date": "2028-12-15",
+      "puzzleId": "polkowice",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Polkowice"
+    },
+    {
+      "day": 748,
+      "date": "2028-12-16",
+      "puzzleId": "biala-podlaska",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biała Podlaska"
+    },
+    {
+      "day": 749,
+      "date": "2028-12-17",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 750,
+      "date": "2028-12-18",
+      "puzzleId": "czeremcha",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Czeremcha"
+    },
+    {
+      "day": 751,
+      "date": "2028-12-19",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 752,
+      "date": "2028-12-20",
+      "puzzleId": "lagow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Łagów"
+    },
+    {
+      "day": 753,
+      "date": "2028-12-21",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 754,
+      "date": "2028-12-22",
+      "puzzleId": "resko",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Resko"
+    },
+    {
+      "day": 755,
+      "date": "2028-12-23",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 756,
+      "date": "2028-12-24",
+      "puzzleId": "stary-dzikow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Stary Dzików"
+    },
+    {
+      "day": 757,
+      "date": "2028-12-25",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 758,
+      "date": "2028-12-26",
+      "puzzleId": "klwow",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Klwów"
+    },
+    {
+      "day": 759,
+      "date": "2028-12-27",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 760,
+      "date": "2028-12-28",
+      "puzzleId": "bobrowniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Bobrowniki"
+    },
+    {
+      "day": 761,
+      "date": "2028-12-29",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 762,
+      "date": "2028-12-30",
+      "puzzleId": "branice",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Branice"
+    },
+    {
+      "day": 763,
+      "date": "2028-12-31",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 764,
+      "date": "2029-01-01",
+      "puzzleId": "sulmierzyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Sulmierzyce"
+    },
+    {
+      "day": 765,
+      "date": "2029-01-02",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 766,
+      "date": "2029-01-03",
+      "puzzleId": "kroscienko-wyzne",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Krościenko Wyżne"
+    },
+    {
+      "day": 767,
+      "date": "2029-01-04",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 768,
+      "date": "2029-01-05",
+      "puzzleId": "przystajn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Przystajń"
+    },
+    {
+      "day": 769,
+      "date": "2029-01-06",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 770,
+      "date": "2029-01-07",
+      "puzzleId": "punsk",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Puńsk"
+    },
+    {
+      "day": 771,
+      "date": "2029-01-08",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 772,
+      "date": "2029-01-09",
+      "puzzleId": "sliwice",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Śliwice"
+    },
+    {
+      "day": 773,
+      "date": "2029-01-10",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 774,
+      "date": "2029-01-11",
+      "puzzleId": "firlej",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Firlej"
+    },
+    {
+      "day": 775,
+      "date": "2029-01-12",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 776,
+      "date": "2029-01-13",
+      "puzzleId": "cisna",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Cisna"
+    },
+    {
+      "day": 777,
+      "date": "2029-01-14",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 778,
+      "date": "2029-01-15",
+      "puzzleId": "piekoszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Piekoszów"
+    },
+    {
+      "day": 779,
+      "date": "2029-01-16",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 780,
+      "date": "2029-01-17",
+      "puzzleId": "wasosz",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Wąsosz"
+    },
+    {
+      "day": 781,
+      "date": "2029-01-18",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 782,
+      "date": "2029-01-19",
+      "puzzleId": "korfantow",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Korfantów"
+    },
+    {
+      "day": 783,
+      "date": "2029-01-20",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 784,
+      "date": "2029-01-21",
+      "puzzleId": "zagnansk",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Zagnańsk"
+    },
+    {
+      "day": 785,
+      "date": "2029-01-22",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 786,
+      "date": "2029-01-23",
+      "puzzleId": "winsko",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Wińsko"
+    },
+    {
+      "day": 787,
+      "date": "2029-01-24",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 788,
+      "date": "2029-01-25",
+      "puzzleId": "bogdaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Bogdaniec"
+    },
+    {
+      "day": 789,
+      "date": "2029-01-26",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 790,
+      "date": "2029-01-27",
+      "puzzleId": "lesniowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Leśniowice"
+    },
+    {
+      "day": 791,
+      "date": "2029-01-28",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 792,
+      "date": "2029-01-29",
+      "puzzleId": "godkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Godkowo"
+    },
+    {
+      "day": 793,
+      "date": "2029-01-30",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 794,
+      "date": "2029-01-31",
+      "puzzleId": "wielopole-skrzynskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Wielopole Skrzyńskie"
+    },
+    {
+      "day": 795,
+      "date": "2029-02-01",
+      "puzzleId": "zagan",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Żagań"
+    },
+    {
+      "day": 796,
+      "date": "2029-02-02",
+      "puzzleId": "nowy-korczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Nowy Korczyn"
+    },
+    {
+      "day": 797,
+      "date": "2029-02-03",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 798,
+      "date": "2029-02-04",
+      "puzzleId": "lelkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Lelkowo"
+    },
+    {
+      "day": 799,
+      "date": "2029-02-05",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 800,
+      "date": "2029-02-06",
+      "puzzleId": "gostycyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gostycyn"
+    },
+    {
+      "day": 801,
+      "date": "2029-02-07",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 802,
+      "date": "2029-02-08",
+      "puzzleId": "bobowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Bobowo"
+    },
+    {
+      "day": 803,
+      "date": "2029-02-09",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 804,
+      "date": "2029-02-10",
+      "puzzleId": "santok",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Santok"
+    },
+    {
+      "day": 805,
+      "date": "2029-02-11",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 806,
+      "date": "2029-02-12",
+      "puzzleId": "walce",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Walce"
+    },
+    {
+      "day": 807,
+      "date": "2029-02-13",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 808,
+      "date": "2029-02-14",
+      "puzzleId": "slesin",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Ślesin"
+    },
+    {
+      "day": 809,
+      "date": "2029-02-15",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 810,
+      "date": "2029-02-16",
+      "puzzleId": "nekla",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Nekla"
+    },
+    {
+      "day": 811,
+      "date": "2029-02-17",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 812,
+      "date": "2029-02-18",
+      "puzzleId": "klimontow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Klimontów"
+    },
+    {
+      "day": 813,
+      "date": "2029-02-19",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 814,
+      "date": "2029-02-20",
+      "puzzleId": "ploskinia",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Płoskinia"
+    },
+    {
+      "day": 815,
+      "date": "2029-02-21",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 816,
+      "date": "2029-02-22",
+      "puzzleId": "szypliszki",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Szypliszki"
+    },
+    {
+      "day": 817,
+      "date": "2029-02-23",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 818,
+      "date": "2029-02-24",
+      "puzzleId": "lesniowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Leśniowice"
+    },
+    {
+      "day": 819,
+      "date": "2029-02-25",
+      "puzzleId": "gorzow-wielkopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Gorzów Wielkopolski"
+    },
+    {
+      "day": 820,
+      "date": "2029-02-26",
+      "puzzleId": "godkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Godkowo"
+    },
+    {
+      "day": 821,
+      "date": "2029-02-27",
+      "puzzleId": "boleslawiec",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Bolesławiec"
+    },
+    {
+      "day": 822,
+      "date": "2029-02-28",
+      "puzzleId": "wielopole-skrzynskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Wielopole Skrzyńskie"
+    },
+    {
+      "day": 823,
+      "date": "2029-03-01",
+      "puzzleId": "lapy",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łapy"
+    },
+    {
+      "day": 824,
+      "date": "2029-03-02",
+      "puzzleId": "nowy-korczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Nowy Korczyn"
+    },
+    {
+      "day": 825,
+      "date": "2029-03-03",
+      "puzzleId": "prudnik",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Prudnik"
+    },
+    {
+      "day": 826,
+      "date": "2029-03-04",
+      "puzzleId": "lelkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Lelkowo"
+    },
+    {
+      "day": 827,
+      "date": "2029-03-05",
+      "puzzleId": "gryfino",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Gryfino"
+    },
+    {
+      "day": 828,
+      "date": "2029-03-06",
+      "puzzleId": "gostycyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gostycyn"
+    },
+    {
+      "day": 829,
+      "date": "2029-03-07",
+      "puzzleId": "opole",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Opole"
+    },
+    {
+      "day": 830,
+      "date": "2029-03-08",
+      "puzzleId": "rzeczyca",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rzeczyca"
+    },
+    {
+      "day": 831,
+      "date": "2029-03-09",
+      "puzzleId": "zakopane",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Zakopane"
+    },
+    {
+      "day": 832,
+      "date": "2029-03-10",
+      "puzzleId": "checiny",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Chęciny"
+    },
+    {
+      "day": 833,
+      "date": "2029-03-11",
+      "puzzleId": "karpacz",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Karpacz"
+    },
+    {
+      "day": 834,
+      "date": "2029-03-12",
+      "puzzleId": "jastarnia",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Jastarnia"
+    },
+    {
+      "day": 835,
+      "date": "2029-03-13",
+      "puzzleId": "tarnow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Tarnów"
+    },
+    {
+      "day": 836,
+      "date": "2029-03-14",
+      "puzzleId": "lazy",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Łazy"
+    },
+    {
+      "day": 837,
+      "date": "2029-03-15",
+      "puzzleId": "kielce",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Kielce"
+    },
+    {
+      "day": 838,
+      "date": "2029-03-16",
+      "puzzleId": "strzegowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Strzegowo"
+    },
+    {
+      "day": 839,
+      "date": "2029-03-17",
+      "puzzleId": "szczecin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Szczecin"
+    },
+    {
+      "day": 840,
+      "date": "2029-03-18",
+      "puzzleId": "zagrodno",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Zagrodno"
+    },
+    {
+      "day": 841,
+      "date": "2029-03-19",
+      "puzzleId": "andrychow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Andrychów"
+    },
+    {
+      "day": 842,
+      "date": "2029-03-20",
+      "puzzleId": "swierzno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świerzno"
+    },
+    {
+      "day": 843,
+      "date": "2029-03-21",
+      "puzzleId": "ustron",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ustroń"
+    },
+    {
+      "day": 844,
+      "date": "2029-03-22",
+      "puzzleId": "baligrod",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Baligród"
+    },
+    {
+      "day": 845,
+      "date": "2029-03-23",
+      "puzzleId": "strzegom",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Strzegom"
+    },
+    {
+      "day": 846,
+      "date": "2029-03-24",
+      "puzzleId": "krupski-mlyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Krupski Młyn"
+    },
+    {
+      "day": 847,
+      "date": "2029-03-25",
+      "puzzleId": "konstancin-jeziorna",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Konstancin-Jeziorna"
+    },
+    {
+      "day": 848,
+      "date": "2029-03-26",
+      "puzzleId": "medyka",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Medyka"
+    },
+    {
+      "day": 849,
+      "date": "2029-03-27",
+      "puzzleId": "kartuzy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kartuzy"
+    },
+    {
+      "day": 850,
+      "date": "2029-03-28",
+      "puzzleId": "slemien",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ślemień"
+    },
+    {
+      "day": 851,
+      "date": "2029-03-29",
+      "puzzleId": "nowa-sarzyna",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Nowa Sarzyna"
+    },
+    {
+      "day": 852,
+      "date": "2029-03-30",
+      "puzzleId": "dzwierzuty",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Dźwierzuty"
+    },
+    {
+      "day": 853,
+      "date": "2029-03-31",
+      "puzzleId": "bilgoraj",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Biłgoraj"
+    },
+    {
+      "day": 854,
+      "date": "2029-04-01",
+      "puzzleId": "wolczyn",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Wołczyn"
+    },
+    {
+      "day": 855,
+      "date": "2029-04-02",
+      "puzzleId": "kolbudy",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kolbudy"
+    },
+    {
+      "day": 856,
+      "date": "2029-04-03",
+      "puzzleId": "bielice",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Bielice"
+    },
+    {
+      "day": 857,
+      "date": "2029-04-04",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 858,
+      "date": "2029-04-05",
+      "puzzleId": "jordanow-slaski",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Jordanów Śląski"
+    },
+    {
+      "day": 859,
+      "date": "2029-04-06",
+      "puzzleId": "zielona-gora",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Zielona Góra"
+    },
+    {
+      "day": 860,
+      "date": "2029-04-07",
+      "puzzleId": "koscielisko",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Kościelisko"
+    },
+    {
+      "day": 861,
+      "date": "2029-04-08",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 862,
+      "date": "2029-04-09",
+      "puzzleId": "bobowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Bobowo"
+    },
+    {
+      "day": 863,
+      "date": "2029-04-10",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 864,
+      "date": "2029-04-11",
+      "puzzleId": "bialowieza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Białowieża"
+    },
+    {
+      "day": 865,
+      "date": "2029-04-12",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 866,
+      "date": "2029-04-13",
+      "puzzleId": "loniow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Łoniów"
+    },
+    {
+      "day": 867,
+      "date": "2029-04-14",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 868,
+      "date": "2029-04-15",
+      "puzzleId": "przerosl",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Przerośl"
+    },
+    {
+      "day": 869,
+      "date": "2029-04-16",
+      "puzzleId": "siemianowice-slaskie",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Siemianowice Śląskie"
+    },
+    {
+      "day": 870,
+      "date": "2029-04-17",
+      "puzzleId": "uniejow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Uniejów"
+    },
+    {
+      "day": 871,
+      "date": "2029-04-18",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 872,
+      "date": "2029-04-19",
+      "puzzleId": "santok",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Santok"
+    },
+    {
+      "day": 873,
+      "date": "2029-04-20",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 874,
+      "date": "2029-04-21",
+      "puzzleId": "polczyn-zdroj",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Połczyn-Zdrój"
+    },
+    {
+      "day": 875,
+      "date": "2029-04-22",
+      "puzzleId": "pobiedziska",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Pobiedziska"
+    },
+    {
+      "day": 876,
+      "date": "2029-04-23",
+      "puzzleId": "kowiesy",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kowiesy"
+    },
+    {
+      "day": 877,
+      "date": "2029-04-24",
+      "puzzleId": "police",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Police"
+    },
+    {
+      "day": 878,
+      "date": "2029-04-25",
+      "puzzleId": "szprotawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szprotawa"
+    },
+    {
+      "day": 879,
+      "date": "2029-04-26",
+      "puzzleId": "krasnik",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kraśnik"
+    },
+    {
+      "day": 880,
+      "date": "2029-04-27",
+      "puzzleId": "drezdenko",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Drezdenko"
+    },
+    {
+      "day": 881,
+      "date": "2029-04-28",
+      "puzzleId": "lask",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Łask"
+    },
+    {
+      "day": 882,
+      "date": "2029-04-29",
+      "puzzleId": "rajcza",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Rajcza"
+    },
+    {
+      "day": 883,
+      "date": "2029-04-30",
+      "puzzleId": "jordanow",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jordanów"
+    },
+    {
+      "day": 884,
+      "date": "2029-05-01",
+      "puzzleId": "radkow",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Radków"
+    },
+    {
+      "day": 885,
+      "date": "2029-05-02",
+      "puzzleId": "wieliczka",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wieliczka"
+    },
+    {
+      "day": 886,
+      "date": "2029-05-03",
+      "puzzleId": "cmielow",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ćmielów"
+    },
+    {
+      "day": 887,
+      "date": "2029-05-04",
+      "puzzleId": "bartoszyce",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Bartoszyce"
+    },
+    {
+      "day": 888,
+      "date": "2029-05-05",
+      "puzzleId": "byczyna",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Byczyna"
+    },
+    {
+      "day": 889,
+      "date": "2029-05-06",
+      "puzzleId": "grudziadz",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Grudziądz"
+    },
+    {
+      "day": 890,
+      "date": "2029-05-07",
+      "puzzleId": "stara-kiszewa",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Stara Kiszewa"
+    },
+    {
+      "day": 891,
+      "date": "2029-05-08",
+      "puzzleId": "gizycko",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Giżycko"
+    },
+    {
+      "day": 892,
+      "date": "2029-05-09",
+      "puzzleId": "fabianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Fabianki"
+    },
+    {
+      "day": 893,
+      "date": "2029-05-10",
+      "puzzleId": "leczna",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Łęczna"
+    },
+    {
+      "day": 894,
+      "date": "2029-05-11",
+      "puzzleId": "galewice",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Galewice"
+    },
+    {
+      "day": 895,
+      "date": "2029-05-12",
+      "puzzleId": "darlowo",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Darłowo"
+    },
+    {
+      "day": 896,
+      "date": "2029-05-13",
+      "puzzleId": "sosnowka",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Sosnówka"
+    },
+    {
+      "day": 897,
+      "date": "2029-05-14",
+      "puzzleId": "legionowo",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Legionowo"
+    },
+    {
+      "day": 898,
+      "date": "2029-05-15",
+      "puzzleId": "jerzmanowice-przeginia",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Jerzmanowice-Przeginia"
+    },
+    {
+      "day": 899,
+      "date": "2029-05-16",
+      "puzzleId": "zambrow",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Zambrów"
+    },
+    {
+      "day": 900,
+      "date": "2029-05-17",
+      "puzzleId": "krzymow",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Krzymów"
+    },
+    {
+      "day": 901,
+      "date": "2029-05-18",
+      "puzzleId": "suwalki",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Suwałki"
+    },
+    {
+      "day": 902,
+      "date": "2029-05-19",
+      "puzzleId": "kleszczow",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Kleszczów"
+    },
+    {
+      "day": 903,
+      "date": "2029-05-20",
+      "puzzleId": "tuchola",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Tuchola"
+    },
+    {
+      "day": 904,
+      "date": "2029-05-21",
+      "puzzleId": "walce",
+      "bucket": "niszowa",
+      "voivodeshipId": "opolskie",
+      "gmina": "Walce"
+    },
+    {
+      "day": 905,
+      "date": "2029-05-22",
+      "puzzleId": "wolbrom",
+      "bucket": "popularna",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Wolbrom"
+    },
+    {
+      "day": 906,
+      "date": "2029-05-23",
+      "puzzleId": "wiskitki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiskitki"
+    },
+    {
+      "day": 907,
+      "date": "2029-05-24",
+      "puzzleId": "brzeg",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Brzeg"
+    },
+    {
+      "day": 908,
+      "date": "2029-05-25",
+      "puzzleId": "reczno",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Ręczno"
+    },
+    {
+      "day": 909,
+      "date": "2029-05-26",
+      "puzzleId": "kowary",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Kowary"
+    },
+    {
+      "day": 910,
+      "date": "2029-05-27",
+      "puzzleId": "rusiec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Rusiec"
+    },
+    {
+      "day": 911,
+      "date": "2029-05-28",
+      "puzzleId": "nowy-dwor-mazowiecki",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Nowy Dwór Mazowiecki"
+    },
+    {
+      "day": 912,
+      "date": "2029-05-29",
+      "puzzleId": "trzciana",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Trzciana"
+    },
+    {
+      "day": 913,
+      "date": "2029-05-30",
+      "puzzleId": "komorniki",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Komorniki"
+    },
+    {
+      "day": 914,
+      "date": "2029-05-31",
+      "puzzleId": "bialopole",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Białopole"
+    },
+    {
+      "day": 915,
+      "date": "2029-06-01",
+      "puzzleId": "konskie",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Końskie"
+    },
+    {
+      "day": 916,
+      "date": "2029-06-02",
+      "puzzleId": "brzezno",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Brzeżno"
+    },
+    {
+      "day": 917,
+      "date": "2029-06-03",
+      "puzzleId": "bielsko-biala",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Bielsko-Biała"
+    },
+    {
+      "day": 918,
+      "date": "2029-06-04",
+      "puzzleId": "olsztynek",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Olsztynek"
+    },
+    {
+      "day": 919,
+      "date": "2029-06-05",
+      "puzzleId": "leba",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Łeba"
+    },
+    {
+      "day": 920,
+      "date": "2029-06-06",
+      "puzzleId": "komancza",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Komańcza"
+    },
+    {
+      "day": 921,
+      "date": "2029-06-07",
+      "puzzleId": "wisla",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Wisła"
+    },
+    {
+      "day": 922,
+      "date": "2029-06-08",
+      "puzzleId": "iwaniska",
+      "bucket": "niszowa",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Iwaniska"
+    },
+    {
+      "day": 923,
+      "date": "2029-06-09",
+      "puzzleId": "obrowo",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Obrowo"
+    },
+    {
+      "day": 924,
+      "date": "2029-06-10",
+      "puzzleId": "ornontowice",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ornontowice"
+    },
+    {
+      "day": 925,
+      "date": "2029-06-11",
+      "puzzleId": "piaseczno",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Piaseczno"
+    },
+    {
+      "day": 926,
+      "date": "2029-06-12",
+      "puzzleId": "lagiewniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Łagiewniki"
+    },
+    {
+      "day": 927,
+      "date": "2029-06-13",
+      "puzzleId": "swarzedz",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Swarzędz"
+    },
+    {
+      "day": 928,
+      "date": "2029-06-14",
+      "puzzleId": "zwierzyniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Zwierzyniec"
+    },
+    {
+      "day": 929,
+      "date": "2029-06-15",
+      "puzzleId": "elblag",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Elbląg"
+    },
+    {
+      "day": 930,
+      "date": "2029-06-16",
+      "puzzleId": "gasawa",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Gąsawa"
+    },
+    {
+      "day": 931,
+      "date": "2029-06-17",
+      "puzzleId": "busko-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Busko-Zdrój"
+    },
+    {
+      "day": 932,
+      "date": "2029-06-18",
+      "puzzleId": "filipow",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Filipów"
+    },
+    {
+      "day": 933,
+      "date": "2029-06-19",
+      "puzzleId": "jastrzebie-zdroj",
+      "bucket": "popularna",
+      "voivodeshipId": "slaskie",
+      "gmina": "Jastrzębie-Zdrój"
+    },
+    {
+      "day": 934,
+      "date": "2029-06-20",
+      "puzzleId": "trawniki",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Trawniki"
+    },
+    {
+      "day": 935,
+      "date": "2029-06-21",
+      "puzzleId": "ostrowiec-swietokrzyski",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Ostrowiec Świętokrzyski"
+    },
+    {
+      "day": 936,
+      "date": "2029-06-22",
+      "puzzleId": "lutowiska",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Lutowiska"
+    },
+    {
+      "day": 937,
+      "date": "2029-06-23",
+      "puzzleId": "plock",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Płock"
+    },
+    {
+      "day": 938,
+      "date": "2029-06-24",
+      "puzzleId": "tykocin",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Tykocin"
+    },
+    {
+      "day": 939,
+      "date": "2029-06-25",
+      "puzzleId": "pruszcz-gdanski",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Pruszcz Gdański"
+    },
+    {
+      "day": 940,
+      "date": "2029-06-26",
+      "puzzleId": "ogrodzieniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Ogrodzieniec"
+    },
+    {
+      "day": 941,
+      "date": "2029-06-27",
+      "puzzleId": "piotrkow-trybunalski",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Piotrków Trybunalski"
+    },
+    {
+      "day": 942,
+      "date": "2029-06-28",
+      "puzzleId": "brenna",
+      "bucket": "niszowa",
+      "voivodeshipId": "slaskie",
+      "gmina": "Brenna"
+    },
+    {
+      "day": 943,
+      "date": "2029-06-29",
+      "puzzleId": "mragowo",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mrągowo"
+    },
+    {
+      "day": 944,
+      "date": "2029-06-30",
+      "puzzleId": "krosnice",
+      "bucket": "niszowa",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Krośnice"
+    },
+    {
+      "day": 945,
+      "date": "2029-07-01",
+      "puzzleId": "kwidzyn",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Kwidzyn"
+    },
+    {
+      "day": 946,
+      "date": "2029-07-02",
+      "puzzleId": "gidle",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Gidle"
+    },
+    {
+      "day": 947,
+      "date": "2029-07-03",
+      "puzzleId": "gniezno",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Gniezno"
+    },
+    {
+      "day": 948,
+      "date": "2029-07-04",
+      "puzzleId": "wiazowna",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Wiązowna"
+    },
+    {
+      "day": 949,
+      "date": "2029-07-05",
+      "puzzleId": "aleksandrow-kujawski",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Aleksandrów Kujawski"
+    },
+    {
+      "day": 950,
+      "date": "2029-07-06",
+      "puzzleId": "torzym",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Torzym"
+    },
+    {
+      "day": 951,
+      "date": "2029-07-07",
+      "puzzleId": "kolbuszowa",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Kolbuszowa"
+    },
+    {
+      "day": 952,
+      "date": "2029-07-08",
+      "puzzleId": "uscie-gorlickie",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Uście Gorlickie"
+    },
+    {
+      "day": 953,
+      "date": "2029-07-09",
+      "puzzleId": "glubczyce",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Głubczyce"
+    },
+    {
+      "day": 954,
+      "date": "2029-07-10",
+      "puzzleId": "kwilcz",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kwilcz"
+    },
+    {
+      "day": 955,
+      "date": "2029-07-11",
+      "puzzleId": "wielun",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Wieluń"
+    },
+    {
+      "day": 956,
+      "date": "2029-07-12",
+      "puzzleId": "miasteczko-krajenskie",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Miasteczko Krajeńskie"
+    },
+    {
+      "day": 957,
+      "date": "2029-07-13",
+      "puzzleId": "aleksandrow-lodzki",
+      "bucket": "popularna",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Aleksandrów Łódzki"
+    },
+    {
+      "day": 958,
+      "date": "2029-07-14",
+      "puzzleId": "koden",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Kodeń"
+    },
+    {
+      "day": 959,
+      "date": "2029-07-15",
+      "puzzleId": "sulechow",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Sulechów"
+    },
+    {
+      "day": 960,
+      "date": "2029-07-16",
+      "puzzleId": "bukowina-tatrzanska",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bukowina Tatrzańska"
+    },
+    {
+      "day": 961,
+      "date": "2029-07-17",
+      "puzzleId": "chelm",
+      "bucket": "popularna",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Chełm"
+    },
+    {
+      "day": 962,
+      "date": "2029-07-18",
+      "puzzleId": "karlino",
+      "bucket": "niszowa",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Karlino"
+    },
+    {
+      "day": 963,
+      "date": "2029-07-19",
+      "puzzleId": "hel",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Hel"
+    },
+    {
+      "day": 964,
+      "date": "2029-07-20",
+      "puzzleId": "ploskinia",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Płoskinia"
+    },
+    {
+      "day": 965,
+      "date": "2029-07-21",
+      "puzzleId": "miedzychod",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Międzychód"
+    },
+    {
+      "day": 966,
+      "date": "2029-07-22",
+      "puzzleId": "stawiski",
+      "bucket": "niszowa",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Stawiski"
+    },
+    {
+      "day": 967,
+      "date": "2029-07-23",
+      "puzzleId": "goldap",
+      "bucket": "popularna",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Gołdap"
+    },
+    {
+      "day": 968,
+      "date": "2029-07-24",
+      "puzzleId": "slaboszow",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Słaboszów"
+    },
+    {
+      "day": 969,
+      "date": "2029-07-25",
+      "puzzleId": "wschowa",
+      "bucket": "popularna",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Wschowa"
+    },
+    {
+      "day": 970,
+      "date": "2029-07-26",
+      "puzzleId": "kleczew",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Kleczew"
+    },
+    {
+      "day": 971,
+      "date": "2029-07-27",
+      "puzzleId": "lomza",
+      "bucket": "popularna",
+      "voivodeshipId": "podlaskie",
+      "gmina": "Łomża"
+    },
+    {
+      "day": 972,
+      "date": "2029-07-28",
+      "puzzleId": "jonkowo",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Jonkowo"
+    },
+    {
+      "day": 973,
+      "date": "2029-07-29",
+      "puzzleId": "ustrzyki-dolne",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Ustrzyki Dolne"
+    },
+    {
+      "day": 974,
+      "date": "2029-07-30",
+      "puzzleId": "stary-zamosc",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubelskie",
+      "gmina": "Stary Zamość"
+    },
+    {
+      "day": 975,
+      "date": "2029-07-31",
+      "puzzleId": "miedzyzdroje",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Międzyzdroje"
+    },
+    {
+      "day": 976,
+      "date": "2029-08-01",
+      "puzzleId": "witnica",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Witnica"
+    },
+    {
+      "day": 977,
+      "date": "2029-08-02",
+      "puzzleId": "stare-babice",
+      "bucket": "popularna",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Stare Babice"
+    },
+    {
+      "day": 978,
+      "date": "2029-08-03",
+      "puzzleId": "miastko",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Miastko"
+    },
+    {
+      "day": 979,
+      "date": "2029-08-04",
+      "puzzleId": "miekinia",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Miękinia"
+    },
+    {
+      "day": 980,
+      "date": "2029-08-05",
+      "puzzleId": "glowczyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Główczyce"
+    },
+    {
+      "day": 981,
+      "date": "2029-08-06",
+      "puzzleId": "jedrzejow",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Jędrzejów"
+    },
+    {
+      "day": 982,
+      "date": "2029-08-07",
+      "puzzleId": "bobowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "malopolskie",
+      "gmina": "Bobowa"
+    },
+    {
+      "day": 983,
+      "date": "2029-08-08",
+      "puzzleId": "boguszow-gorce",
+      "bucket": "popularna",
+      "voivodeshipId": "dolnoslaskie",
+      "gmina": "Boguszów-Gorce"
+    },
+    {
+      "day": 984,
+      "date": "2029-08-09",
+      "puzzleId": "mikolajki",
+      "bucket": "niszowa",
+      "voivodeshipId": "warminsko-mazurskie",
+      "gmina": "Mikołajki"
+    },
+    {
+      "day": 985,
+      "date": "2029-08-10",
+      "puzzleId": "slupsk",
+      "bucket": "popularna",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Słupsk"
+    },
+    {
+      "day": 986,
+      "date": "2029-08-11",
+      "puzzleId": "dobre",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Dobre"
+    },
+    {
+      "day": 987,
+      "date": "2029-08-12",
+      "puzzleId": "strzelce-opolskie",
+      "bucket": "popularna",
+      "voivodeshipId": "opolskie",
+      "gmina": "Strzelce Opolskie"
+    },
+    {
+      "day": 988,
+      "date": "2029-08-13",
+      "puzzleId": "szczaniec",
+      "bucket": "niszowa",
+      "voivodeshipId": "lubuskie",
+      "gmina": "Szczaniec"
+    },
+    {
+      "day": 989,
+      "date": "2029-08-14",
+      "puzzleId": "sedziszow-malopolski",
+      "bucket": "popularna",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Sędziszów Małopolski"
+    },
+    {
+      "day": 990,
+      "date": "2029-08-15",
+      "puzzleId": "boguty-pianki",
+      "bucket": "niszowa",
+      "voivodeshipId": "mazowieckie",
+      "gmina": "Boguty-Pianki"
+    },
+    {
+      "day": 991,
+      "date": "2029-08-16",
+      "puzzleId": "sandomierz",
+      "bucket": "popularna",
+      "voivodeshipId": "swietokrzyskie",
+      "gmina": "Sandomierz"
+    },
+    {
+      "day": 992,
+      "date": "2029-08-17",
+      "puzzleId": "ksiaz-wielkopolski",
+      "bucket": "niszowa",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Książ Wielkopolski"
+    },
+    {
+      "day": 993,
+      "date": "2029-08-18",
+      "puzzleId": "ciechocinek",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Ciechocinek"
+    },
+    {
+      "day": 994,
+      "date": "2029-08-19",
+      "puzzleId": "klonowa",
+      "bucket": "niszowa",
+      "voivodeshipId": "lodzkie",
+      "gmina": "Klonowa"
+    },
+    {
+      "day": 995,
+      "date": "2029-08-20",
+      "puzzleId": "czerwonak",
+      "bucket": "popularna",
+      "voivodeshipId": "wielkopolskie",
+      "gmina": "Czerwonak"
+    },
+    {
+      "day": 996,
+      "date": "2029-08-21",
+      "puzzleId": "gniewino",
+      "bucket": "niszowa",
+      "voivodeshipId": "pomorskie",
+      "gmina": "Gniewino"
+    },
+    {
+      "day": 997,
+      "date": "2029-08-22",
+      "puzzleId": "nieszawa",
+      "bucket": "popularna",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Nieszawa"
+    },
+    {
+      "day": 998,
+      "date": "2029-08-23",
+      "puzzleId": "oleszyce",
+      "bucket": "niszowa",
+      "voivodeshipId": "podkarpackie",
+      "gmina": "Oleszyce"
+    },
+    {
+      "day": 999,
+      "date": "2029-08-24",
+      "puzzleId": "swidwin",
+      "bucket": "popularna",
+      "voivodeshipId": "zachodniopomorskie",
+      "gmina": "Świdwin"
+    },
+    {
+      "day": 1000,
+      "date": "2029-08-25",
+      "puzzleId": "kcynia",
+      "bucket": "niszowa",
+      "voivodeshipId": "kujawsko-pomorskie",
+      "gmina": "Kcynia"
+    }
+  ]
+}

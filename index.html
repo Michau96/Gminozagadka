@@ -43,6 +43,29 @@
   </head>
   <body>
     <div id="root"></div>
+    <!--
+      Analityka bez ciasteczek (Plausible albo Umami), zgodna z RODO i bez banera zgody.
+      Ustaw VITE_ANALYTICS_SCRIPT_URL oraz VITE_ANALYTICS_TOKEN.
+      Skrypt jest nieblokujący i uruchamia się tylko poza localhost, czyli w buildzie produkcyjnym.
+    -->
+    <script>
+      (function () {
+        var host = location.hostname;
+        if (host === "localhost" || host === "127.0.0.1" || host === "") return;
+        var url = "%VITE_ANALYTICS_SCRIPT_URL%";
+        var token = "%VITE_ANALYTICS_TOKEN%";
+        if (!url || url.charAt(0) === "%") return;
+        var script = document.createElement("script");
+        script.defer = true;
+        script.async = true;
+        script.src = url;
+        if (token && token.charAt(0) !== "%") {
+          script.setAttribute("data-website-id", token);
+          script.setAttribute("data-domain", host);
+        }
+        document.head.appendChild(script);
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

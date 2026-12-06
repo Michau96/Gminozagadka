@@ -1,3 +1,4 @@
+import scheduleFile from "../data/schedule.json";
 import { POWIAT_BY_ID } from "../data/powiaty";
 import { VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { playHints } from "../data/enrichment";
@@ -26,6 +27,8 @@ export interface GameState {
   mode: "daily" | "archive" | "test";
   date: string;
   puzzleNumber: number;
+  /** Numer dnia zamrożony przy starcie rundy. Nie zmienia się po północy. */
+  sessionDayNumber: number;
   puzzleId: string;
   options: string[];
   stage: Stage;
@@ -202,9 +205,15 @@ function hydrateTiming(state: GameState): GameState {
   return { ...state, startedAt: now, finishedAt: null };
 }
 
+const SCHEDULE = scheduleFile as { schedule?: { puzzleId: string }[] };
+
 export function puzzleForNumber(number: number): Puzzle {
-  const index = (number - 1) % ZAGADKI.length;
-  return ZAGADKI[index];
+  const days = SCHEDULE.schedule ?? [];
+  const length = days.length || ZAGADKI.length;
+  const day = ((Math.max(1, Math.floor(number)) - 1) % length) + 1;
+  const entry = days[day - 1];
+  if (entry?.puzzleId) return puzzleById(entry.puzzleId);
+  return ZAGADKI[(day - 1) % ZAGADKI.length];
 }
 
 export function createGame(mode: "daily" | "test", puzzleId?: string): GameState {
@@ -215,7 +224,8 @@ export function createGame(mode: "daily" | "test", puzzleId?: string): GameState
   return {
     mode,
     date,
-    puzzleNumber: mode === "daily" ? puzzleNumber : puzzleNumber,
+    puzzleNumber,
+    sessionDayNumber: puzzleNumber,
     puzzleId: puzzle.id,
     options: seededShuffle([puzzle.gmina, ...puzzle.decoys], seed),
     stage: 1,
@@ -238,6 +248,7 @@ export function createDatedGame(date: string): GameState {
     mode: date === warsawDate() ? "daily" : "archive",
     date,
     puzzleNumber,
+    sessionDayNumber: puzzleNumber,
     puzzleId: puzzle.id,
     options: seededShuffle([puzzle.gmina, ...puzzle.decoys], puzzleNumber * 997),
     stage: 1,
@@ -258,8 +269,20 @@ export function loadDayGame(date: string): GameState {
   const target = isPlayableDate(date, today) ? date : today;
   const expected = puzzleForNumber(puzzleNumberFor(target));
   const saved = loadDay<GameState>(target) ?? migratedDaily(target, expected.id);
-  if (saved && saved.date === target && saved.puzzleId === expected.id && saved.mode !== "test") return hydrateTiming(saved);
+  if (saved && saved.date === target && saved.puzzleId === expected.id && saved.mode !== "test") return freezeSession(hydrateTiming(saved));
   return createDatedGame(target);
+}
+
+export function attemptCount(state: Pick<GameState, "voivodeshipGuesses" | "powiatGuesses" | "gminaGuesses">): number {
+  return state.voivodeshipGuesses.length + state.powiatGuesses.length + state.gminaGuesses.length;
+}
+
+export function sessionDay(state: Pick<GameState, "sessionDayNumber" | "puzzleNumber">): number {
+  return state.sessionDayNumber || state.puzzleNumber;
+}
+
+function freezeSession<T extends GameState>(state: T): T {
+  return { ...state, sessionDayNumber: state.sessionDayNumber || state.puzzleNumber };
 }
 
 function migratedDaily(date: string, puzzleId: string): GameState | null {

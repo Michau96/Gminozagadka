@@ -35,18 +35,7 @@ export function loadStreak(): Streak {
 export function loadHistory(): HistoryEntry[] {
   const parsed = readJson<Array<Partial<HistoryEntry>>>(HISTORY_KEY);
   if (!Array.isArray(parsed)) return [];
-  return parsed.flatMap((item) => {
-    if (!item || typeof item.date !== "string" || typeof item.puzzleNumber !== "number" || !Array.isArray(item.rows)) return [];
-    return [
-      {
-        date: item.date,
-        puzzleNumber: item.puzzleNumber,
-        won: Boolean(item.won),
-        score: typeof item.score === "number" ? item.score : 0,
-        rows: item.rows as [string, string, string],
-      },
-    ];
-  });
+  return parsed.filter(isHistoryEntry);
 }
 
 export function loadDaily<T>(): T | null {
@@ -58,56 +47,220 @@ export function loadDay<T>(date: string): T | null {
 }
 
 export function saveDay(date: string, value: unknown): void {
-  localStorage.setItem(dayStorageKey(date), JSON.stringify(value));
+  const existing = loadDay<{ stage?: string }>(date);
+  const incoming = value as { stage?: string };
+  if (existing?.stage === "done" && incoming?.stage !== "done") return;
+  if (existing?.stage === "done" && incoming?.stage === "done") return;
+  storageSet(dayStorageKey(date), JSON.stringify(value));
+}
+
+export function isGameStorageKey(key: string | null): boolean {
+  if (!key) return false;
+  return key === STREAK_KEY || key === HISTORY_KEY || key.startsWith(DAY_PREFIX) || key.startsWith("wpg-settled-");
+}
+
+export function dateFromDayKey(key: string | null): string | null {
+  if (!key?.startsWith(DAY_PREFIX)) return null;
+  return key.slice(DAY_PREFIX.length);
 }
 
 export function loadHelpSeen(): boolean {
-  return localStorage.getItem(HELP_SEEN_KEY) === "1";
+  return storageGet(HELP_SEEN_KEY) === "1";
 }
 
 export function saveHelpSeen(): void {
-  localStorage.setItem(HELP_SEEN_KEY, "1");
+  storageSet(HELP_SEEN_KEY, "1");
 }
 
 export function loadTheme(): "light" | "dark" {
-  return localStorage.getItem(THEME_KEY) === "dark" ? "dark" : "light";
+  return storageGet(THEME_KEY) === "dark" ? "dark" : "light";
 }
 
 export function saveTheme(theme: "light" | "dark"): void {
-  localStorage.setItem(THEME_KEY, theme);
+  storageSet(THEME_KEY, theme);
+}
+
+export function isDaySettled(date: string, puzzleId: string): boolean {
+  return storageGet(`wpg-settled-${date}`) === puzzleId;
 }
 
 export function settleStreak(date: string, puzzleId: string, won: boolean): Streak {
   const markerKey = `wpg-settled-${date}`;
   const current = loadStreak();
-  if (localStorage.getItem(markerKey) === puzzleId) return current;
+  if (storageGet(markerKey) === puzzleId) return current;
 
-  localStorage.setItem(markerKey, puzzleId);
+  storageSet(markerKey, puzzleId);
+  if (current.lastWinDate && current.lastWinDate > date) return current;
   if (!won) {
     const reset = { count: 0, lastWinDate: null, best: current.best };
-    localStorage.setItem(STREAK_KEY, JSON.stringify(reset));
+    storageSet(STREAK_KEY, JSON.stringify(reset));
     return reset;
   }
 
   const count =
     current.lastWinDate === date ? current.count : current.lastWinDate === addDays(date, -1) ? current.count + 1 : 1;
   const next: Streak = { count, lastWinDate: date, best: Math.max(current.best, count) };
-  localStorage.setItem(STREAK_KEY, JSON.stringify(next));
+  storageSet(STREAK_KEY, JSON.stringify(next));
   return next;
 }
 
 export function rememberDay(entry: HistoryEntry): HistoryEntry[] {
-  const history = loadHistory().filter((item) => item.date !== entry.date);
-  const next = [entry, ...history].slice(0, 30);
-  localStorage.setItem(HISTORY_KEY, JSON.stringify(next));
+  const history = loadHistory();
+  const settled = storageGet(`wpg-settled-${entry.date}`);
+  const existing = history.find((item) => item.puzzleNumber === entry.puzzleNumber || item.date === entry.date);
+  if (existing && settled) return history;
+  const next = [entry, ...history.filter((item) => item.puzzleNumber !== entry.puzzleNumber && item.date !== entry.date)].slice(0, 30);
+  storageSet(HISTORY_KEY, JSON.stringify(next));
   return next;
+}
+
+const progressListeners = new Set<() => void>();
+
+export function subscribeProgress(listener: () => void): () => void {
+  progressListeners.add(listener);
+  return () => progressListeners.delete(listener);
+}
+
+export function exportProgressCode(): string {
+  const payload = JSON.stringify({ streak: loadStreak(), history: loadHistory() });
+  const body = encodeBase64(payload);
+  return `GZ1:${body}.${checksum(body)}`;
+}
+
+export function progressCodeError(code: string): string | null {
+  return decodeProgress(code).error;
+}
+
+export function hasLocalProgress(): boolean {
+  const streak = loadStreak();
+  return loadHistory().length > 0 || streak.count > 0 || streak.best > 0;
+}
+
+export function importProgressCode(code: string, mode: "merge" | "replace"): string | null {
+  const decoded = decodeProgress(code);
+  if (decoded.error || !decoded.value) return decoded.error ?? "Ten kod jest niekompletny albo uszkodzony.";
+  const incoming = decoded.value;
+  const history = mode === "replace" ? incoming.history : mergeHistory(loadHistory(), incoming.history);
+  const streak = mode === "replace" ? incoming.streak : mergeStreak(loadStreak(), incoming.streak);
+  storageSet(HISTORY_KEY, JSON.stringify(history));
+  storageSet(STREAK_KEY, JSON.stringify(streak));
+  for (const listener of progressListeners) listener();
+  return null;
+}
+
+function mergeHistory(local: HistoryEntry[], incoming: HistoryEntry[]): HistoryEntry[] {
+  const byDate = new Map<string, HistoryEntry>();
+  for (const entry of [...incoming, ...local]) {
+    const current = byDate.get(entry.date);
+    if (!current || entry.score >= current.score) byDate.set(entry.date, entry);
+  }
+  return [...byDate.values()].sort((left, right) => (left.date < right.date ? 1 : -1)).slice(0, 30);
+}
+
+function mergeStreak(local: Streak, incoming: Streak): Streak {
+  const chosen = !local.lastWinDate || (incoming.lastWinDate && incoming.lastWinDate > local.lastWinDate) ? incoming : local;
+  return {
+    count: chosen.count,
+    lastWinDate: chosen.lastWinDate,
+    best: Math.max(local.best, incoming.best, chosen.count),
+  };
+}
+
+function decodeProgress(code: string): { value?: { streak: Streak; history: HistoryEntry[] }; error: string | null } {
+  const trimmed = code.trim();
+  if (!trimmed.startsWith("GZ1:")) return { error: "To nie jest kod postępu Gminozgadki." };
+  const packed = trimmed.slice(4);
+  const split = packed.lastIndexOf(".");
+  if (split <= 0) return { error: "Ten kod jest niekompletny albo uszkodzony." };
+  const body = packed.slice(0, split);
+  const sum = packed.slice(split + 1);
+  if (sum !== checksum(body)) return { error: "Ten kod jest uszkodzony. Suma kontrolna się nie zgadza." };
+  try {
+    const parsed = JSON.parse(decodeBase64(body)) as { streak?: unknown; history?: unknown };
+    if (!isStreak(parsed.streak) || !Array.isArray(parsed.history)) return { error: "Ten kod jest niekompletny albo uszkodzony." };
+    const history = parsed.history.filter(isHistoryEntry);
+    if (history.length !== parsed.history.length) return { error: "Ten kod jest niekompletny albo uszkodzony." };
+    return { value: { streak: parsed.streak, history }, error: null };
+  } catch {
+    return { error: "Ten kod jest niekompletny albo uszkodzony." };
+  }
+}
+
+function isHistoryEntry(item: unknown): item is HistoryEntry {
+  if (!item || typeof item !== "object") return false;
+  const entry = item as Partial<HistoryEntry>;
+  return (
+    typeof entry.date === "string" &&
+    /^\d{4}-\d{2}-\d{2}$/.test(entry.date) &&
+    typeof entry.puzzleNumber === "number" &&
+    Number.isFinite(entry.puzzleNumber) &&
+    typeof entry.won === "boolean" &&
+    typeof entry.score === "number" &&
+    Number.isFinite(entry.score) &&
+    Array.isArray(entry.rows) &&
+    entry.rows.length === 3 &&
+    entry.rows.every((row) => typeof row === "string")
+  );
+}
+
+function isStreak(value: unknown): value is Streak {
+  if (!value || typeof value !== "object") return false;
+  const streak = value as Partial<Streak>;
+  return (
+    typeof streak.count === "number" &&
+    Number.isFinite(streak.count) &&
+    streak.count >= 0 &&
+    (streak.lastWinDate === null || (typeof streak.lastWinDate === "string" && /^\d{4}-\d{2}-\d{2}$/.test(streak.lastWinDate))) &&
+    typeof streak.best === "number" &&
+    Number.isFinite(streak.best) &&
+    streak.best >= 0
+  );
+}
+
+function encodeBase64(value: string): string {
+  const bytes = new TextEncoder().encode(value);
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary).replaceAll("+", "-").replaceAll("/", "_").replaceAll("=", "");
+}
+
+function decodeBase64(value: string): string {
+  const padded = value.replaceAll("-", "+").replaceAll("_", "/") + "=".repeat((4 - (value.length % 4)) % 4);
+  const binary = atob(padded);
+  const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+function checksum(value: string): string {
+  let hash = 2166136261;
+  for (let index = 0; index < value.length; index += 1) {
+    hash ^= value.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0).toString(16).padStart(8, "0");
 }
 
 function readJson<T>(key: string): T | null {
   try {
-    const raw = localStorage.getItem(key);
+    const raw = storageGet(key);
     return raw ? (JSON.parse(raw) as T) : null;
   } catch {
     return null;
+  }
+}
+
+function storageGet(key: string): string | null {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function storageSet(key: string, value: string): void {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* Pełna pamięć przeglądarki albo tryb prywatny nie powinny zatrzymać gry. */
   }
 }

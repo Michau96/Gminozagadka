@@ -162,7 +162,7 @@ async function sparql(query) {
   }
 }
 
-async function tercFromWikitext(title) {
+export async function tercFromWikitext(title) {
   const url = `https://pl.wikipedia.org/w/api.php?action=parse&page=${encodeURIComponent(title)}&prop=wikitext&format=json&formatversion=2`;
   const response = await fetchJson(url);
   if (!response.ok) return "";
@@ -270,6 +270,34 @@ function clip(text, max = 200) {
 
 function isLocator(sentence) {
   return /województw|siedziba powiat|powiatu |powiecie |w polsce|położon|gmina (wiejska|miejska|miejsko)/i.test(sentence);
+}
+
+export async function describeLocality(gmina, powiatName, voivodeshipName, { withPeople = false } = {}) {
+  const summary = await resolveArticle(gmina);
+  const qid = qidOf(summary);
+  if (!summary?.extract || !qid || !isLocality(summary)) return null;
+  if (/dawna gmina/i.test(summary.description ?? "")) return null;
+  const extract = summary.extract.replace(/\s+/g, " ").trim();
+  let people = [];
+  let places = [];
+  if (withPeople && extract.length < 160) {
+    try {
+      const enriched = await enrichItem(qid, { teryt: false });
+      people = pickedPeople(enriched.personRows);
+      places = pickedPlaces(enriched.placeRows, gmina);
+    } catch (error) {
+      console.warn(`  wikidata ${gmina}: ${error.message}`);
+    }
+  }
+  return {
+    title: summary.title ?? gmina,
+    extract,
+    page: summary.content_urls?.desktop?.page ?? `https://pl.wikipedia.org/wiki/${encodeURIComponent(summary.title ?? gmina)}`,
+    wikidataId: qid,
+    people,
+    places,
+    hint: buildHint(extract, people, places, gmina, powiatName, voivodeshipName),
+  };
 }
 
 function buildHint(extract, people, places, gmina, powiatName, voivodeshipName) {
@@ -405,7 +433,10 @@ async function main() {
   console.log(`Gotowe. Rekordów: ${Object.keys(cache).length}.`);
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+const invokedDirectly = process.argv[1] && fileURLToPath(import.meta.url).toLowerCase() === path.resolve(process.argv[1]).toLowerCase();
+if (invokedDirectly) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}
