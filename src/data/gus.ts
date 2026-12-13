@@ -1,5 +1,6 @@
 import rawJson from "./gus-database.json";
-import { haversineKm } from "../lib/geo";
+import { fold, haversineKm } from "../lib/geo";
+import { POWIAT_BY_ID as CATALOG_POWIAT } from "./powiaty";
 import { VOIVODESHIPS as BASE_VOIVODESHIPS, type Voivodeship } from "./wojewodztwa";
 
 export type GminaType = "miejska" | "miejsko-wiejska" | "wiejska";
@@ -83,6 +84,38 @@ export function powiatyIn(voivodeshipId: string): Powiat[] {
 
 export function powiatLabel(powiat: Powiat): string {
   return powiat.kind === "city" ? `m. ${powiat.name}` : `powiat ${powiat.name}`;
+}
+
+export function foldPlace(value: string): string {
+  return fold(value)
+    .replace(/\s+od\s+\d{4}.*/g, "")
+    .replace(/\s*\([^)]*\)/g, "")
+    .replace(/^m\.?\s*st\.?\s*/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+export function officialPowiatId(powiatId: string, voivodeshipId: string): string {
+  if (GMINY.some((item) => item.powiatId === powiatId)) return powiatId;
+  const catalog = CATALOG_POWIAT[powiatId];
+  if (!catalog) return powiatId;
+  const name = foldPlace(catalog.name);
+  const sameVoivodeship = POWIATY.filter((item) => item.voivodeshipId === voivodeshipId && foldPlace(item.name) === name);
+  return (sameVoivodeship.find((item) => item.kind === catalog.kind) ?? sameVoivodeship[0])?.id ?? powiatId;
+}
+
+export function gminasInPowiat(powiatId: string): GusGmina[] {
+  return GMINY.filter((item) => item.powiatId === powiatId).sort((a, b) => a.name.localeCompare(b.name, "pl", { sensitivity: "base" }));
+}
+
+export function gminasFor(puzzle: { powiatId: string; voivodeshipId: string }): GusGmina[] {
+  return gminasInPowiat(officialPowiatId(puzzle.powiatId, puzzle.voivodeshipId));
+}
+
+export function puzzleGmina(puzzle: { gmina: string; type: GminaType; powiatId: string; voivodeshipId: string }): GusGmina | undefined {
+  const pool = gminasFor(puzzle);
+  const name = foldPlace(puzzle.gmina);
+  return pool.find((item) => foldPlace(item.name) === name && item.type === puzzle.type) ?? pool.find((item) => foldPlace(item.name) === name);
 }
 
 export function gminaByTeryt(teryt: string): GusGmina {

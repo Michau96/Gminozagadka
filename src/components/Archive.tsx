@@ -50,7 +50,7 @@ export function Archive({ onBack, onOpen }: { onBack: () => void; onOpen: (date:
           Do zagrania
         </FilterPill>
       </div>
-      <div className="grid grid-cols-[2.6rem_minmax(0,1fr)_auto] gap-x-3 px-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-400 dark:text-slate-500">
+      <div className="num grid grid-cols-[2.6rem_minmax(0,1fr)_auto] gap-x-3 px-3 text-[10px] font-medium tracking-normal text-stone-400 dark:text-slate-500">
         <span>Nr</span>
         <span>Data</span>
         <span className="text-right">Wynik</span>
@@ -119,7 +119,7 @@ function archiveRows(today: string): DayRow[] {
 function SummaryCard({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-lg border border-stone-200 bg-white px-2 py-3 text-center dark:border-slate-800 dark:bg-slate-900">
-      <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-stone-500 dark:text-slate-400">{label}</p>
+      <p className="text-[10px] font-medium text-stone-500 dark:text-slate-400">{label}</p>
       <p className="num mt-1 font-display text-lg font-extrabold leading-tight tracking-tight">{value}</p>
     </div>
   );
@@ -130,7 +130,7 @@ function FilterPill({ active, onClick, children }: { active: boolean; onClick: (
     <button
       type="button"
       onClick={onClick}
-      className={`rounded-md px-3 py-2 text-xs font-semibold uppercase tracking-wide ${
+      className={`rounded-md px-3 py-2 text-xs font-semibold ${
         active
           ? "bg-stone-900 text-white dark:bg-slate-100 dark:text-slate-900"
           : "border border-stone-200 bg-white text-stone-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"

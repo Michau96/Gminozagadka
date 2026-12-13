@@ -44,6 +44,7 @@ export function formatDistance(km: number, direction: string): string {
 
 export const VOIVODESHIP_SPAN_KM = 520;
 export const POWIAT_SPAN_KM = 150;
+export const GMINA_SPAN_KM = 40;
 
 export function closenessPercent(distanceKm: number, neighbor: boolean, spanKm: number): number {
   if (distanceKm <= 1) return 100;
@@ -71,8 +72,8 @@ export function heatInk(percent: number): "light" | "dark" {
   return percent >= 30 && percent < 68 ? "dark" : "light";
 }
 
-export function heatMark(percent: number): string {
-  return percent >= 68 ? "🔥" : "";
+export function heatMark(_percent: number): string {
+  return "";
 }
 
 export function heatWord(percent: number): string {

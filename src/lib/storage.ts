@@ -14,8 +14,24 @@ export interface HistoryEntry {
   rows: [string, string, string];
 }
 
+export interface PassportDiscovery {
+  puzzleId: string;
+  gmina: string;
+  voivodeshipId: string;
+  date: string;
+  score: number;
+  sniper: boolean;
+  niche: boolean;
+}
+
+export interface PassportStore {
+  discoveries: PassportDiscovery[];
+  badges: Record<string, string>;
+}
+
 const STREAK_KEY = "wpg-streak-v1";
 const HISTORY_KEY = "wpg-history-v1";
+const PASSPORT_KEY = "wpg-passport-v1";
 const DAILY_KEY = "wpg-daily-v1";
 const THEME_KEY = "wpg-theme";
 const HELP_SEEN_KEY = "gminozgadka_help_seen";
@@ -56,7 +72,24 @@ export function saveDay(date: string, value: unknown): void {
 
 export function isGameStorageKey(key: string | null): boolean {
   if (!key) return false;
-  return key === STREAK_KEY || key === HISTORY_KEY || key.startsWith(DAY_PREFIX) || key.startsWith("wpg-settled-");
+  return key === STREAK_KEY || key === HISTORY_KEY || key === PASSPORT_KEY || key.startsWith(DAY_PREFIX) || key.startsWith("wpg-settled-");
+}
+
+export function loadPassportStore(): PassportStore {
+  const parsed = readJson<Partial<PassportStore>>(PASSPORT_KEY);
+  if (!parsed || !Array.isArray(parsed.discoveries)) return { discoveries: [], badges: {} };
+  const discoveries = parsed.discoveries.filter(isPassportDiscovery);
+  const badges: Record<string, string> = {};
+  if (parsed.badges && typeof parsed.badges === "object") {
+    for (const [id, date] of Object.entries(parsed.badges)) {
+      if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) badges[id] = date;
+    }
+  }
+  return { discoveries, badges };
+}
+
+export function savePassportStore(store: PassportStore): void {
+  storageSet(PASSPORT_KEY, JSON.stringify(store));
 }
 
 export function dateFromDayKey(key: string | null): string | null {
@@ -122,7 +155,7 @@ export function subscribeProgress(listener: () => void): () => void {
 }
 
 export function exportProgressCode(): string {
-  const payload = JSON.stringify({ streak: loadStreak(), history: loadHistory() });
+  const payload = JSON.stringify({ streak: loadStreak(), history: loadHistory(), passport: loadPassportStore() });
   const body = encodeBase64(payload);
   return `GZ1:${body}.${checksum(body)}`;
 }
@@ -142,8 +175,10 @@ export function importProgressCode(code: string, mode: "merge" | "replace"): str
   const incoming = decoded.value;
   const history = mode === "replace" ? incoming.history : mergeHistory(loadHistory(), incoming.history);
   const streak = mode === "replace" ? incoming.streak : mergeStreak(loadStreak(), incoming.streak);
+  const passport = mode === "replace" ? incoming.passport : mergePassport(loadPassportStore(), incoming.passport);
   storageSet(HISTORY_KEY, JSON.stringify(history));
   storageSet(STREAK_KEY, JSON.stringify(streak));
+  storageSet(PASSPORT_KEY, JSON.stringify(passport));
   for (const listener of progressListeners) listener();
   return null;
 }
@@ -166,7 +201,26 @@ function mergeStreak(local: Streak, incoming: Streak): Streak {
   };
 }
 
-function decodeProgress(code: string): { value?: { streak: Streak; history: HistoryEntry[] }; error: string | null } {
+function mergePassport(local: PassportStore, incoming: PassportStore): PassportStore {
+  const byId = new Map(local.discoveries.map((item) => [item.puzzleId, item]));
+  for (const item of incoming.discoveries) {
+    const current = byId.get(item.puzzleId);
+    if (!current) {
+      byId.set(item.puzzleId, item);
+      continue;
+    }
+    byId.set(item.puzzleId, {
+      ...current,
+      date: current.date <= item.date ? current.date : item.date,
+      score: Math.max(current.score, item.score),
+      sniper: current.sniper || item.sniper,
+      niche: current.niche || item.niche,
+    });
+  }
+  return { discoveries: [...byId.values()], badges: { ...incoming.badges, ...local.badges } };
+}
+
+function decodeProgress(code: string): { value?: { streak: Streak; history: HistoryEntry[]; passport: PassportStore }; error: string | null } {
   const trimmed = code.trim();
   if (!trimmed.startsWith("GZ1:")) return { error: "To nie jest kod postępu Gminozgadki." };
   const packed = trimmed.slice(4);
@@ -176,14 +230,46 @@ function decodeProgress(code: string): { value?: { streak: Streak; history: Hist
   const sum = packed.slice(split + 1);
   if (sum !== checksum(body)) return { error: "Ten kod jest uszkodzony. Suma kontrolna się nie zgadza." };
   try {
-    const parsed = JSON.parse(decodeBase64(body)) as { streak?: unknown; history?: unknown };
+    const parsed = JSON.parse(decodeBase64(body)) as { streak?: unknown; history?: unknown; passport?: unknown };
     if (!isStreak(parsed.streak) || !Array.isArray(parsed.history)) return { error: "Ten kod jest niekompletny albo uszkodzony." };
     const history = parsed.history.filter(isHistoryEntry);
     if (history.length !== parsed.history.length) return { error: "Ten kod jest niekompletny albo uszkodzony." };
-    return { value: { streak: parsed.streak, history }, error: null };
+    return { value: { streak: parsed.streak, history, passport: readPassportPayload(parsed.passport) }, error: null };
   } catch {
     return { error: "Ten kod jest niekompletny albo uszkodzony." };
   }
+}
+
+function readPassportPayload(value: unknown): PassportStore {
+  if (!value || typeof value !== "object") return { discoveries: [], badges: {} };
+  const parsed = value as Partial<PassportStore>;
+  const discoveries = Array.isArray(parsed.discoveries) ? parsed.discoveries.filter(isPassportDiscovery) : [];
+  const badges: Record<string, string> = {};
+  if (parsed.badges && typeof parsed.badges === "object") {
+    for (const [id, date] of Object.entries(parsed.badges)) {
+      if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) badges[id] = date;
+    }
+  }
+  return { discoveries, badges };
+}
+
+function isPassportDiscovery(item: unknown): item is PassportDiscovery {
+  if (!item || typeof item !== "object") return false;
+  const entry = item as Partial<PassportDiscovery>;
+  return (
+    typeof entry.puzzleId === "string" &&
+    entry.puzzleId.length > 0 &&
+    typeof entry.gmina === "string" &&
+    entry.gmina.length > 0 &&
+    typeof entry.voivodeshipId === "string" &&
+    entry.voivodeshipId.length > 0 &&
+    typeof entry.date === "string" &&
+    /^\d{4}-\d{2}-\d{2}$/.test(entry.date) &&
+    typeof entry.score === "number" &&
+    Number.isFinite(entry.score) &&
+    typeof entry.sniper === "boolean" &&
+    typeof entry.niche === "boolean"
+  );
 }
 
 function isHistoryEntry(item: unknown): item is HistoryEntry {

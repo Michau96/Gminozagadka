@@ -5,6 +5,7 @@ import { closenessPercent, DISTANCE_SCALE, heatColor, heatInk, heatMark, POWIAT_
 import { layoutMapLabels } from "../lib/svgShape";
 import type { PowiatGuess } from "../lib/game";
 import { MapFrame, RegionChips, ShotButton, useLabelSize } from "./mapUi";
+import { ShotTriangulation, anchorPoint, marksFromGuesses, shotTitle } from "./shotLayer";
 
 interface PowiatMapProps {
   voivodeshipId: string;
@@ -21,6 +22,7 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
   const svgRef = useRef<SVGSVGElement>(null);
   const [names, setNames] = useState(true);
   const [hoverId, setHoverId] = useState<string | null>(null);
+  const [pinnedId, setPinnedId] = useState<string | null>(null);
   const labelSize = useLabelSize(svgRef, names);
   const map = POWIAT_MAPS[voivodeshipId];
   if (!map) return null;
@@ -52,6 +54,10 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
       })),
     labelSize.fontSize,
   );
+  const marks = marksFromGuesses(guesses, (id) => map.paths[id], (id) => POWIAT_BY_ID[id]?.name ?? id, "pow");
+  const targetPoint = anchorPoint(`pow:${targetId}`, map.paths[targetId]);
+  const tipId = marks.some((mark) => mark.id === hoverId) ? hoverId : pinnedId;
+  const frame = frameOf(map.viewBox);
 
   return (
     <div className="space-y-3">
@@ -72,14 +78,18 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
                 className={isTarget ? "stroke-[#052e16]" : fill ? "stroke-white dark:stroke-slate-950" : "fill-stone-200 stroke-white dark:fill-slate-700 dark:stroke-slate-950"}
                 fillRule="evenodd"
                 strokeWidth={isTarget ? 2.2 : armed || hovered ? 1.7 : 0.9}
-                style={{ cursor: disabled || guess ? "default" : "pointer" }}
+                style={{ cursor: disabled && !guess ? "default" : "pointer" }}
                 onMouseEnter={() => setHoverId(id)}
                 onMouseLeave={() => setHoverId((current) => (current === id ? null : current))}
                 onClick={() => {
+                  if (guess && !guess.correct) {
+                    setPinnedId((current) => (current === id ? null : id));
+                    return;
+                  }
                   if (!disabled && !guess) onPending(id);
                 }}
               >
-                <title>{POWIAT_BY_ID[id] ? powiatLabel(POWIAT_BY_ID[id]) : id}</title>
+                <title>{shotTitle(marks, id, POWIAT_BY_ID[id] ? powiatLabel(POWIAT_BY_ID[id]) : id)}</title>
               </path>
             );
           })}
@@ -97,7 +107,7 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
                 dominantBaseline="central"
                 fontSize={labelSize.fontSize}
                 fontWeight={guess || armed ? 700 : 600}
-                fontFamily="Google Sans Flex, ui-sans-serif, system-ui, sans-serif"
+                fontFamily="Space Grotesk, Google Sans Flex, ui-sans-serif, sans-serif"
                 paintOrder="stroke"
                 strokeWidth={labelSize.strokeWidth}
                 strokeLinejoin="round"
@@ -106,10 +116,11 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
                 {label.text}
               </text>
             );
-          })}
-        </svg>
+            })}
+            <ShotTriangulation marks={marks} target={targetPoint} activeId={tipId} unit={labelSize.unit} frame={frame} />
+          </svg>
       </MapFrame>
-      <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-wide text-stone-600 dark:text-slate-300">
+      <div className="flex items-center gap-2 text-[11px] font-medium text-stone-600 dark:text-slate-300">
         <span>Daleko</span>
         <span className="h-2 flex-1 rounded-full" style={{ background: DISTANCE_SCALE }} />
         <span>Blisko / sąsiad</span>
@@ -118,4 +129,9 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
       <RegionChips items={chips} armedId={pendingId} hoverId={hoverId} disabled={disabled} onArm={onPending} onHover={setHoverId} />
     </div>
   );
+}
+
+function frameOf(viewBox: string): { width: number; height: number } {
+  const parts = viewBox.split(/[\s,]+/).map(Number);
+  return { width: parts[2] || 640, height: parts[3] || 640 };
 }

@@ -14,6 +14,7 @@ import {
   type GameState,
 } from "../lib/game";
 import { warsawDate } from "../lib/daily";
+import { recordPassport } from "../lib/passport";
 import { dateFromDayKey, isDaySettled, isGameStorageKey, loadHistory, loadStreak, rememberDay, saveDay, settleStreak, subscribeProgress, type HistoryEntry, type Streak } from "../lib/storage";
 import { trackEvent } from "../utils/analytics";
 
@@ -52,6 +53,7 @@ export function useGame(mode: "daily" | "archive" | "test", puzzleId?: string, d
     if (state.mode === "daily") {
       const alreadySettled = isDaySettled(state.date, state.puzzleId);
       if (alreadySettled) {
+        recordPassport(state);
         setStreak(loadStreak());
         setHistory(loadHistory());
         return;
@@ -61,6 +63,7 @@ export function useGame(mode: "daily" | "archive" | "test", puzzleId?: string, d
     } else {
       setHistory(rememberDay(entry));
     }
+    recordPassport(state);
     if (!alreadyRecorded) {
       trackEvent("game_completed", { mode: state.mode, score: entry.score, won: entry.won ? 1 : 0, stage: "done" });
     }

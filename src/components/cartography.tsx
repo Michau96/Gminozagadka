@@ -126,7 +126,7 @@ export function StageFunnel({
             {status === "active" && (
               <div className="step-live relative rounded-md border border-[#006837]/30 bg-white px-2 py-2 text-center dark:bg-slate-900">
                 <span className="step-ring" />
-                <span className="block text-[10px] font-bold uppercase tracking-wide text-[#006837]">{item.step}</span>
+                <span className="num block text-[10px] font-semibold tracking-normal text-[#166534]">{item.step}</span>
                 <span className="block truncate text-xs font-semibold">{item.title}</span>
               </div>
             )}
@@ -138,7 +138,7 @@ export function StageFunnel({
             )}
             {status === "wait" && (
               <div className="rounded-md bg-stone-100 px-2 py-2 text-center text-stone-400 dark:bg-slate-800 dark:text-slate-500">
-                <span className="block text-[10px] font-bold uppercase tracking-wide">{item.step}</span>
+                <span className="num block text-[10px] font-semibold tracking-normal">{item.step}</span>
                 <span className="block truncate text-xs font-semibold">{item.title}</span>
               </div>
             )}
@@ -177,11 +177,11 @@ export function toneFor(icon: string): "sea" | "forest" | "amber" | "peak" | "he
 }
 
 export const TONE_CLASS = {
-  sea: "bg-gradient-to-br from-sky-100 to-cyan-50 text-sky-950 dark:from-sky-950 dark:to-slate-900 dark:text-sky-100",
-  forest: "bg-gradient-to-br from-emerald-100 to-lime-50 text-emerald-950 dark:from-emerald-950 dark:to-slate-900 dark:text-emerald-100",
-  amber: "bg-gradient-to-br from-amber-100 to-orange-50 text-amber-950 dark:from-amber-950 dark:to-slate-900 dark:text-amber-100",
-  peak: "bg-gradient-to-br from-slate-200 to-sky-50 text-slate-900 dark:from-slate-800 dark:to-slate-900 dark:text-slate-100",
-  heritage: "bg-gradient-to-br from-rose-100 to-stone-50 text-rose-950 dark:from-rose-950 dark:to-slate-900 dark:text-rose-100",
+  sea: "border border-[#dcd7c9] bg-[#e7eef2] text-sky-950 dark:border-[#2c323a] dark:bg-[#1e2830] dark:text-sky-100",
+  forest: "border border-[#dcd7c9] bg-[#e7f0e8] text-emerald-950 dark:border-[#2c323a] dark:bg-[#1c2822] dark:text-emerald-100",
+  amber: "border border-[#dcd7c9] bg-[#f3eadc] text-amber-950 dark:border-[#2c323a] dark:bg-[#2a241c] dark:text-amber-100",
+  peak: "border border-[#dcd7c9] bg-[#eceae6] text-slate-900 dark:border-[#2c323a] dark:bg-[#22272d] dark:text-slate-100",
+  heritage: "border border-[#dcd7c9] bg-[#f3e8e6] text-rose-950 dark:border-[#2c323a] dark:bg-[#2a2224] dark:text-rose-100",
 } as const;
 
 function stepStatus(step: 1 | 2 | 3, stage: Stage, review: boolean, solved: boolean): "active" | "done" | "missed" | "wait" {

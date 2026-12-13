@@ -9,6 +9,7 @@ import { Game } from "./components/Game";
 import { ZAGADKI } from "./data/zagadki";
 import { warsawDate } from "./lib/daily";
 import { loadHelpSeen, loadHistory, loadStreak, loadTheme, saveHelpSeen, saveTheme, subscribeProgress } from "./lib/storage";
+import { ExplorerPassport } from "./components/ExplorerPassport";
 import { ProgressBackup, ScoreSpread } from "./components/ProgressBackup";
 
 const devParams = new URLSearchParams(window.location.search);
@@ -38,7 +39,7 @@ export default function App() {
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
     document.querySelectorAll('meta[name="theme-color"]').forEach((tag) => {
-      tag.setAttribute("content", theme === "dark" ? "#121a24" : "#efe6d6");
+      tag.setAttribute("content", theme === "dark" ? "#14171a" : "#efe6d6");
     });
     saveTheme(theme);
   }, [theme]);
@@ -62,7 +63,7 @@ export default function App() {
         <div className="flex items-center gap-3">
           <PolandMark className="h-10 w-10 shrink-0" />
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-slate-400">Codzienna zagadka</p>
+            <p className="text-xs font-medium text-stone-500 dark:text-slate-400">Codzienna łamigłówka geograficzna</p>
             <h1 className="font-display mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">Gminozgadka</h1>
           </div>
         </div>
@@ -174,6 +175,7 @@ export default function App() {
             Ukończone zagadki z tego urządzenia. Seria rośnie tylko za zagadkę zagrana w dniu publikacji.
           </p>
           <ScoreSpread scores={history.map((entry) => entry.score)} />
+          <ExplorerPassport key={progressVersion} />
           <ProgressBackup />
         </Modal>
       )}

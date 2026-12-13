@@ -1,9 +1,9 @@
 import { useEffect, useState, type ReactNode, type RefObject } from "react";
-import { Eye, EyeOff } from "lucide-react";
+import { Eye, EyeOff, Target } from "lucide-react";
 import { TARGET_FILL } from "../lib/geo";
 
-export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: boolean): { fontSize: number; strokeWidth: number } {
-  const [size, setSize] = useState({ fontSize: 16, strokeWidth: 4 });
+export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: boolean): { fontSize: number; strokeWidth: number; unit: number } {
+  const [size, setSize] = useState({ fontSize: 16, strokeWidth: 4, unit: 1.6 });
 
   useEffect(() => {
     const node = svgRef.current;
@@ -13,7 +13,7 @@ export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: bo
       const viewWidth = node.viewBox.baseVal.width || 640;
       const visual = width < 400 ? 9.5 : 10.5;
       const scale = viewWidth / width;
-      setSize({ fontSize: visual * scale, strokeWidth: 2.5 * scale });
+      setSize({ fontSize: visual * scale, strokeWidth: 2.5 * scale, unit: scale });
     };
     update();
     const observer = new ResizeObserver(update);
@@ -27,19 +27,22 @@ export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: bo
 export function MapFrame({
   names,
   onToggle,
+  extra,
   children,
 }: {
   names: boolean;
   onToggle: () => void;
+  extra?: ReactNode;
   children: ReactNode;
 }) {
   return (
-    <div className="relative">
+    <div className="sheet-ticks relative">
       {children}
-      <div className="pointer-events-none absolute right-1 top-1 z-10">
+      <div className="pointer-events-none absolute right-1 top-1 z-10 flex flex-col items-end gap-1">
         <div className="pointer-events-auto">
           <NameToggle shown={names} onToggle={onToggle} />
         </div>
+        {extra ? <div className="pointer-events-auto">{extra}</div> : null}
       </div>
     </div>
   );
@@ -51,7 +54,7 @@ export function NameToggle({ shown, onToggle }: { shown: boolean; onToggle: () =
       type="button"
       aria-pressed={shown}
       onClick={onToggle}
-      className="inline-flex items-center gap-1 rounded-md border border-stone-300 bg-white/95 px-2 py-1 text-[11px] font-semibold text-stone-700 shadow-[2px_2px_0_0_rgba(68,64,60,0.06)] dark:border-slate-600 dark:bg-[rgba(15,23,42,0.92)] dark:text-slate-100"
+      className="inline-flex items-center gap-1 rounded-md border border-stone-300 bg-[#fcfbf7] px-2 py-1 text-[11px] font-semibold text-stone-700 transition duration-150 ease-out dark:border-slate-600 dark:bg-[#1b1f24] dark:text-slate-100"
     >
       {shown ? <Eye className="h-3.5 w-3.5" aria-hidden="true" /> : <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />}
       Nazwy: {shown ? "WŁ" : "WYŁ"}
@@ -66,6 +69,7 @@ export interface RegionChip {
   color?: string;
   correct?: boolean;
   mark?: string;
+  note?: string;
 }
 
 export function RegionChips({
@@ -120,8 +124,9 @@ export function RegionChips({
                 </span>
               </>
             ) : (
-              item.label
+              <span className="block">{item.label}</span>
             )}
+            {item.note ? <span className="mt-0.5 block text-[10px] font-medium text-stone-500 dark:text-slate-400">{item.note}</span> : null}
           </button>
         );
       })}
@@ -134,9 +139,10 @@ export function ShotButton({ label, onClick }: { label: string; onClick: () => v
     <button
       type="button"
       onClick={onClick}
-      className="flex min-h-11 w-full items-center justify-center rounded-lg bg-[#006837] px-3 text-center text-sm font-semibold leading-snug text-white"
+      className="flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#006837] px-3 text-center text-sm font-semibold leading-snug text-white"
     >
-      Strzelam w: {label} 🎯
+      <Target className="h-4 w-4" aria-hidden="true" />
+      Strzelam w: {label}
     </button>
   );
 }

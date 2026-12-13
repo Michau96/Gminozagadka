@@ -16,7 +16,7 @@ const FAQ = [
   {
     question: "Co się stanie, jeśli skończą mi się próby w danym etapie?",
     answer:
-      "W województwie i powiecie jest 5 punktowanych prób. Po piątym pudle etap się nie zamyka: nad mapą pojawia się baner. Możesz zgadywać dalej albo odsłonić odpowiedź. Od 6. próby, i po odsłonięciu, za ten etap jest 0 pkt. W gminie masz 2 próby.",
+      "W każdym etapie jest 5 punktowanych prób. Po piątym pudle etap się nie zamyka: nad mapą pojawia się baner. Możesz zgadywać dalej albo odsłonić odpowiedź. Od 6. próby, i po odsłonięciu, za ten etap jest 0 pkt.",
   },
   {
     question: "Kiedy pojawia się nowa zagadka i jak działa Seria (Streak)?",
@@ -56,7 +56,7 @@ const FAQ = [
         >
           BuyCoffee (buycoffee.to/michal-bogacz)
         </a>
-        . Z góry ogromnie dziękuję za każde wsparcie i pomoc w rozwijaniu gry! ☕
+        . Dziękuję za każde wsparcie.
       </>
     ),
   },
@@ -105,7 +105,7 @@ export function HowToPlay({ welcome, onClose }: { welcome: boolean; onClose: () 
               onClick={onClose}
               className="flex h-12 w-full items-center justify-center rounded-lg bg-[#006837] text-base font-semibold text-white"
             >
-              Zaczynamy! 🗺️
+              Zaczynam grę
             </button>
           </div>
         )}
@@ -118,22 +118,22 @@ function Guide() {
   return (
     <div className="space-y-3" role="tabpanel">
       <Block icon={<MapPinned className="h-5 w-5" />} title="Cel gry">
-        Codziennie o północy pojawia się jedna tajemnicza gmina w Polsce. Namierz ją w 3 krokach: Województwo, Powiat, Gmina.
+        Codziennie o północy jest jedna gmina. Odgadnij województwo, powiat i gminę.
       </Block>
       <Block icon={<Flame className="h-5 w-5" />} title="Korzystaj z tropów i mapy">
         Na start widzisz profil gminy (wielkość, charakter, zamożność) i jedną wskazówkę. Pudło odblokowuje kolejny trop. Obszary na mapie zmieniają kolor wraz z odległością: im bardziej zielono, tym bliżej celu, a im bardziej czerwono, tym dalej. Widać też dystans w km i kierunek.
       </Block>
       <Block icon={<Compass className="h-5 w-5" />} title="System punktacji (max 1000 pkt)">
         <p>
-          <strong>850 pkt za celność.</strong> Województwo (max 250) i powiat (max 350) mają po 5 punktowanych prób. Pierwsze trafienie daje pełną pulę. Kolejne ma niższą bazę i dolicza bonus za bliskość wcześniejszych pudeł. Od 6. próby etap jest za 0 pkt. Gmina: 250 albo 150 pkt, dwie próby.
+          <strong>850 pkt za celność.</strong> Każdy etap ma 5 punktowanych prób. Województwo do 250 pkt, powiat do 350 pkt, gmina do 250 pkt. W gminie kolejne trafienia dają 210, 175, 140 i 105 pkt. Od 6. próby, i po odsłonięciu odpowiedzi, etap jest za 0 pkt.
         </p>
         <p className="mt-2">
-          <strong>150 pkt za tempo.</strong> Po odgadnięciu gminy wynik poniżej 30 sekund daje pełny bonus ⚡.
+          <strong>150 pkt za tempo.</strong> Po odgadnięciu gminy czas poniżej 30 sekund daje pełny bonus.
         </p>
       </Block>
       <Block icon={<Rows3 className="h-5 w-5" />} title="Przykład wyniku">
         <p className="rounded-lg bg-white/80 px-3 py-2 text-xs font-semibold leading-relaxed dark:bg-slate-950/40">
-          Województwo: 1. próba ✅ · Powiat: 2. próba (błąd 28 km) 🔥 · Gmina: 1. próba ✅
+          Województwo: 1. próba. Powiat: 2. próba, 28 km. Gmina: 1. próba.
         </p>
       </Block>
     </div>

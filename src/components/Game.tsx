@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Bell, Share2 } from "lucide-react";
 import { POWIAT_MAPS } from "../data/powiatPaths";
+import { gminasFor, puzzleGmina } from "../data/gus";
 import { POWIAT_BY_ID, powiatLabel, powiatyIn } from "../data/powiaty";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { puzzleById } from "../data/zagadki";
@@ -11,11 +12,12 @@ import { trackEvent } from "../utils/analytics";
 import { addDays, formatPuzzleNumber, polishDate, puzzleNumberFor, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
 import { ATTEMPT_LIMITS, attemptCount, formatClock, isWin, revealedHintCount, scoreGame, sessionDay, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
 import { dailyField } from "../lib/ranking";
-import { closenessPercent, formatDistance, heatFill, heatWord, POWIAT_SPAN_KM, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
+import { closenessPercent, formatDistance, GMINA_SPAN_KM, heatFill, heatWord, POWIAT_SPAN_KM, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
 import { ComboBox } from "./ComboBox";
 import { ReportButton, useFeedback } from "./Feedback";
 import { GminaStamp, LocalitySign, PlaceOnMap, StageFunnel } from "./cartography";
+import { GminaMap } from "./GminaMap";
 import { PolandMap } from "./PolandMap";
 import { PowiatMap } from "./PowiatMap";
 import { PolandCompare } from "./PolandCompare";
@@ -42,6 +44,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
   const [hintToast, setHintToast] = useState(false);
   const [armedVoivodeship, setArmedVoivodeship] = useState<string | null>(null);
   const [armedPowiat, setArmedPowiat] = useState<string | null>(null);
+  const [armedGmina, setArmedGmina] = useState<string | null>(null);
   const seenHints = useRef(revealed);
 
   useEffect(() => {
@@ -49,6 +52,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
     setHintToast(false);
     setArmedVoivodeship(null);
     setArmedPowiat(null);
+    setArmedGmina(null);
   }, [state.puzzleId]);
 
   useEffect(() => {
@@ -58,6 +62,10 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
   useEffect(() => {
     if (armedPowiat && state.powiatGuesses.some((guess) => guess.id === armedPowiat)) setArmedPowiat(null);
   }, [armedPowiat, state.powiatGuesses]);
+
+  useEffect(() => {
+    if (armedGmina && state.gminaGuesses.some((guess) => guess.id === armedGmina)) setArmedGmina(null);
+  }, [armedGmina, state.gminaGuesses]);
 
   useEffect(() => {
     const number = formatPuzzleNumber(state.puzzleNumber);
@@ -95,16 +103,17 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
       if (event.key !== "Enter" || event.repeat) return;
       if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement || event.target instanceof HTMLSelectElement) return;
       if (document.querySelector("[role='dialog']")) return;
-      if (state.review || state.stage === "done" || state.stage === 3) return;
-      const armed = state.stage === 1 ? armedVoivodeship : armedPowiat;
+      if (state.review || state.stage === "done") return;
+      const armed = state.stage === 1 ? armedVoivodeship : state.stage === 2 ? armedPowiat : armedGmina;
       if (!armed) return;
       event.preventDefault();
       if (state.stage === 1) game.guessVoivodeship(armed);
-      else game.guessPowiat(armed);
+      else if (state.stage === 2) game.guessPowiat(armed);
+      else game.guessGmina(armed);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [armedPowiat, armedVoivodeship, game, state.review, state.stage]);
+  }, [armedGmina, armedPowiat, armedVoivodeship, game, state.review, state.stage]);
 
   useEffect(() => {
     if (!state.review || (state.stage !== 1 && state.stage !== 2)) return;
@@ -124,8 +133,8 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
       setShake({ token: next.v + next.p + next.g, id: "voivodeship" });
     } else if (next.p > prev.p && !state.powiatGuesses[next.p - 1]?.correct) {
       setShake({ token: next.v + next.p + next.g, id: "powiat" });
-    } else if (next.g > prev.g && state.gminaGuesses[next.g - 1] !== puzzle.gmina) {
-      setShake({ token: next.v + next.p + next.g, id: state.gminaGuesses[next.g - 1] });
+    } else if (next.g > prev.g && !state.gminaGuesses[next.g - 1]?.correct) {
+      setShake({ token: next.v + next.p + next.g, id: state.gminaGuesses[next.g - 1].id });
     }
     guessCounts.current = next;
   }, [state.voivodeshipGuesses, state.powiatGuesses, state.gminaGuesses, puzzle.gmina]);
@@ -238,7 +247,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
             {state.stage === 1 && "Wybierz województwo na mapie albo z listy, potem potwierdź strzał. Punktowanych prób jest pięć. Im bliżej celu, tym bardziej zielony kolor."}
             {state.stage === 2 && "Wybierz powiat na mapie albo z listy, potem potwierdź strzał. Punktowanych prób jest pięć. Im bliżej celu, tym bardziej zielony kolor."}
-            {state.stage === 3 && "Jedna z czterech gmin jest celem. Masz dwie próby."}
+            {state.stage === 3 && "Wybierz gminę na mapie powiatu albo z listy, potem potwierdź strzał. Punktowanych prób jest pięć. Im bliżej celu, tym bardziej zielony kolor."}
           </p>
 
           {revealVoivodeship && state.stage !== 1 && (
@@ -336,28 +345,38 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
             )}
 
             {state.stage === 3 && (
-              <div className="grid gap-2">
-                {state.options.map((name, index) => {
-                  const tried = state.gminaGuesses.includes(name);
-                  const correct = name === puzzle.gmina;
-                  const revealed = tried || (state.gminaGuesses.length >= ATTEMPT_LIMITS.gmina && correct);
-                  return (
-                    <button
-                      key={name}
-                      type="button"
-                      disabled={tried || state.gminaGuesses.length >= ATTEMPT_LIMITS.gmina}
-                      onClick={() => game.guessGmina(name)}
-                      className={`flex min-h-14 items-center gap-3 rounded-lg border px-4 text-left text-lg font-semibold transition active:scale-[0.99] disabled:active:scale-100 ${optionClass(revealed, correct, tried)}`}
-                      data-shake={name}
-                    >
-                      <span className="num grid h-8 w-8 shrink-0 place-items-center rounded-md bg-stone-900 text-sm text-white dark:bg-slate-100 dark:text-slate-900">
-                        {String.fromCharCode(65 + index)}
-                      </span>
-                      {name}
-                    </button>
-                  );
-                })}
-              </div>
+              <>
+                {state.gminaGuesses.length >= ATTEMPT_LIMITS.gmina && !state.gminaSolved && (
+                  <LimitBanner onReveal={game.revealStage} />
+                )}
+                <GminaMap
+                  powiatId={puzzle.powiatId}
+                  voivodeshipId={puzzle.voivodeshipId}
+                  targetId={puzzleGmina(puzzle)?.bdlId ?? ""}
+                  guesses={state.gminaGuesses}
+                  revealTarget={false}
+                  disabled={false}
+                  pendingId={armedGmina}
+                  onPending={setArmedGmina}
+                  onSelect={game.guessGmina}
+                />
+                <GuessStack>
+                  {state.gminaGuesses.map((guess) => {
+                    const gmina = gminasFor(puzzle).find((item) => item.bdlId === guess.id);
+                    return (
+                      <HeatGuess
+                        key={guess.id}
+                        title={gmina?.name ?? "Gmina"}
+                        distance={guess.distance}
+                        direction={guess.direction}
+                        correct={guess.correct}
+                        neighbor={false}
+                        spanKm={GMINA_SPAN_KM}
+                      />
+                    );
+                  })}
+                </GuessStack>
+              </>
             )}
           </div>
 
@@ -456,7 +475,7 @@ function Result({
       ) : (
         nextPuzzle && <NextPuzzle puzzleDate={nextPuzzle.date} puzzleNumber={nextPuzzle.number} onPlay={onPlayNext} />
       )}
-      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
+      <p className="text-xs font-medium text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
       <div className="relative">
         <div className="mx-auto flex w-full max-w-sm flex-col items-center">
           <LocalitySign name={gmina} detail={`${powiat} · woj. ${voivodeship}`} />
@@ -516,7 +535,7 @@ function Result({
       )}
       {history.length > 0 && (
         <div className="space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-stone-500">Ostatnie dni</p>
+          <p className="text-xs font-medium text-stone-500">Ostatnie dni</p>
           {history.slice(0, 7).map((entry) => (
             <p key={entry.date} className="num text-sm">
               #{entry.puzzleNumber} {entry.score} pkt {entry.rows.join(" ")}
@@ -636,8 +655,8 @@ function DailyRanking({ puzzleId, puzzleNumber, score }: { puzzleId: string; puz
   const tallest = Math.max(...field.buckets.map((bucket) => bucket.count), 1);
   return (
     <section className="rounded-lg border border-stone-200 bg-white px-4 py-4 dark:border-slate-700 dark:bg-slate-950">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">Twój wynik na tle innych graczy</p>
-      <p className="mt-2 font-display text-2xl font-extrabold tracking-tight">Lepszy niż {field.betterThanPercent}% graczy 🏆</p>
+      <p className="text-xs font-medium text-stone-500">Wynik na tle innych graczy</p>
+      <p className="mt-2 font-display text-2xl font-extrabold tracking-tight">Lepszy niż {field.betterThanPercent}% graczy</p>
       <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-slate-300">
         Średni wynik dla tej zagadki: {field.averageScore} pkt · Średni czas: {formatClock(field.averageSeconds)}
       </p>
@@ -756,12 +775,6 @@ function HeatGuess({
       {!correct && <p className="num mt-1 text-sm text-stone-600 dark:text-slate-300">{detail}</p>}
     </li>
   );
-}
-
-function optionClass(revealed: boolean, correct: boolean, tried: boolean): string {
-  if (revealed && correct) return "border-emerald-600 bg-emerald-50 text-emerald-950 dark:bg-emerald-950/40 dark:text-emerald-100";
-  if (tried) return "border-amber-400 bg-amber-50 text-stone-800 dark:bg-amber-950/30 dark:text-amber-50";
-  return "border-stone-300 bg-white text-stone-900 hover:border-stone-500 dark:border-slate-500 dark:bg-slate-800 dark:text-slate-100";
 }
 
 function attemptLabel(state: { stage: 1 | 2 | 3 | "done"; review: boolean; voivodeshipGuesses: unknown[]; powiatGuesses: unknown[]; gminaGuesses: unknown[] }): string {

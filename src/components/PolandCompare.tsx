@@ -32,7 +32,7 @@ export function PolandCompare({ population, teryt }: { population: number; teryt
               </p>
             </div>
             <div className="relative mt-2 h-10">
-              <span className="absolute left-1/2 top-0 -translate-x-1/2 text-[10px] font-semibold uppercase tracking-wide text-stone-500 dark:text-slate-400">
+              <span className="absolute left-1/2 top-0 -translate-x-1/2 text-[10px] font-medium text-stone-500 dark:text-slate-400">
                 Śr. PL
               </span>
               <div className="absolute inset-x-0 bottom-0 h-2.5 overflow-hidden rounded-md bg-stone-200 dark:bg-slate-700" aria-hidden="true">

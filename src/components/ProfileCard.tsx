@@ -23,11 +23,9 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
 
   return (
     <section className="sheet p-4 sm:p-5">
-      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-slate-400">
-        Profil szukanej lokalizacji
-      </p>
+      <p className="text-xs font-medium text-stone-500 dark:text-slate-400">Profil gminy</p>
       <div className="mt-3 grid grid-cols-2 gap-2">
-        <article className="rounded-lg bg-gradient-to-br from-stone-100 to-stone-50 px-3 py-3 text-stone-900 dark:from-slate-800 dark:to-slate-900 dark:text-slate-100">
+        <article className="rounded-lg border border-[#dcd7c9] bg-[#faf9f5] px-3 py-3 text-stone-900 dark:border-[#2c323a] dark:bg-[#22272d] dark:text-slate-100">
           <PeopleMark />
           <p className="mt-2 text-sm font-semibold leading-snug">{puzzle.sizeLabel}</p>
           <p className="num mt-1 text-xs font-medium text-stone-600 dark:text-slate-300">{people} mieszk.</p>
@@ -39,7 +37,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
       </div>
       <div className="mt-3 rounded-lg bg-stone-50 px-3 py-3 dark:bg-slate-800/80">
         <div className="flex items-baseline justify-between gap-3">
-          <p className="text-[11px] font-semibold uppercase tracking-wide text-stone-500 dark:text-slate-400">Budżet</p>
+          <p className="text-[11px] font-medium text-stone-500 dark:text-slate-400">Budżet</p>
           <p className="text-sm font-semibold">
             {wealth.label}
             {puzzle.wealth === "elita" && <span className="font-medium text-stone-500 dark:text-slate-400"> · Top 5% w Polsce</span>}
@@ -66,7 +64,7 @@ export function ProfileCard({ puzzle, revealed, justUnlocked }: ProfileCardProps
                   : "bg-stone-50 dark:bg-slate-800/80"
               }`}
             >
-              {fresh && <span className="mb-1 block text-[11px] font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-300">Nowy trop</span>}
+              {fresh && <span className="mb-1 block text-[11px] font-semibold text-amber-800 dark:text-amber-200">Nowy trop</span>}
               {hint}
             </p>
           );

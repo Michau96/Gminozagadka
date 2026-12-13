@@ -1,5 +1,6 @@
 import scheduleFile from "../data/schedule.json";
 import { POWIAT_BY_ID } from "../data/powiaty";
+import { gminasFor, puzzleGmina } from "../data/gus";
 import { VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { playHints } from "../data/enrichment";
 import { puzzleById, type Puzzle, ZAGADKI } from "../data/zagadki";
@@ -23,6 +24,13 @@ export interface PowiatGuess {
   correct: boolean;
 }
 
+export interface GminaGuess {
+  id: string;
+  distance: number;
+  direction: string;
+  correct: boolean;
+}
+
 export interface GameState {
   mode: "daily" | "archive" | "test";
   date: string;
@@ -35,7 +43,7 @@ export interface GameState {
   review: boolean;
   voivodeshipGuesses: VoivodeshipGuess[];
   powiatGuesses: PowiatGuess[];
-  gminaGuesses: string[];
+  gminaGuesses: GminaGuess[];
   voivodeshipSolved: boolean;
   powiatSolved: boolean;
   gminaSolved: boolean;
@@ -43,13 +51,13 @@ export interface GameState {
   finishedAt: number | null;
 }
 
-const LIMITS = { voivodeship: 5, powiat: 5, gmina: 2 } as const;
+const LIMITS = { voivodeship: 5, powiat: 5, gmina: 5 } as const;
 
 const VOIVODESHIP_BASE = [250, 175, 125, 80, 40] as const;
 const POWIAT_BASE = [350, 250, 180, 115, 60] as const;
 const VOIVODESHIP_CLOSE = [0, 35, 30, 25, 20] as const;
 const POWIAT_CLOSE = [0, 45, 40, 35, 30] as const;
-const GMINA_POINTS = [250, 150] as const;
+const GMINA_POINTS = [250, 210, 175, 140, 105] as const;
 
 export const VOIVODESHIP_MAX = VOIVODESHIP_BASE[0];
 export const POWIAT_MAX = POWIAT_BASE[0];
@@ -189,9 +197,9 @@ export function formatClock(seconds: number): string {
 
 export function timeBonus(seconds: number, gminaSolved: boolean): { points: number; label: string | null } {
   if (!gminaSolved) return { points: 0, label: null };
-  if (seconds < 30) return { points: 150, label: "Błyskawica ⚡" };
-  if (seconds <= 60) return { points: 100, label: "Szybko 🔥" };
-  if (seconds <= 120) return { points: 50, label: "Dobry czas ⏱️" };
+  if (seconds < 30) return { points: 150, label: "Błyskawicznie" };
+  if (seconds <= 60) return { points: 100, label: "Szybko" };
+  if (seconds <= 120) return { points: 50, label: "Dobry czas" };
   return { points: 0, label: null };
 }
 
@@ -269,7 +277,9 @@ export function loadDayGame(date: string): GameState {
   const target = isPlayableDate(date, today) ? date : today;
   const expected = puzzleForNumber(puzzleNumberFor(target));
   const saved = loadDay<GameState>(target) ?? migratedDaily(target, expected.id);
-  if (saved && saved.date === target && saved.puzzleId === expected.id && saved.mode !== "test") return freezeSession(hydrateTiming(saved));
+  if (saved && saved.date === target && saved.puzzleId === expected.id && saved.mode !== "test") {
+    return freezeSession(hydrateTiming(hydrateGminaGuesses(saved)));
+  }
   return createDatedGame(target);
 }
 
@@ -279,6 +289,15 @@ export function attemptCount(state: Pick<GameState, "voivodeshipGuesses" | "powi
 
 export function sessionDay(state: Pick<GameState, "sessionDayNumber" | "puzzleNumber">): number {
   return state.sessionDayNumber || state.puzzleNumber;
+}
+
+function hydrateGminaGuesses(state: GameState): GameState {
+  const puzzle = puzzleById(state.puzzleId);
+  const gminaGuesses = (state.gminaGuesses ?? []).map((guess) => {
+    if (typeof guess === "string") return { id: guess, distance: 0, direction: "", correct: guess === puzzle.gmina };
+    return guess;
+  });
+  return { ...state, gminaGuesses };
 }
 
 function freezeSession<T extends GameState>(state: T): T {
@@ -341,19 +360,29 @@ export function guessPowiat(state: GameState, id: string): GameState {
   };
 }
 
-export function guessGmina(state: GameState, name: string): GameState {
-  if (state.stage !== 3) return state;
-  if (!state.options.includes(name) || state.gminaGuesses.includes(name)) return state;
+export function guessGmina(state: GameState, id: string): GameState {
+  if (state.stage !== 3 || state.review) return state;
+  if (state.gminaGuesses.some((guess) => guess.id === id)) return state;
   const puzzle = puzzleById(state.puzzleId);
-  const correct = name === puzzle.gmina;
-  const guesses = [...state.gminaGuesses, name];
-  const done = correct || guesses.length >= LIMITS.gmina;
+  const target = puzzleGmina(puzzle);
+  const guessed = gminasFor(puzzle).find((item) => item.bdlId === id);
+  if (!target || !guessed) return state;
+  const correct = guessed.bdlId === target.bdlId;
+  const guesses = [
+    ...state.gminaGuesses,
+    {
+      id,
+      distance: haversineKm(guessed.lat, guessed.lng, target.lat, target.lng),
+      direction: compassLabel(guessed.lat, guessed.lng, target.lat, target.lng),
+      correct,
+    },
+  ];
   return {
     ...state,
     gminaGuesses: guesses,
     gminaSolved: correct,
-    stage: done ? "done" : state.stage,
-    finishedAt: done ? Date.now() : state.finishedAt,
+    stage: correct ? "done" : state.stage,
+    finishedAt: correct ? Date.now() : state.finishedAt,
   };
 }
 
@@ -364,6 +393,9 @@ export function revealStage(state: GameState): GameState {
   }
   if (state.stage === 2 && !state.powiatSolved && state.powiatGuesses.length >= LIMITS.powiat) {
     return { ...state, review: true };
+  }
+  if (state.stage === 3 && !state.gminaSolved && state.gminaGuesses.length >= LIMITS.gmina) {
+    return { ...state, stage: "done", finishedAt: Date.now() };
   }
   return state;
 }
@@ -387,7 +419,6 @@ export function squaresFor(correctFlags: boolean[], solved: boolean, limit: numb
 }
 
 export function resultRows(state: GameState): [string, string, string] {
-  const puzzle = puzzleById(state.puzzleId);
   return [
     squaresFor(
       state.voivodeshipGuesses.map((guess) => guess.correct),
@@ -400,7 +431,7 @@ export function resultRows(state: GameState): [string, string, string] {
       LIMITS.powiat,
     ),
     squaresFor(
-      state.gminaGuesses.map((name) => name === puzzle.gmina),
+      state.gminaGuesses.map((guess) => guess.correct),
       state.gminaSolved,
       LIMITS.gmina,
     ),
@@ -437,7 +468,7 @@ export function revealedHintCount(state: GameState): number {
   const fails =
     state.voivodeshipGuesses.filter((guess) => !guess.correct).length +
     state.powiatGuesses.filter((guess) => !guess.correct).length +
-    state.gminaGuesses.filter((name) => name !== puzzle.gmina).length;
+    state.gminaGuesses.filter((guess) => !guess.correct).length;
   const stageBonus = state.stage === 1 ? 0 : state.stage === 2 ? 1 : 2;
   const total = Math.max(1, playHints(puzzle).length);
   return Math.min(total, 1 + fails + stageBonus);

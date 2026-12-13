@@ -55,7 +55,7 @@ export function ProgressBackup() {
       <summary className="cursor-pointer px-3 py-2 text-sm font-semibold">Przenieś postępy na inne urządzenie (Kopia zapasowa)</summary>
       <div className="space-y-3 px-3 pb-3">
         <p className="text-xs leading-relaxed text-stone-500 dark:text-slate-400">
-          Kod zawiera historię dni, punkty oraz aktualną i najdłuższą serię z tego urządzenia.
+          Kod zawiera historię dni, punkty, serię oraz Paszport Odkrywcy z tego urządzenia.
         </p>
         <button
           type="button"
@@ -115,7 +115,7 @@ export function ScoreSpread({ scores }: { scores: number[] }) {
   if (scores.length === 0) return null;
   return (
     <div className="mt-4">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 dark:text-slate-400">Rozkład wyników</p>
+      <p className="text-xs font-medium text-stone-500 dark:text-slate-400">Rozkład wyników</p>
       <div className="mt-2 grid grid-cols-5 gap-1.5" aria-hidden="true">
         {bands.map((band, index) => (
           <div key={band.label} className="flex flex-col items-center gap-1">

@@ -4,12 +4,15 @@ import { POWIAT_BY_ID } from "./powiaty";
 export type GminaType = "miejska" | "miejsko-wiejska" | "wiejska";
 export type WealthLevel = "skromny" | "sredni" | "bogaty" | "elita";
 
+export type PuzzleBucket = "popularna" | "niszowa";
+
 export interface Puzzle {
   id: string;
   gmina: string;
   type: GminaType;
   voivodeshipId: string;
   powiatId: string;
+  bucket?: PuzzleBucket;
   lat: number;
   lng: number;
   population: number;
@@ -792,6 +795,7 @@ const extra: Puzzle[] = generatedFile.puzzles.flatMap((puzzle) => {
     hints: [hints[0], hints[1], hints[2]],
     decoys: [decoys[0], decoys[1], decoys[2]],
     summary: puzzle.summary,
+    bucket: puzzle.bucket === "niszowa" ? "niszowa" : "popularna",
   }];
 });
 
