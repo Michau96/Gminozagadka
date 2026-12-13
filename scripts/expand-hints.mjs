@@ -13,6 +13,11 @@ const FOLD = { ą: "a", ć: "c", ę: "e", ł: "l", ń: "n", ó: "o", ś: "s", ź
 const GENERIC = new Set(["dolny", "dolna", "dolne", "gorny", "gorna", "gorne", "wielki", "wielka", "maly", "mala", "nowy", "nowa", "stary", "stara"]);
 const SOURCE_ORDER = ["GUS BDL", "Rejestr TERYT", "Rejestr Zabytków NID", "GDOŚ / PRNG", "OpenStreetMap", "Wikipedia"];
 
+function personKey(line) {
+  const match = String(line ?? "").match(/związan\p{L}*\s+jest\s+(?:osoba|postać):\s*([^,.(]+)/iu);
+  return match ? fold(match[1]) : "";
+}
+
 function fold(value) {
   return String(value ?? "")
     .toLowerCase()
@@ -169,7 +174,8 @@ export async function expandAll() {
 
     const remember = (line, source) => {
       const text = keep(line, tokens);
-      if (!text || chosen.some((item) => fold(item.text) === fold(text))) return "";
+      const key = personKey(text);
+      if (!text || chosen.some((item) => fold(item.text) === fold(text) || (key && personKey(item.text) === key))) return "";
       chosen.push({ text, source });
       return text;
     };
@@ -185,10 +191,15 @@ export async function expandAll() {
     const roadLines = (roads?.hints ?? []).map((line) => keep(line, tokens)).filter(Boolean);
     const monumentLines = (monuments?.hints ?? []).map((item) => keep(item.hint ?? item, tokens)).filter(Boolean);
     const wikiLines = [];
+    const pushWiki = (line) => {
+      const key = personKey(line);
+      if (!line || wikiLines.some((item) => fold(item) === fold(line) || (key && personKey(item) === key))) return;
+      wikiLines.push(line);
+    };
     for (const person of article?.people ?? []) {
-      if (person?.name) wikiLines.push(`Z tą okolicą związana jest osoba: ${person.name}${person.description ? `, ${person.description}` : ""}.`);
+      if (person?.name) pushWiki(`Z tą okolicą związana jest osoba: ${person.name}${person.description ? `, ${person.description}` : ""}.`);
     }
-    if (article?.hint && !/^W okolicy opisany jest obiekt:/i.test(article.hint)) wikiLines.push(article.hint);
+    if (article?.hint && !/^W okolicy opisany jest obiekt:/i.test(article.hint)) pushWiki(article.hint);
     for (const place of article?.places ?? []) {
       if (place?.name) wikiLines.push(`W okolicy opisany jest obiekt: ${place.name}.`);
     }
@@ -225,14 +236,17 @@ export async function expandAll() {
 
     const hints = chosen.slice(0, 5);
     const used = new Set(hints.map((item) => fold(item.text)));
+    const usedPeople = new Set(hints.map((item) => personKey(item.text)).filter(Boolean));
     const extras = [];
     for (const line of [...safeWiki, ...monumentLines, ...natureLines, ...roadLines, ...geography, ...authored]) {
       if (extras.length >= 4) break;
       const text = keep(line, tokens);
-      if (!text || used.has(fold(text))) continue;
+      const key = personKey(text);
+      if (!text || used.has(fold(text)) || (key && usedPeople.has(key))) continue;
       const source = natureLines.includes(text) ? "GDOŚ / PRNG" : roadLines.includes(text) ? "OpenStreetMap" : monumentLines.includes(text) ? "Rejestr Zabytków NID" : safeWiki.includes(text) ? "Wikipedia" : geography.includes(text) ? "GUS BDL" : "";
       extras.push({ text, source });
       used.add(fold(text));
+      if (key) usedPeople.add(key);
     }
 
     const sources = new Set();

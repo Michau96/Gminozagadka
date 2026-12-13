@@ -4,7 +4,7 @@ import { POWIAT_MAPS } from "../data/powiatPaths";
 import { closenessPercent, DISTANCE_SCALE, heatColor, heatInk, heatMark, POWIAT_SPAN_KM, TARGET_FILL } from "../lib/geo";
 import { layoutMapLabels } from "../lib/svgShape";
 import type { PowiatGuess } from "../lib/game";
-import { MapFrame, RegionChips, ShotButton, useLabelSize } from "./mapUi";
+import { MapFrame, RegionChips, ShotButton, mapSvgClassName, useLabelSize } from "./mapUi";
 import { ShotTriangulation, anchorPoint, marksFromGuesses, shotTitle } from "./shotLayer";
 
 interface PowiatMapProps {
@@ -62,7 +62,7 @@ export function PowiatMap({ voivodeshipId, targetId, guesses, revealTarget, disa
   return (
     <div className="space-y-3">
       <MapFrame names={names} onToggle={() => setNames((current) => !current)}>
-        <svg ref={svgRef} viewBox={map.viewBox} className="h-auto w-full touch-manipulation" role="group" aria-label="Mapa powiatów">
+        <svg ref={svgRef} viewBox={map.viewBox} className={mapSvgClassName} role="group" aria-label="Mapa powiatów">
           {Object.entries(map.paths).map(([id, d]) => {
             const guess = guessed.get(id);
             const armed = pendingId === id;

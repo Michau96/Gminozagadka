@@ -81,7 +81,7 @@ export function PlaceOnMap({ voivodeshipId, lat, lng, label }: { voivodeshipId: 
   const view = `${bounds.minX - pad} ${bounds.minY - pad} ${bounds.width + pad * 2} ${bounds.height + pad * 2}`;
   return (
     <figure className="overflow-hidden rounded-lg bg-[#e7f2ea] dark:bg-emerald-950/40">
-      <svg viewBox={view} className="mx-auto h-44 w-full" role="img" aria-label={`Położenie: ${label}`}>
+      <svg viewBox={view} className="mx-auto h-44 w-full lg:h-64" role="img" aria-label={`Położenie: ${label}`}>
         <path d={d} fill="#006837" />
         <g transform={`translate(${pin.x} ${pin.y})`}>
           <path d="M0-16c-4.4 0-8 3.5-8 8 0 6 8 14 8 14s8-8 8-14c0-4.5-3.6-8-8-8z" fill="#fff" />

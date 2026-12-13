@@ -4,7 +4,7 @@ import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { closenessPercent, DISTANCE_SCALE, heatColor, heatInk, heatMark, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import { layoutMapLabels } from "../lib/svgShape";
 import type { VoivodeshipGuess } from "../lib/game";
-import { MapFrame, RegionChips, ShotButton, useLabelSize } from "./mapUi";
+import { MapFrame, RegionChips, ShotButton, mapSvgClassName, useLabelSize } from "./mapUi";
 import { ShotTriangulation, anchorPoint, marksFromGuesses, shotTitle } from "./shotLayer";
 
 interface PolandMapProps {
@@ -57,7 +57,7 @@ export function PolandMap({ guesses, targetId, revealTarget, disabled, pendingId
   return (
     <div className="space-y-3">
       <MapFrame names={names} onToggle={() => setNames((current) => !current)}>
-        <svg ref={svgRef} viewBox={MAP_VIEWBOX} className="h-auto w-full touch-manipulation" role="group" aria-label="Mapa województw Polski">
+        <svg ref={svgRef} viewBox={MAP_VIEWBOX} className={mapSvgClassName} role="group" aria-label="Mapa województw Polski">
           {VOIVODESHIPS.map((voivodeship) => {
             const guess = guessed.get(voivodeship.id);
             const armed = pendingId === voivodeship.id;

@@ -93,6 +93,32 @@ test("rozgrywka przechodzi trzy etapy aż do ekranu wyniku", async ({ page }) =>
   await expect(page.getByRole("heading", { name: "Kompendium wiedzy" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Porównanie z Polską (Dane GUS)" })).toBeVisible();
   await expect(page.getByText(/Następna zagadka|Nowa zagadka na Dzień/)).toBeVisible();
+  const reportButtons = await page.getByRole("button", { name: /Zgłoś błąd/ }).count();
+  test.info().annotations.push({ type: "przyciski-zgos-blad", description: String(reportButtons) });
+
+  const host = new URL(page.url()).host;
+  const share = await page.locator("pre").innerText();
+  expect(share).toContain(host);
+  expect(share).not.toContain("gminozgadka.pl");
+
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+});
+
+test("etykiety powiatów grodzkich i obwarzankowych się nie nakładają", async ({ page }) => {
+  await page.goto("/?dev=1&puzzle=piekoszow");
+  const country = page.getByRole("group", { name: "Mapa województw Polski" });
+  await expect(country).toBeVisible();
+  const countryOverlaps = await overlappingLabels(country);
+  expect(countryOverlaps, JSON.stringify(countryOverlaps)).toEqual([]);
+
+  await page.getByRole("button", { name: "świętokrzyskie", exact: true }).click();
+  await page.getByRole("button", { name: /Strzelam w:/ }).click();
+  await expect(page.getByRole("heading", { name: "Zgadnij powiat" })).toBeVisible();
+  const map = page.getByRole("group", { name: "Mapa powiatów" });
+  await expect(map).toBeVisible();
+  const overlaps = await overlappingLabels(map);
+  expect(overlaps, JSON.stringify(overlaps)).toEqual([]);
 });
 
 test("modale i archiwum otwierają się i zamykają klawiszem Escape", async ({ page }) => {
@@ -185,7 +211,7 @@ async function burnMapStage(page: Page, heading: string, limit: number, mapName:
     const shotButton = page.getByRole("button", { name: /Strzelam w:/ });
     await expect(shotButton).toContainText(name);
     await shotButton.click();
-    await expect(page.getByText(/\d[\d\s]*\s*km/).first()).toBeVisible();
+    await expect(page.getByText(/\d[\d\s]*\s*km/).filter({ visible: true }).first()).toBeVisible();
     const stillHere = await page.getByRole("heading", { name: heading }).isVisible();
     if (!stillHere) return;
     await expect(page.getByText(new RegExp(`Próba \\d+ z ${limit}`)).first()).toBeVisible();
@@ -194,6 +220,31 @@ async function burnMapStage(page: Page, heading: string, limit: number, mapName:
   const reveal = page.getByRole("button", { name: "Pokaż odpowiedź i przejdź dalej" });
   await expect(reveal).toBeVisible();
   await reveal.click();
+}
+
+async function overlappingLabels(map: ReturnType<Page["getByRole"]>) {
+  return map.evaluate((node) => {
+    const boxes = [...node.querySelectorAll("text")]
+      .map((label) => {
+        const rect = label.getBoundingClientRect();
+        return { text: (label.textContent ?? "").trim(), x: rect.x, y: rect.y, w: rect.width, h: rect.height };
+      })
+      .filter((box) => box.text && box.w > 0 && box.h > 0);
+    const hits: string[] = [];
+    for (let left = 0; left < boxes.length; left += 1) {
+      for (let right = left + 1; right < boxes.length; right += 1) {
+        const a = boxes[left];
+        const b = boxes[right];
+        const width = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
+        const height = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
+        if (width <= 2 || height <= 2) continue;
+        const area = width * height;
+        const smaller = Math.min(a.w * a.h, b.w * b.h);
+        if (area / smaller >= 0.35) hits.push(`${a.text} / ${b.text}`);
+      }
+    }
+    return hits;
+  });
 }
 
 function noteAssetFailure(response: Response, bucket: string[]) {

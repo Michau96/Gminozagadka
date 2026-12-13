@@ -2,6 +2,8 @@ import { useEffect, useState, type ReactNode, type RefObject } from "react";
 import { Eye, EyeOff, Target } from "lucide-react";
 import { TARGET_FILL } from "../lib/geo";
 
+export const mapSvgClassName = "h-auto w-full touch-manipulation lg:mx-auto lg:h-[500px] lg:w-auto lg:max-w-full";
+
 export function useLabelSize(svgRef: RefObject<SVGSVGElement | null>, active: boolean): { fontSize: number; strokeWidth: number; unit: number } {
   const [size, setSize] = useState({ fontSize: 16, strokeWidth: 4, unit: 1.6 });
 
@@ -88,7 +90,7 @@ export function RegionChips({
   onHover: (id: string | null) => void;
 }) {
   return (
-    <div className="grid max-h-72 grid-cols-2 gap-1.5 overflow-y-auto pr-0.5">
+    <div className="grid max-h-72 grid-cols-2 gap-1.5 overflow-y-auto pr-0.5 lg:max-h-[32rem] lg:grid-cols-3">
       {items.map((item) => {
         const used = item.distance != null;
         const armed = item.id === armedId;

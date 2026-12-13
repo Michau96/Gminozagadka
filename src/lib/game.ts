@@ -455,8 +455,13 @@ export function shareText(state: GameState, streak: number): string {
     gmina,
     `Wynik: ${score.total}/${score.max} pkt · Czas: ${score.timeSeconds == null ? "-" : formatClock(score.timeSeconds)}`,
     `Seria: ${streak}`,
-    "Zagraj na: gminozgadka.pl",
+    `Zagraj na: ${shareHost()}`,
   ].join("\n");
+}
+
+export function shareHost(): string {
+  if (typeof window === "undefined" || !window.location?.origin) return "gminozagadka.vercel.app";
+  return window.location.origin.replace(/^https?:\/\//, "") || "gminozagadka.vercel.app";
 }
 
 export function isWin(state: GameState): boolean {

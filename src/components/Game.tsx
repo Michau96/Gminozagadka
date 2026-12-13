@@ -5,12 +5,12 @@ import { gminasFor, puzzleGmina } from "../data/gus";
 import { POWIAT_BY_ID, powiatLabel, powiatyIn } from "../data/powiaty";
 import { VOIVODESHIPS, VOIVODESHIP_BY_ID } from "../data/wojewodztwa";
 import { puzzleById } from "../data/zagadki";
-import { enrichmentFor, type Enrichment } from "../data/enrichment";
+import { dedupePersonFacts, enrichmentFor, personIdentity, personNameKey, type Enrichment } from "../data/enrichment";
 import { wikiForPuzzle, type WikiEntry } from "../data/wiki";
 import { useGame } from "../hooks/useGame";
 import { trackEvent } from "../utils/analytics";
 import { addDays, formatPuzzleNumber, polishDate, puzzleNumberFor, secondsUntilWarsawMidnight, warsawDate } from "../lib/daily";
-import { ATTEMPT_LIMITS, attemptCount, formatClock, isWin, revealedHintCount, scoreGame, sessionDay, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
+import { ATTEMPT_LIMITS, attemptCount, formatClock, isWin, revealedHintCount, scoreGame, sessionDay, shareHost, shareText, type GameState, type ScoreBreakdown } from "../lib/game";
 import { dailyField } from "../lib/ranking";
 import { closenessPercent, formatDistance, GMINA_SPAN_KM, heatFill, heatWord, POWIAT_SPAN_KM, TARGET_FILL, VOIVODESHIP_SPAN_KM } from "../lib/geo";
 import type { HistoryEntry } from "../lib/storage";
@@ -210,9 +210,9 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
         </p>
       )}
 
-      <ProfileCard puzzle={puzzle} revealed={revealed} justUnlocked={hintToast} />
-
       {state.stage === "done" ? (
+        <>
+        <ProfileCard puzzle={puzzle} revealed={revealed} justUnlocked={hintToast} />
         <Result
           gmina={puzzle.gmina}
           voivodeship={voivodeship.name}
@@ -237,8 +237,13 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
           sessionDayNumber={sessionDay(state)}
           onPlayNext={game.reloadToday}
         />
+        </>
       ) : (
-        <section ref={boardRef} className="sheet p-4 sm:p-5">
+        <div className="space-y-4 lg:grid lg:grid-cols-12 lg:items-start lg:gap-6 lg:space-y-0">
+        <div className="lg:sticky lg:top-4 lg:col-span-5 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto">
+          <ProfileCard puzzle={puzzle} revealed={revealed} justUnlocked={hintToast} />
+        </div>
+        <section ref={boardRef} className="sheet p-4 sm:p-5 lg:col-span-7">
           <h2 className="font-display text-xl font-bold tracking-tight">
             {state.stage === 1 && "Zgadnij województwo"}
             {state.stage === 2 && "Zgadnij powiat"}
@@ -391,6 +396,7 @@ export function Game({ mode, puzzleId, date, onBackToToday }: GameProps) {
             </p>
           )}
         </section>
+        </div>
       )}
     </div>
   );
@@ -469,87 +475,120 @@ function Result({
   }
 
   return (
-    <section className="space-y-4 sheet p-4 sm:p-5">
-      {rolledOver ? (
-        <RolloverNotice sessionDayNumber={sessionDayNumber} currentDayNumber={currentDay} onPlay={onPlayNext} />
-      ) : (
-        nextPuzzle && <NextPuzzle puzzleDate={nextPuzzle.date} puzzleNumber={nextPuzzle.number} onPlay={onPlayNext} />
-      )}
-      <p className="text-xs font-medium text-stone-500">{won ? "Odgadnięte" : "Koniec rundy"}</p>
-      <div className="relative">
-        <div className="mx-auto flex w-full max-w-sm flex-col items-center">
-          <LocalitySign name={gmina} detail={`${powiat} · woj. ${voivodeship}`} />
-          <span className="h-3 w-2 rounded-b-sm bg-stone-500 dark:bg-slate-400" aria-hidden="true" />
+    <section className="sheet flex flex-col gap-4 p-4 sm:p-5 lg:grid lg:grid-cols-12 lg:items-start lg:gap-6">
+      <div className="contents lg:col-span-5 lg:flex lg:flex-col lg:gap-4">
+        <p className="order-2 text-xs font-medium text-stone-500 lg:order-none">{won ? "Odgadnięte" : "Koniec rundy"}</p>
+        <div className="relative order-3 lg:order-none">
+          <div className="mx-auto flex w-full max-w-sm flex-col items-center lg:mx-0 lg:max-w-none lg:items-stretch">
+            <LocalitySign name={gmina} detail={`${powiat} · woj. ${voivodeship}`} />
+            <span className="h-3 w-2 rounded-b-sm bg-stone-500 dark:bg-slate-400" aria-hidden="true" />
+          </div>
+          {won && <GminaStamp name={gmina} date={date} />}
         </div>
-        {won && <GminaStamp name={gmina} date={date} />}
-      </div>
-      <PlaceOnMap voivodeshipId={voivodeshipId} lat={lat} lng={lng} label={`${gmina}, ${voivodeship}`} />
-      <div className="rounded-lg bg-stone-50 px-4 py-3 dark:bg-slate-800">
-        <p className="num font-display text-4xl font-extrabold tracking-tight">
-          {score.total}
-          <span className="ml-1 text-lg font-semibold text-stone-500 dark:text-slate-400">/ {score.max} pkt</span>
+        <div className="order-5 rounded-lg bg-stone-50 px-4 py-3 dark:bg-slate-800 lg:order-none">
+          <p className="num font-display text-4xl font-extrabold tracking-tight">
+            {score.total}
+            <span className="ml-1 text-lg font-semibold text-stone-500 dark:text-slate-400">/ {score.max} pkt</span>
+          </p>
+          <ul className="mt-3 divide-y divide-stone-200 dark:divide-slate-700">
+            <ScoreRow
+              label={`Województwo (${attemptPhrase(score.voivodeshipSolved, score.voivodeshipTries, ATTEMPT_LIMITS.voivodeship)})`}
+              value={`${score.voivodeship} / ${score.voivodeshipMax} pkt`}
+            />
+            <ScoreRow
+              label={`Powiat (${attemptPhrase(score.powiatSolved, score.powiatTries, ATTEMPT_LIMITS.powiat)})`}
+              value={`${score.powiat} / ${score.powiatMax} pkt`}
+            />
+            <ScoreRow
+              label={`Gmina (${attemptPhrase(score.gminaSolved, score.gminaTries, ATTEMPT_LIMITS.gmina)})`}
+              value={`${score.gmina} / ${score.gminaMax} pkt`}
+            />
+            <ScoreRow
+              label={`Czas gry (${score.timeSeconds == null ? "-" : formatClock(score.timeSeconds)}${score.timeLabel ? ` · ${score.timeLabel}` : ""})`}
+              value={`+${score.timePoints} / ${score.timeMax} pkt`}
+            />
+          </ul>
+        </div>
+        <p className="order-7 text-sm text-stone-600 dark:text-slate-300 lg:order-none">
+          województwo {voivodeship} · {powiat}
         </p>
-        <ul className="mt-3 divide-y divide-stone-200 dark:divide-slate-700">
-          <ScoreRow
-            label={`Województwo (${attemptPhrase(score.voivodeshipSolved, score.voivodeshipTries, ATTEMPT_LIMITS.voivodeship)})`}
-            value={`${score.voivodeship} / ${score.voivodeshipMax} pkt`}
-          />
-          <ScoreRow
-            label={`Powiat (${attemptPhrase(score.powiatSolved, score.powiatTries, ATTEMPT_LIMITS.powiat)})`}
-            value={`${score.powiat} / ${score.powiatMax} pkt`}
-          />
-          <ScoreRow
-            label={`Gmina (${attemptPhrase(score.gminaSolved, score.gminaTries, ATTEMPT_LIMITS.gmina)})`}
-            value={`${score.gmina} / ${score.gminaMax} pkt`}
-          />
-          <ScoreRow
-            label={`Czas gry (${score.timeSeconds == null ? "-" : formatClock(score.timeSeconds)}${score.timeLabel ? ` · ${score.timeLabel}` : ""})`}
-            value={`+${score.timePoints} / ${score.timeMax} pkt`}
-          />
-        </ul>
-      </div>
-      <DailyRanking puzzleId={puzzleId} puzzleNumber={puzzleNumber} score={score.total} />
-      <p className="text-sm text-stone-600 dark:text-slate-300">
-        województwo {voivodeship} · {powiat}
-      </p>
-      <p className="text-base leading-relaxed">{summary.replace(/[—–]/g, "-")}</p>
-      {(wiki || enrichment) && <Compendium wiki={wiki} enrichment={enrichment} revealed={revealed} />}
-      <PolandCompare population={population} teryt={enrichment?.teryt} />
-      <div className="flex justify-center">
-        <ReportButton />
-      </div>
-      <pre className="overflow-x-auto rounded-lg bg-stone-50 p-3 text-sm leading-6 dark:bg-slate-800">{text}</pre>
-      <button
-        type="button"
-        onClick={() => {
-          trackEvent("result_shared", { day: puzzleNumber, score: score.total });
-          void share();
-        }}
-        className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-stone-900 text-base font-semibold text-white dark:bg-slate-100 dark:text-slate-900"
-      >
-        <Share2 className="h-5 w-5" />
-        {copied ? "Skopiowano" : "Udostępnij wynik"}
-      </button>
-      {fallback && (
-        <textarea readOnly value={fallback} className="h-28 w-full rounded-lg border border-stone-200 p-3 text-sm dark:border-slate-700 dark:bg-slate-950" />
-      )}
-      {history.length > 0 && (
-        <div className="space-y-2">
-          <p className="text-xs font-medium text-stone-500">Ostatnie dni</p>
-          {history.slice(0, 7).map((entry) => (
-            <p key={entry.date} className="num text-sm">
-              #{entry.puzzleNumber} {entry.score} pkt {entry.rows.join(" ")}
-            </p>
-          ))}
+        <div className="order-4 lg:order-none">
+          <PlaceOnMap voivodeshipId={voivodeshipId} lat={lat} lng={lng} label={`${gmina}, ${voivodeship}`} />
         </div>
-      )}
+        {(rolledOver || nextPuzzle) && (
+          <div className="order-1 lg:order-none">
+            {rolledOver ? (
+              <RolloverNotice sessionDayNumber={sessionDayNumber} currentDayNumber={currentDay} onPlay={onPlayNext} />
+            ) : (
+              nextPuzzle && <NextPuzzle puzzleDate={nextPuzzle.date} puzzleNumber={nextPuzzle.number} onPlay={onPlayNext} />
+            )}
+          </div>
+        )}
+        <div className="order-11 flex justify-center lg:order-none lg:justify-start">
+          <ReportButton />
+        </div>
+        <div className="order-12 space-y-4 lg:order-none">
+          <pre className="overflow-x-auto rounded-lg bg-stone-50 p-3 text-sm leading-6 dark:bg-slate-800">{text}</pre>
+          <button
+            type="button"
+            onClick={() => {
+              trackEvent("result_shared", { day: puzzleNumber, score: score.total });
+              void share();
+            }}
+            className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-stone-900 text-base font-semibold text-white dark:bg-slate-100 dark:text-slate-900"
+          >
+            <Share2 className="h-5 w-5" />
+            {copied ? "Skopiowano" : "Udostępnij wynik"}
+          </button>
+          {fallback && (
+            <textarea readOnly value={fallback} className="h-28 w-full rounded-lg border border-stone-200 p-3 text-sm dark:border-slate-700 dark:bg-slate-950" />
+          )}
+          {history.length > 0 && (
+            <div className="space-y-2">
+              <p className="text-xs font-medium text-stone-500">Ostatnie dni</p>
+              {history.slice(0, 7).map((entry) => (
+                <p key={entry.date} className="num text-sm">
+                  #{entry.puzzleNumber} {entry.score} pkt {entry.rows.join(" ")}
+                </p>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+      <div className="contents lg:col-span-7 lg:flex lg:flex-col lg:gap-4">
+        <div className="order-6 lg:order-none">
+          <DailyRanking puzzleId={puzzleId} puzzleNumber={puzzleNumber} score={score.total} />
+        </div>
+        <div className="order-10 lg:order-none">
+          <PolandCompare population={population} teryt={enrichment?.teryt} />
+        </div>
+        <p className="order-8 text-base leading-relaxed lg:order-none">{summary.replace(/[—–]/g, "-")}</p>
+        {(wiki || enrichment) && (
+          <div className="order-9 lg:order-none">
+            <Compendium wiki={wiki} enrichment={enrichment} revealed={revealed} />
+          </div>
+        )}
+      </div>
     </section>
   );
 }
 
 function Compendium({ wiki, enrichment, revealed }: { wiki: WikiEntry | null; enrichment: Enrichment | null; revealed: number }) {
-  const missed = [...(enrichment?.hints.slice(revealed) ?? []), ...(enrichment?.extras ?? [])].filter((line, index, all) => all.indexOf(line) === index);
-  const people = (wiki?.people ?? []).filter((person) => !missed.some((line) => line.includes(person.name)));
+  const played = dedupePersonFacts(enrichment?.hints ?? []);
+  const known = new Set(played.map((line) => personNameKey(line)).filter((key): key is string => Boolean(key)));
+  const extras = dedupePersonFacts(enrichment?.extras ?? []).filter((line) => {
+    const key = personNameKey(line);
+    return !played.includes(line) && !(key && known.has(key));
+  });
+  const missed = [...played.slice(revealed), ...extras];
+  const seenPeople = new Set<string>();
+  const people = (wiki?.people ?? []).filter((person) => {
+    const key = personIdentity(person.name);
+    if (!key || seenPeople.has(key)) return false;
+    seenPeople.add(key);
+    if (known.has(key) || missed.some((line) => personNameKey(line) === key || line.includes(person.name))) return false;
+    return true;
+  });
   return (
     <section className="space-y-3 rounded-lg border border-stone-200 bg-stone-50 px-4 py-3 dark:border-slate-700 dark:bg-slate-800/80">
       <h3 className="text-sm font-semibold">Kompendium wiedzy</h3>
@@ -564,7 +603,7 @@ function Compendium({ wiki, enrichment, revealed }: { wiki: WikiEntry | null; en
       {people.length > 0 && (
         <ul className="space-y-1 text-sm">
           {people.map((person) => (
-            <li key={person.name}>
+            <li key={personIdentity(person.name) || person.name}>
               <span className="font-semibold">{person.name}</span>
               {person.description ? ` · ${person.description.replace(/[—–]/g, "-")}` : ""}
             </li>
@@ -809,7 +848,8 @@ function NextPuzzle({ puzzleDate, puzzleNumber, onPlay }: { puzzleDate: string; 
   function remind() {
     const day = addDays(puzzleDate, 1);
     const title = `Gminozgadka · Dzień #${nextNumber}`;
-    const description = "Utrzymaj serię w Gminozgadce. Nowa zagadka czeka: https://gminozgadka.pl";
+    const host = shareHost();
+    const description = `Utrzymaj serię w Gminozgadce. Nowa zagadka czeka: https://${host}`;
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
     const ics = [
       "BEGIN:VCALENDAR",
@@ -818,13 +858,13 @@ function NextPuzzle({ puzzleDate, puzzleNumber, onPlay }: { puzzleDate: string; 
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VEVENT",
-      `UID:gminozgadka-${nextNumber}@gminozgadka.pl`,
+      `UID:gminozgadka-${nextNumber}@${host}`,
       `DTSTAMP:${stamp}`,
       `DTSTART:${icsStamp(day, 9, 0)}`,
       `DTEND:${icsStamp(day, 9, 15)}`,
       `SUMMARY:${icsText(title)}`,
       `DESCRIPTION:${icsText(description)}`,
-      "URL:https://gminozgadka.pl",
+      `URL:https://${host}`,
       "END:VEVENT",
       "END:VCALENDAR",
     ].join("\r\n");

@@ -58,8 +58,8 @@ export default function App() {
 
   return (
     <FeedbackProvider>
-    <main className="mx-auto w-full max-w-[540px] px-4 pb-12 pt-5">
-      <header className="mb-5 flex flex-wrap items-start justify-between gap-3">
+    <main className="mx-auto w-full max-w-[540px] px-4 pb-12 pt-5 lg:max-w-5xl">
+      <header className="mb-5 flex flex-wrap items-start justify-between gap-3 lg:items-center">
         <div className="flex items-center gap-3">
           <PolandMark className="h-10 w-10 shrink-0" />
           <div>
@@ -137,7 +137,7 @@ export default function App() {
       )}
       <footer className="mt-8 border-t border-stone-200/80 pt-5 text-center dark:border-slate-800">
         <p className="text-center text-xs leading-relaxed text-stone-400 dark:text-slate-500">
-          Wskaźniki są poglądowe i zbliżone do danych GUS. Odległości liczy wzór haversine, a nowa zagadka startuje o północy czasu Europe/Warsaw.
+          Wskaźniki są poglądowe i zbliżone do danych GUS. Odległości liczone są w linii prostej między środkami regionów, a nowa zagadka startuje o północy czasu polskiego.
         </p>
         <div className="mt-4 flex justify-center">
           <ReportButton />

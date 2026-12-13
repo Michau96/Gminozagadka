@@ -5,7 +5,7 @@ import { closenessPercent, DISTANCE_SCALE, GMINA_SPAN_KM, heatColor, heatInk, TA
 import type { GminaGuess } from "../lib/game";
 import { layoutMapLabels } from "../lib/svgShape";
 import { ComboBox } from "./ComboBox";
-import { MapFrame, RegionChips, ShotButton, useLabelSize } from "./mapUi";
+import { MapFrame, RegionChips, ShotButton, mapSvgClassName, useLabelSize } from "./mapUi";
 import { ShotTriangulation, anchorPoint, marksFromGuesses, shotTitle } from "./shotLayer";
 
 const TYPE_LABEL: Record<GminaType, string> = {
@@ -112,7 +112,7 @@ export function GminaMap({ powiatId, voivodeshipId, targetId, guesses, revealTar
             </button>
           }
         >
-          <svg ref={svgRef} viewBox="0 0 640 640" className="h-auto w-full touch-manipulation" role="group" aria-label="Mapa gmin">
+          <svg ref={svgRef} viewBox="0 0 640 640" className={mapSvgClassName} role="group" aria-label="Mapa gmin">
             {rows.map(({ gmina, shape }) => {
               if (!shape) return null;
               const guess = guessed.get(gmina.bdlId);
